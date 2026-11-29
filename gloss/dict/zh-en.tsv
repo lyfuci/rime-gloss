@@ -152,6 +152,7 @@ ins	Instagram
 i人	introverted person
 ky	socially tone-deaf; unable to read the room
 mua	mwah
+polo衫	polo shirt
 w	ten thousand
 word	my
 word姐	my big sister
@@ -281,7 +282,6 @@ word姐	my big sister
 㫺	old variant of 昔[xi1]
 㬉	old variant of 暖[nuan3]
 㬎	old variant of 顯|显[xian3]
-㮎	variant of 杯[bei1]
 㮚	old variant of 栗[li4]
 㮸	variant of 送[song4]
 㯭	variant of 櫓|橹[lu3]
@@ -557,9 +557,7 @@ word姐	my big sister
 一分耕耘，一分收穫	you reap what you sow
 一分耕耘，一分收获	you reap what you sow
 一分錢一分貨	you get what you pay for
-一分錢兩分貨	high quality at bargain price
 一分钱一分货	you get what you pay for
-一分钱两分货	high quality at bargain price
 一切	everything; every; all
 一切向錢看	to put money above everything else
 一切向钱看	to put money above everything else
@@ -818,7 +816,9 @@ word姐	my big sister
 一应俱全	with everything needed available
 一度	for a time; at one time; one time
 一廂情願	one's own wishful thinking
+一式两份	in duplicate
 一式二份	in duplicate
+一式兩份	in duplicate
 一弹指顷	a snap of the fingers; in a flash
 一彈指頃	a snap of the fingers; in a flash
 一往情深	deeply attached; devoted
@@ -1043,7 +1043,7 @@ word姐	my big sister
 一派胡言	a bunch of nonsense
 一派謊言	a pack of lies
 一派谎言	a pack of lies
-一流	top quality; front ranking
+一流	first-rate; top-tier
 一清二楚	to be very clear about sth
 一清二白	perfectly clean; blameless
 一清如水	lit. as clear as water
@@ -2143,8 +2143,8 @@ word姐	my big sister
 三歸依	the Three Pillars of Faith, aka 三寶|三宝[san1 bao3]
 三段論	syllogism
 三段论	syllogism
-三毛猫	tortoiseshell cat; calico cat
-三毛貓	tortoiseshell cat; calico cat
+三毛猫	calico cat
+三毛貓	calico cat
 三民	see 三民區|三民区[San1 min2 Qu1]
 三民主义	Dr Sun Yat-sen's 孫中山|孙中山 Three Principles of the People
 三民主義	Dr Sun Yat-sen's 孫中山|孙中山 Three Principles of the People
@@ -2549,6 +2549,7 @@ word姐	my big sister
 上坡	uphill; upslope; to move upwards
 上坡段	uphill section
 上坡路	uphill road; slope up
+上垒	to get on base; to have sex
 上城	see 上城區|上城区[Shang4 cheng2 Qu1]
 上城区	Shangcheng, a district of Hangzhou City 杭州市[Hang2 zhou1 Shi…
 上城區	Shangcheng, a district of Hangzhou City 杭州市[Hang2 zhou1 Shi…
@@ -2556,6 +2557,7 @@ word姐	my big sister
 上報	to report to one's superiors
 上場	on stage; to go on stage
 上墳	to visit a grave
+上壘	to get on base; to have sex
 上声	falling and rising tone
 上外	abbr. for 上海外國語大學|上海外国语大学[Shang4 hai3 Wai4 guo2 yu3 Da4 xue…
 上夜	to be on night duty
@@ -5324,6 +5326,7 @@ word姐	my big sister
 丟棄	to discard; to abandon
 丟烏紗帽	lit. to lose one's black hat
 丟番圖方程	Diophantine equation
+丟盔卸甲	see 丟盔棄甲|丢盔弃甲[diu1 kui1 qi4 jia3]
 丟盔棄甲	to throw away one's helmet and armor while fleeing from def…
 丟眉丟眼	to wink at sb
 丟眉弄色	to wink at sb
@@ -5353,6 +5356,7 @@ word姐	my big sister
 丢手	to wash one's hands of sth; to have nothing further to do w…
 丢掉	to lose; to throw away; to discard
 丢番图方程	Diophantine equation
+丢盔卸甲	see 丟盔棄甲|丢盔弃甲[diu1 kui1 qi4 jia3]
 丢盔弃甲	to throw away one's helmet and armor while fleeing from def…
 丢眉丢眼	to wink at sb
 丢眉弄色	to wink at sb
@@ -5792,7 +5796,6 @@ word姐	my big sister
 中国中心主义	Sinocentrism
 中国交通建设	China Communications Construction Company
 中国交通运输协会	China Communications and Transportation Association
-中国产	made in China; home-grown
 中国人	Chinese person
 中国人大	China National People's Congress
 中国人权民运信息中心	Information Center for Human Rights and Democracy, Hong Kong
@@ -5886,7 +5889,7 @@ word姐	my big sister
 中国石油和化学工业协会	China Petrol and Chemical Industry Association
 中国石油天然气集团公司	China National Petroleum Corporation
 中国社会科学院	Chinese Academy of Social Sciences
-中国科学院	Chinese Academy of Science
+中国科学院	Chinese Academy of Sciences
 中国移动通信	China Mobile
 中国籍	Chinese
 中国精密机械进出口公司	China Precision Machinery Import-Export Corporation
@@ -6009,14 +6012,13 @@ word姐	my big sister
 中國海洋石油總公司	CNOOC; China National Offshore Oil Corporation
 中國消費者協會	China Consumers' Association
 中國特色社會主義	socialism with Chinese characteristics, phrase introduced b…
-中國產	made in China; home-grown
 中國畫	Chinese painting
 中國白眉朱雀	Chinese white-browed rosefinch
 中國石化	China Petroleum and Chemical Corporation, Sinopec
 中國石油和化學工業協會	China Petrol and Chemical Industry Association
 中國石油天然氣集團公司	China National Petroleum Corporation
 中國社會科學院	Chinese Academy of Social Sciences
-中國科學院	Chinese Academy of Science
+中國科學院	Chinese Academy of Sciences
 中國移動通信	China Mobile
 中國籍	Chinese
 中國精密機械進出口公司	China Precision Machinery Import-Export Corporation
@@ -6192,7 +6194,7 @@ word姐	my big sister
 中嶽	Mt Song 嵩山 in Henan, one of the Five Sacred Mountains 五嶽|五岳…
 中川	Nakagawa
 中巴	minibus
-中巴士	minibus
+中巴士	mid-sized bus; minibus
 中师	secondary normal school
 中師	secondary normal school
 中帮	mid-top
@@ -6229,6 +6231,8 @@ word姐	my big sister
 中性筆	rollerball pen
 中性粒細胞	neutrophil
 中性粒细胞	neutrophil
+中性詞	neutral word
+中性词	neutral word
 中情局	US Central Intelligence Agency, CIA
 中意	to take one's fancy; to be to one's liking
 中成药	prepared prescription
@@ -6365,7 +6369,7 @@ word姐	my big sister
 中秋	the Mid-autumn festival, the traditional moon-viewing festi…
 中秋節	the Mid-Autumn Festival on 15th of 8th lunar month
 中秋节	the Mid-Autumn Festival on 15th of 8th lunar month
-中科院	abbr. for 中國社會科學院|中国社会科学院[Zhong1 guo2 She4 hui4 Ke1 xue2 yu…
+中科院	Chinese Academy of Sciences
 中程	medium-range
 中空	hollow; empty interior
 中空玻璃	double glazing
@@ -7315,7 +7319,7 @@ word姐	my big sister
 久治县	Jigzhi, a county in Golog Tibetan Autonomous Prefecture 果洛藏…
 久治縣	Jigzhi, a county in Golog Tibetan Autonomous Prefecture 果洛藏…
 久留	to stay for a long time
-久病	my old illness; chronic condition
+久病	prolonged illness; to suffer from a prolonged illness
 久病成医	a long illness makes the patient into a doctor
 久病成良医	long illness makes the patient into a good doctor
 久病成良醫	long illness makes the patient into a good doctor
@@ -7606,6 +7610,7 @@ word姐	my big sister
 乐儿	see 樂子|乐子[le4 zi5]
 乐华梅兰	Leroy Merlin
 乐句	musical phrase
+乐呵	happy; cheerful
 乐呵呵	happily; giddily
 乐善好施	kind and charitable
 乐器	musical instrument
@@ -8186,9 +8191,10 @@ word姐	my big sister
 买好	to ingratiate oneself
 买官	to buy an official title; to use wealth to acquire office
 买官卖官	buying and selling of official positions
-买家	buyer; purchaser
+买家	buyer
 买帐	to acknowledge sb as senior or superior
 买房	to buy a house
+买手	buyer
 买断	to buy out; buyout; severance
 买方	buyer
 买方市场	buyer's market
@@ -8216,7 +8222,6 @@ word姐	my big sister
 乱写	to write without basis
 乱动	to fiddle with; to tamper with
 乱叫	to inconsiderately shout
-乱咕攘	to disturb
 乱哄哄	noisy and in disarray; in an uproar
 乱套	in a mess; upside down
 乱子	disturbance; trouble
@@ -8411,6 +8416,7 @@ word姐	my big sister
 乾糧	rations
 乾糧袋	knapsack; haversack
 乾縣	Qian County or Qianxian, a county in Xianyang City 咸陽市|咸阳市[…
+乾股	shares granted in recognition of services, expertise, influ…
 乾脆	candid; direct and to the point
 乾脆利索	see 乾脆利落|干脆利落[gan1 cui4 li4 luo5]
 乾脆利落	direct and efficient
@@ -8446,7 +8452,6 @@ word姐	my big sister
 亂倫	to violate moral principles; depravity
 亂動	to fiddle with; to tamper with
 亂叫	to inconsiderately shout
-亂咕攘	to disturb
 亂哄哄	noisy and in disarray; in an uproar
 亂套	in a mess; upside down
 亂子	disturbance; trouble
@@ -8942,8 +8947,7 @@ word姐	my big sister
 二轮片	second-run movie
 二过一	one-two; push-and-run
 二进	binary
-二进制	binary system
-二进制编码	binary code; binary encoding
+二进制	binary
 二进宫	name of a famous opera
 二连	see 二連浩特市|二连浩特市[Er4 lian2 hao4 te4 Shi4]
 二连巨盗龙	Gigantoraptor erlianensis
@@ -8958,8 +8962,7 @@ word姐	my big sister
 二連浩特市	Erenhot, a county-level city in Xilingol League 錫林郭勒盟|锡林郭勒盟…
 二連盆地	Erlian Basin in Inner Mongolia
 二進	binary
-二進制	binary system
-二進制編碼	binary code; binary encoding
+二進制	binary
 二進宮	name of a famous opera
 二逼	variant of 二屄[er4 bi1]
 二遍苦	second persecution
@@ -9449,6 +9452,8 @@ word姐	my big sister
 五院	the five yuan of the Republic of China under Sun Yat-sen's…
 五险一金	employment benefits package mandated by labor laws in China…
 五險一金	employment benefits package mandated by labor laws in China…
+五雷轟頂	to suffer divine punishment
+五雷轰顶	to suffer divine punishment
 五霸	the Five Hegemons of the Spring and Autumn Period 春秋[Chun1…
 五音	five notes of pentatonic scale, roughly do, re, mi, sol, la
 五音不全	tone deaf; unable to sing in tune
@@ -9850,7 +9855,7 @@ word姐	my big sister
 交割	delivery
 交办	to assign
 交加	to occur at the same time; to be mingled; to accompany each…
-交匯	to flow together; confluence
+交匯	to converge; to come together
 交匯處	confluence; junction; interchange
 交卷	to hand in one's examination script
 交卸	to hand over to a successor; to relinquish one's office
@@ -9906,7 +9911,6 @@ word姐	my big sister
 交底	to fill sb in
 交強險	compulsory vehicle insurance
 交强险	compulsory vehicle insurance
-交彙	to flow together; confluence
 交往	to associate; to have contact
 交待	variant of 交代[jiao1 dai4]
 交心	to open one's heart; to have a heart-to-heart conversation
@@ -9970,7 +9974,7 @@ word姐	my big sister
 交款单	payment slip
 交款單	payment slip
 交歡	to have cordial relations with each other
-交汇	to flow together; confluence
+交汇	to converge; to come together
 交汇处	confluence; junction; interchange
 交流	to exchange; exchange; communication
 交流电	alternating current
@@ -10131,7 +10135,7 @@ word姐	my big sister
 产后	postnatal
 产后抑郁	postpartum depression
 产后抑郁症	postpartum depression
-产品	goods; merchandise; product
+产品	product
 产品经理	product manager
 产品结构	product mix; product portfolio; composition of a company's…
 产地	source; place of origin
@@ -10551,8 +10555,8 @@ word姐	my big sister
 人定勝天	man can conquer nature; human wisdom can prevail over nature
 人定胜天	man can conquer nature; human wisdom can prevail over nature
 人家	household; dwelling; family
-人家牵驴你拔橛	see 別人牽驢你拔橛子|别人牵驴你拔橛子[bie2 ren5 qian1 lu:2 ni3 ba2 jue2 zi5]
-人家牽驢你拔橛	see 別人牽驢你拔橛子|别人牵驴你拔橛子[bie2 ren5 qian1 lu:2 ni3 ba2 jue2 zi5]
+人家偷驢他拔橛子	someone else stole the donkey but he only pulled up the sta…
+人家偷驴他拔橛子	someone else stole the donkey but he only pulled up the sta…
 人寰	world; earthly world
 人寿	human lifespan; life insurance
 人寿保险	life insurance
@@ -10777,6 +10781,8 @@ word姐	my big sister
 人生导师	life mentor
 人生導師	life mentor
 人生朝露	human life as the morning dew; fig. ephemeral and precariou…
+人生贏家	sb regarded as having an enviable life
+人生赢家	sb regarded as having an enviable life
 人生路不熟	everything is unfamiliar
 人畜共患症	zoonosis
 人皇	Human Sovereign, one of the three legendary sovereigns 三皇[s…
@@ -11833,10 +11839,8 @@ word姐	my big sister
 以讹传讹	to spread falsehoods
 以貌取人	to judge sb by appearances
 以資	by way of; to serve as
-以資證明	in support or witness hereof
 以賽亞書	Book of Isaiah
 以资	by way of; to serve as
-以资证明	in support or witness hereof
 以赛亚书	Book of Isaiah
 以身作则	to set an example; to serve as a model
 以身作則	to set an example; to serve as a model
@@ -13136,7 +13140,7 @@ word姐	my big sister
 位極人臣	to have reached the highest official positions
 位次	place; degree on employment scale
 位移	displacement
-位置	position; place; seat
+位置	position; location; seat
 位置效应	position effect
 位置效應	position effect
 位能	potential energy
@@ -13926,7 +13930,7 @@ word姐	my big sister
 佳丽	a beauty; beautiful
 佳丽酿	Carignan
 佳人	beautiful woman
-佳人才子	beautiful lady, gifted scholar
+佳人才子	see 才子佳人[cai2 zi3 jia1 ren2]
 佳作	masterpiece; fine piece of writing
 佳偶	happily married couple
 佳利酿	Carignan
@@ -14109,7 +14113,7 @@ word姐	my big sister
 來者不拒	to refuse nobody; all comers welcome
 來而不往非禮也	not to reciprocate is against etiquette
 來臨	to approach; to come closer
-來自	to come from; From:
+來自	to come from; to originate from
 來臺	variant of 來台|来台[lai2 Tai2]
 來華	to come to China
 來著	auxiliary showing sth happened in the past
@@ -16398,6 +16402,7 @@ word姐	my big sister
 停下来	to stop
 停业	to cease trading; to close down
 停产	to stop production
+停伙	to suspend meal service
 停住	to stop; to halt; to cease
 停俸	to suspend salary payments
 停刊	to stop publishing
@@ -16451,7 +16456,7 @@ word姐	my big sister
 停當	settled; accomplished; ready
 停盘	to suspend trading
 停盤	to suspend trading
-停站	bus stop
+停站	to stop at a station or bus stop
 停經	to stop menstruating
 停经	to stop menstruating
 停职	to suspend from duties
@@ -16529,7 +16534,7 @@ word姐	my big sister
 健步如飞	running as fast as flying
 健硕	well-built; strong and muscular
 健碩	well-built; strong and muscular
-健美	healthy and beautiful
+健美	healthy and well-proportioned
 健美操	aerobics; aerobic dance
 健美运动	body-building
 健美運動	body-building
@@ -16683,8 +16688,10 @@ word姐	my big sister
 偷盜	to steal
 偷看	to peep; to peek; to steal a glance
 偷眼	to take a furtive look at
-偷稅	tax evasion
-偷税	tax evasion
+偷稅	to evade taxes
+偷稅漏稅	to cheat on taxes; to evade taxes
+偷税	to evade taxes
+偷税漏税	to cheat on taxes; to evade taxes
 偷空	to take some time out
 偷窃	to steal; to pilfer
 偷窥	to peep; to peek; to act as voyeur
@@ -16874,6 +16881,7 @@ word姐	my big sister
 備辦	to provide; to cater
 備選	alternative
 備降	to land at an alternate airport
+備餐	to prepare a meal
 傚	to imitate
 傚仿	see 仿傚|仿效[fang3 xiao4]
 傜	Yao tribe
@@ -17768,6 +17776,7 @@ word姐	my big sister
 元江縣	see 元江哈尼族彝族傣族自治縣|元江哈尼族彝族傣族自治县[Yuan2 jiang1 Ha1 ni2 zu2 Yi2…
 元煤	variant of 原煤[yuan2 mei2]
 元神	primordial spirit
+元稹	Yuan Zhen, Tang dynasty poet
 元素	element; element; element
 元素周期表	periodic table of the elements
 元素週期表	periodic table of the elements
@@ -18519,8 +18528,6 @@ word姐	my big sister
 免于	to be saved from; to be spared
 免冠	bareheaded
 免单	to let a customer have free of charge; to waive payment; to…
-免去职务	to relieve from office; to sack
-免去職務	to relieve from office; to sack
 免受	to avoid suffering; to prevent
 免受伤害	to avoid damage
 免受傷害	to avoid damage
@@ -18820,6 +18827,8 @@ word姐	my big sister
 入药	to use in medicine
 入藥	to use in medicine
 入行	to enter a profession
+入讀	to enroll in; to begin attending
+入读	to enroll in; to begin attending
 入贅	to go and live with one's wife's family, in effect becoming…
 入赘	to go and live with one's wife's family, in effect becoming…
 入超	trade deficit; import surplus
@@ -19120,6 +19129,7 @@ word姐	my big sister
 全年	the whole year; all year long
 全度音	whole tone
 全录	Xerox
+全彩	full-color
 全影	total shadow; umbra
 全復	completely; totally recovered
 全心	with heart and soul
@@ -20429,7 +20439,6 @@ word姐	my big sister
 关断	to shut off
 关机	to turn off
 关栈	bonded warehouse
-关栈费	bonding fee
 关格	blocked or painful urination, constipation and vomiting
 关汉卿	Guan Hanqing, Yuan dynasty dramatist in the 雜劇|杂剧 tradition…
 关注	to pay attention to; to follow sth closely; to follow
@@ -21814,6 +21823,7 @@ word姐	my big sister
 冰糖	crystal sugar; rock candy
 冰糖葫芦	sugar-coated Chinese hawthorn or other fruit on a bamboo sk…
 冰糖葫蘆	sugar-coated Chinese hawthorn or other fruit on a bamboo sk…
+冰美式	iced Americano
 冰肌玉骨	having fair, flawless skin and a graceful, refined beauty
 冰花	ice crystal; frost
 冰菜	ice plant
@@ -22409,6 +22419,7 @@ word姐	my big sister
 凜遵	to strictly abide by
 凝	to congeal; to concentrate attention
 凝冰	to freeze
+凝华	deposition
 凝固	to freeze; to solidify; to congeal
 凝固剂	solidifying agent; coagulant
 凝固劑	solidifying agent; coagulant
@@ -22446,6 +22457,7 @@ word姐	my big sister
 凝膠	gel
 凝膠體	gel
 凝花菜	gelidiella, tropical and subtropical red algae
+凝華	deposition
 凝血	blood clot
 凝血素	hemaglutinin
 凝血酶	thrombin
@@ -22941,8 +22953,10 @@ word姐	my big sister
 出巡	to go on an inspection tour
 出差	to go on an official or business trip
 出师	to finish apprenticeship
+出师不利	to get off to a bad start
 出师未捷身先死	"he failed to complete his quest before death"
 出師	to finish apprenticeship
+出師不利	to get off to a bad start
 出師未捷身先死	"he failed to complete his quest before death"
 出席	to attend; to participate; present
 出席者	attendee
@@ -23200,6 +23214,7 @@ word姐	my big sister
 击弦类	hammered string type
 击弦类乐器	hammered string musical instrument
 击打	to beat; to lash
+击打式打印机	impact printer
 击掌	to clap one's hands
 击晕	to stun; to render unconscious
 击杀	to attack and kill
@@ -24097,7 +24112,7 @@ word姐	my big sister
 创业	to begin an undertaking; to start an enterprise
 创业投资	venture capital investment
 创业精神	enterprising spirit; pioneering spirit
-创业者	entrepreneur
+创业者	entrepreneur; business founder
 创举	pioneering work
 创价学会	Soka Gakkai International
 创优	to strive for excellence
@@ -24201,7 +24216,7 @@ word姐	my big sister
 初期	initial stage; beginning period
 初来乍到	to be a newcomer; just off the boat
 初次	for the first time; first
-初步	initial; preliminary; tentative
+初步	initial; preliminary
 初步設想	tentative idea
 初步设想	tentative idea
 初潮	menarche
@@ -24286,6 +24301,8 @@ word姐	my big sister
 判明	to distinguish; to ascertain
 判決	judgment; to pass judgment on
 判然	markedly; clearly
+判监	to sentence to imprisonment
+判監	to sentence to imprisonment
 判罚	to penalize; penalty
 判罪	to convict
 判罰	to penalize; penalty
@@ -24301,7 +24318,6 @@ word姐	my big sister
 判赔	to sentence to pay compensation
 別	to leave; to part
 別人	other people; others; other person
-別人牽驢你拔橛子	lit. someone else stole the donkey; you only pulled up the…
 別來無恙	I trust you have been well since we last met
 別傳	supplementary biography
 別克	Buick
@@ -24527,7 +24543,6 @@ word姐	my big sister
 刪除	to delete; to cancel
 别	to leave; to part
 别人	other people; others; other person
-别人牵驴你拔橛子	lit. someone else stole the donkey; you only pulled up the…
 别传	supplementary biography
 别克	Buick
 别具	see 獨具|独具[du2 ju4]
@@ -24710,6 +24725,7 @@ word姐	my big sister
 制服店	nightlife venue where hostesses wear themed uniforms, often…
 制模	mold making
 制止	to curb; to put a stop to; to stop
+制毒	to manufacture illegal drugs; to produce narcotics
 制氧机	oxygen concentrator
 制油	to extract oil; oil extraction
 制热	to produce heat
@@ -24813,7 +24829,9 @@ word姐	my big sister
 刺客	assassin
 刺戟	see 刺激[ci4 ji1]
 刺戳	to stab; to pierce
+刺挠	to feel prickly and itchy
 刺探	to pry into; to spy on
+刺撓	to feel prickly and itchy
 刺杀	to assassinate
 刺柏	Chinese juniper
 刺桐	Indian coral tree; sunshine tree
@@ -25695,7 +25713,7 @@ word姐	my big sister
 創業	to begin an undertaking; to start an enterprise
 創業投資	venture capital investment
 創業精神	enterprising spirit; pioneering spirit
-創業者	entrepreneur
+創業者	entrepreneur; business founder
 創牌子	to establish a brand name
 創痕	scar
 創痛	physical or emotional pain
@@ -26007,6 +26025,7 @@ word姐	my big sister
 劝退	to try to persuade sb to withdraw
 劝酒	to urge sb to drink alcohol
 劝阻	to advise against; to dissuade
+劝降	to call on to surrender
 劝驾	to urge sb to accept a post
 办	to take care of; to deal with; to organize
 办不到	cannot be done; not feasible; impossible to accomplish
@@ -26204,6 +26223,7 @@ word姐	my big sister
 加官進爵	promotion to the nobility
 加官進祿	promotion in official post and salary raise
 加害	to injure
+加害人	perpetrator
 加宽	widen
 加密	to encrypt; encryption
 加密套接字协议层	Secure Sockets Layer
@@ -26816,6 +26836,8 @@ word姐	my big sister
 勃利县	Boli, a county in Qitaihe City 七臺河市|七台河市[Qi1 tai2 he2 Shi4]…
 勃利縣	Boli, a county in Qitaihe City 七臺河市|七台河市[Qi1 tai2 he2 Shi4]…
 勃勃	thriving; vigorous; exuberant
+勃勃生机	exuberant vitality; vibrancy
+勃勃生機	exuberant vitality; vibrancy
 勃发	to sprout up; to flourish; to break out
 勃固	Pegu city in south Myanmar
 勃固山脈	Pegu Yoma of south central Myanmar, separating Irrawaddy an…
@@ -27247,6 +27269,7 @@ word姐	my big sister
 勤能补拙	hard work can make up for lack of natural talent
 勤能補拙	hard work can make up for lack of natural talent
 勤苦	hardworking; assiduous
+勤行	hotel or restaurant service workers
 勤謹	diligent and painstaking
 勤谨	diligent and painstaking
 勤雜	odd jobs
@@ -27289,6 +27312,7 @@ word姐	my big sister
 勸退	to try to persuade sb to withdraw
 勸酒	to urge sb to drink alcohol
 勸阻	to advise against; to dissuade
+勸降	to call on to surrender
 勸駕	to urge sb to accept a post
 勹	old variant of 包[bao1]
 勺	spoon; ladle
@@ -27791,8 +27815,8 @@ word姐	my big sister
 北京環球金融中心	Beijing World Financial Center, skyscraper
 北京產權交易所	China Beijing Equity Exchange
 北京电影学院	Beijing Film Academy
-北京瘫	"Beijing slouch", sitting posture said to be adopted esp. b…
-北京癱	"Beijing slouch", sitting posture said to be adopted esp. b…
+北京瘫	"Beijing slouch", a stereotypically relaxed, slouched sitti…
+北京癱	"Beijing slouch", a stereotypically relaxed, slouched sitti…
 北京科技大学	University of Science and Technology Beijing
 北京科技大學	University of Science and Technology Beijing
 北京第二外国语学院	Beijing International Studies University
@@ -28087,7 +28111,7 @@ word姐	my big sister
 匮乏	to be deficient in sth
 匮竭	exhausted
 匮缺	to be deficient in sth
-匯	to remit; to converge; to exchange
+匯	to converge; to flow together
 匯價	exchange rate
 匯兌	remittance
 匯入	to flow into; to converge; to import
@@ -28102,7 +28126,7 @@ word姐	my big sister
 匯川區	Huichuan, a district of Zunyi City 遵義市|遵义市[Zun1 yi4 Shi4]…
 匯差	difference in exchange rates in different regions
 匯市	foreign exchange market
-匯攏	to collect; to gather
+匯攏	to gather together; to bring together
 匯映	joint screening
 匯業財經集團	Delta Asia Financial Group
 匯業銀行	Banco Delta Asia S.A.R.L., Macau
@@ -28114,7 +28138,7 @@ word姐	my big sister
 匯演	showcase of performances by different artists or groups; to…
 匯率	exchange rate
 匯票	bill of exchange; bank draft
-匯編	to compile; collection; compilation
+匯編	variant of 彙編|汇编[hui4 bian1]
 匯編語言	assembly language
 匯總	variant of 彙總|汇总[hui4 zong3]
 匯聚	convergence; to come together
@@ -28122,7 +28146,7 @@ word姐	my big sister
 匯豐銀行	Hong Kong and Shanghai Banking Corporation
 匯費	remittance fee
 匯金	finance
-匯集	to collect; to compile; to converge
+匯集	to bring together; to come together
 匯點	confluence; a meeting point
 匱	to lack; lacking; empty; exhausted
 匱乏	to be deficient in sth
@@ -29161,6 +29185,7 @@ word姐	my big sister
 单人沙发	armchair
 单人间	single room
 单价	unit price
+单休	one-day weekend
 单传	to have only one heir in a generation
 单位	unit; unit; work unit
 单位信托	unit trust
@@ -29210,7 +29235,6 @@ word姐	my big sister
 单干	to work on one's own
 单引号	single quotes
 单张	flyer; leaflet; single-sheet
-单张汇票	sola bill of exchange
 单恋	to be in unrequited love with
 单意	unambiguous; having only one meaning
 单房差	single supplement
@@ -30863,6 +30887,7 @@ word姐	my big sister
 压电体	piezo-electric
 压痛	tenderness; pain experienced when touched or palpated
 压碎	to crush to pieces
+压箱底	to keep in reserve
 压紧	to compress
 压线	pressure crease
 压线钳	crimping pliers; amp pliers
@@ -31339,7 +31364,7 @@ word姐	my big sister
 参孙	Samson, biblical figure in the Book of Judges known for his…
 参宿	Three Stars
 参宿七	Rigel
-参展	to exhibit at or take part in a trade show etc
+参展	to participate in an exhibition; to exhibit
 参差	uneven; jagged; snaggletooth; ragged; serrated
 参差不齐	variable; uneven; irregular
 参差错落	uneven and jumbled; irregular and disorderly
@@ -31403,7 +31428,7 @@ word姐	my big sister
 參孫	Samson, biblical figure in the Book of Judges known for his…
 參宿	Three Stars
 參宿七	Rigel
-參展	to exhibit at or take part in a trade show etc
+參展	to participate in an exhibition; to exhibit
 參差	uneven; jagged; snaggletooth; ragged; serrated
 參差不齊	variable; uneven; irregular
 參差錯落	uneven and jumbled; irregular and disorderly
@@ -31529,7 +31554,7 @@ word姐	my big sister
 及笄	to reach marriageable age
 及第	to pass an imperial examination
 及耳	gill
-及至	by the time that
+及至	by the time; by
 及鋒而試	lit. to reach the tip and try; to have a go when at one's p…
 及锋而试	lit. to reach the tip and try; to have a go when at one's p…
 友	friend
@@ -31644,7 +31669,6 @@ word姐	my big sister
 双截棍	variant of 雙節棍|双节棍[shuang1 jie2 gun4]
 双手	both hands
 双打	doubles
-双抽	black soy sauce
 双拐	crutches
 双拥	mutual support between the military and the people – specif…
 双拼	two-item combo
@@ -34811,6 +34835,7 @@ word姐	my big sister
 吉蘭丹	Kelantan
 吉蘭丹州	Kelantan sultanate of Malaysia, near Thai border, capital K…
 吉蘭丹河	Kelantan River of Malaysia, near Thai border
+吉言	good wishes; favorable prediction
 吉貝	kapok
 吉贝	kapok
 吉达	Jeddah
@@ -34840,7 +34865,7 @@ word姐	my big sister
 吊具	spreader
 吊卷	variant of 調卷|调卷[diao4 juan4]
 吊古	to revisit the past; to commemorate
-吊唁	to offer condolences; to condole
+吊唁	variant of 弔唁|吊唁[diao4 yan4]
 吊嗓子	voice training
 吊坠	a pendant
 吊坠缚	strappado bondage
@@ -35156,7 +35181,7 @@ word姐	my big sister
 同聲一哭	to share one's feeling of grief with others
 同聲傳譯	simultaneous interpretation
 同聲翻譯	simultaneous translation
-同胞	born of the same parents; sibling
+同胞	sibling; brother or sister
 同胞兄妹	sibling
 同臺	to appear on the same stage
 同舟共济	cross a river in the same boat; fig. having common interests
@@ -35864,6 +35889,7 @@ word姐	my big sister
 吧台	counter of a bar
 吧唧	squishing sound; character badge
 吧唧吧唧	smacking the lips
+吧唧嘴	to smack one's lips
 吧啦吧啦	blah blah blah
 吧嗒	patter, splatter, click
 吧女	barmaid
@@ -36469,9 +36495,9 @@ word姐	my big sister
 告儿	to tell
 告兒	to tell
 告別	to leave; to part from
-告別式	parting ceremony; funeral
+告別式	funeral service
 告别	to leave; to part from
-告别式	parting ceremony; funeral
+告别式	funeral service
 告发	to lodge an accusation; accusation
 告吹	to fizzle out; to come to nothing
 告密	to inform against sb
@@ -36762,6 +36788,9 @@ word姐	my big sister
 味噌	miso
 味噌汤	miso soup
 味噌湯	miso soup
+味增	see 味噌|味噌[wei4 ceng1]
+味增汤	see 味噌湯|味噌汤[wei4 ceng1 tang1]
+味增湯	see 味噌湯|味噌汤[wei4 ceng1 tang1]
 味淋	variant of 味醂[wei4 lin2]
 味精	monosodium glutamate
 味素	monosodium glutamate
@@ -36981,7 +37010,7 @@ word姐	my big sister
 和和氣氣	polite and amiable
 和善	good-natured
 和声	harmony
-和好	to become reconciled; on good terms with each other
+和好	to become reconciled
 和好如初	to bury the hatchet
 和尚	Buddhist monk
 和尚打伞	see 和尚打傘，無法無天|和尚打伞，无法无天[he2 shang5 da3 san3 , wu2 fa3 wu2 t…
@@ -37766,6 +37795,7 @@ word姐	my big sister
 哑巴吃黄连	no choice but to suffer in silence
 哑巴吃黄连，有苦说不出	to be forced to suffer in silence
 哑弹	dud
+哑火	to fail to detonate; to fail to fire
 哑点	blind spot; dead spot
 哑然失笑	to laugh involuntarily
 哑终端	dumb terminal
@@ -38544,6 +38574,7 @@ word姐	my big sister
 問市	to hit the market
 問心有愧	to have a guilty conscience
 問心無愧	lit. look into one's heart, no shame; with a clear conscien…
+問斬	to execute by beheading
 問津	to make inquiries
 問答	question and answer
 問罪	to denounce; to condemn
@@ -38585,6 +38616,7 @@ word姐	my big sister
 啞巴吃黃連，有苦說不出	to be forced to suffer in silence
 啞巴虧	pent-up unspoken grievances
 啞彈	dud
+啞火	to fail to detonate; to fail to fire
 啞然失笑	to laugh involuntarily
 啞終端	dumb terminal
 啞語	sign language
@@ -39166,6 +39198,7 @@ word姐	my big sister
 單人床	single bed
 單人沙發	armchair
 單人間	single room
+單休	one-day weekend
 單位	unit; unit; work unit
 單位信托	unit trust
 單位元	identity element
@@ -39214,7 +39247,6 @@ word姐	my big sister
 單幹	to work on one's own
 單引號	single quotes
 單張	flyer; leaflet; single-sheet
-單張匯票	sola bill of exchange
 單意	unambiguous; having only one meaning
 單戀	to be in unrequited love with
 單房差	single supplement
@@ -39353,7 +39385,7 @@ word姐	my big sister
 喷嘴儿	erhua variant of 噴嘴|喷嘴[pen1 zui3]
 喷嚏	sneeze
 喷嚏剂	sternutator
-喷墨	ink jet
+喷墨	inkjet
 喷壶	spray bottle
 喷头	nozzle; spray-head
 喷子	sprayer; spraying apparatus; firearm
@@ -39978,7 +40010,7 @@ word姐	my big sister
 噴噴香	see 香噴噴|香喷喷[xiang1 pen1 pen1]
 噴嚏	sneeze
 噴嚏劑	sternutator
-噴墨	ink jet
+噴墨	inkjet
 噴壺	spray bottle
 噴子	sprayer; spraying apparatus; firearm
 噴射	to spurt; to spray; to jet
@@ -40662,7 +40694,7 @@ word姐	my big sister
 回民區	Huimin, a district of Hohhot City 呼和浩特市[Hu1 he2 hao4 te4 Sh…
 回沖	backwash
 回波	echo; returning wave
-回流	to flow back; reflux; circumfluence
+回流	to flow back; to return
 回游	variant of 洄游[hui2 you2]
 回溯	to recall; to look back upon
 回滚	to roll back; rollback; to come back
@@ -40676,20 +40708,22 @@ word姐	my big sister
 回电	to call sb back; a return call
 回目	chapter title
 回眸	to glance back; to look back
-回礼	to return a greeting
+回礼	to return a greeting; to reciprocate a gift
 回神	to collect one's thoughts
 回祿	traditional Fire God
 回祿之災	fire disaster; conflagration
 回禀	to report back to one's superior
 回禄	traditional Fire God
 回禄之灾	fire disaster; conflagration
-回禮	to return a greeting
+回禮	to return a greeting; to reciprocate a gift
 回程	return trip
 回稟	to report back to one's superior
 回空	to return empty
-回笼	to steam again
+回笼	to reheat in a steamer
+回笼觉	an additional period of sleep after waking up earlier
 回答	to reply; to answer; reply; answer
-回籠	to steam again
+回籠	to reheat in a steamer
+回籠覺	an additional period of sleep after waking up earlier
 回紇	Huihe, ancient name of an ethnic group who were the ancesto…
 回絕	to rebuff; to refuse; to turn down
 回繞	winding
@@ -40731,7 +40765,7 @@ word姐	my big sister
 回购	buyback; repurchase; to buy back
 回赠	to give sb in return
 回跌	to fall back
-回路	to return; circuit; loop
+回路	way back; return route
 回車	to turn a vehicle around
 回車符	"carriage return" character
 回車鍵	enter key; return key
@@ -41225,6 +41259,7 @@ word姐	my big sister
 国有资产监督管理委员会	State-owned Assets Supervision and Administration Commissio…
 国服	national dress; traditional attire
 国朝	the current dynasty
+国本	foundation of a nation
 国术	martial arts
 国柄	state power
 国标	national standard
@@ -41481,6 +41516,7 @@ word姐	my big sister
 圆函数	circular function; trigonometric function
 圆凿方枘	see 方枘圓鑿|方枘圆凿[fang1 rui4 yuan2 zao2]
 圆口纲脊椎动物	cyclostome
+圆叶葡萄	muscadine
 圆周	circumference; circle
 圆周率	the ratio of the circumference of a circle to its diameter
 圆圈	circle
@@ -41729,6 +41765,7 @@ word姐	my big sister
 國有資產監督管理委員會	State-owned Assets Supervision and Administration Commissio…
 國服	national dress; traditional attire
 國朝	the current dynasty
+國本	foundation of a nation
 國柄	state power
 國槐	locust tree
 國槐樹	locust tree
@@ -42011,6 +42048,7 @@ word姐	my big sister
 圓腹鯡	round herring
 圓舞	round dance
 圓舞曲	waltz
+圓葉葡萄	muscadine
 圓融	accommodating; completely integrated
 圓規	compass
 圓規座	Circinus
@@ -42296,9 +42334,7 @@ word姐	my big sister
 土門	Tumen or Bumin Khan, founder of Göktürk khanate
 土门	Tumen or Bumin Khan, founder of Göktürk khanate
 土阶茅屋	lit. earthen steps and a small cottage
-土阶茅茨	lit. earthen steps and a thatched hut
 土階茅屋	lit. earthen steps and a small cottage
-土階茅茨	lit. earthen steps and a thatched hut
 土雞	free-range chicken
 土音	local accent
 土頭土腦	rustic; uncouth; unsophisticated
@@ -42721,6 +42757,7 @@ word姐	my big sister
 地方主义	regionalism
 地方主義	regionalism
 地方官	local official
+地方志	local gazeteer; local chronicle
 地方性	local
 地方性斑疹伤寒	murine typhus fever
 地方性斑疹傷寒	murine typhus fever
@@ -43428,6 +43465,7 @@ word姐	my big sister
 垂直和短距起落飛機	vertical or short takeoff and landing aircraft
 垂直和短距起落飞机	vertical or short takeoff and landing aircraft
 垂直尾翼	tailfin; vertical stabilizer
+垂直感染	vertical transmission
 垂直線	vertical line
 垂直线	vertical line
 垂直起落飛機	vertical takeoff and landing aircraft
@@ -44292,6 +44330,7 @@ word姐	my big sister
 報仇雪恨	to take revenge and wipe out a grudge
 報以	to give in return
 報信	to notify; to inform
+報修	to report a fault and request repairs
 報備	to report a proposed activity to an authority
 報價	to quote a price; quoted price
 報價單	quotation; price list
@@ -45157,6 +45196,7 @@ word姐	my big sister
 壓死	to crush to death
 壓痛	tenderness; pain experienced when touched or palpated
 壓碎	to crush to pieces
+壓箱底	to keep in reserve
 壓緊	to compress
 壓線	pressure crease
 壓線鉗	crimping pliers; amp pliers
@@ -45511,6 +45551,7 @@ word姐	my big sister
 备货	to stock goods; to prepare inventory
 备选	alternative
 备降	to land at an alternate airport
+备餐	to prepare a meal
 夊	see 夂[zhi3]
 夌	to dawdle
 复	to go and return; to return
@@ -46040,7 +46081,7 @@ word姐	my big sister
 外部連結	external link
 外部鏈接	external link
 外部链接	external link
-外郭城	outer city wall
+外郭城	outer city
 外鄉	another part of the country
 外鄉人	a stranger; out-of-towner
 外野	outfield
@@ -46553,6 +46594,8 @@ word姐	my big sister
 夜郎	small barbarian kingdom in southern China during the Han dy…
 夜郎自大	lit. Yelang thinks highly of itself
 夜里	during the night; at night
+夜長夢多	to have complications arise if the situation drags on
+夜长梦多	to have complications arise if the situation drags on
 夜開花	bottle gourd
 夜間	nighttime; evening or night
 夜間部	evening program; night school
@@ -46863,7 +46906,7 @@ word姐	my big sister
 大厂县	see 大廠回族自治縣|大厂回族自治县[Da4 chang3 Hui2 zu2 Zi4 zhi4 xian4]
 大厂回族自治县	Dachang Hui Autonomous County, in Langfang City 廊坊市[Lang2 f…
 大厅	hall; concourse; public lounge; lobby
-大厦	(used in the names of grand buildings such as 百老匯大廈|百老汇大厦 B…
+大厦	large building; high-rise building
 大厦将倾	great mansion on the verge of collapse; hopeless situation
 大厨	chef
 大发	Daihatsu, Japanese car company
@@ -47141,7 +47184,7 @@ word姐	my big sister
 大庸	Dayong, former name of Zhangjiajie 張家界|张家界[Zhang1 jia1 jie4…
 大庾岭	Dayu mountain range between southwest Jiangxi and Guangdong
 大庾嶺	Dayu mountain range between southwest Jiangxi and Guangdong
-大廈	(used in the names of grand buildings such as 百老匯大廈|百老汇大厦 B…
+大廈	large building; high-rise building
 大廈將傾	great mansion on the verge of collapse; hopeless situation
 大廚	chef
 大廠	large factory; major manufacturer
@@ -47539,9 +47582,7 @@ word姐	my big sister
 大男人主义	male chauvinism
 大男人主義	male chauvinism
 大男子主义	male chauvinism
-大男子主义者	male chauvinist
 大男子主義	male chauvinism
-大男子主義者	male chauvinist
 大略	a broad outline; the general idea
 大疆	DJI, Chinese technology company
 大疮	syphilis; syphilitic ulcer
@@ -48254,7 +48295,7 @@ word姐	my big sister
 天台山	Mt Tiantai near Shaoxing 紹興|绍兴[Shao4 xing1] in Zhejiang, th…
 天台縣	Tiantai, a county in Taizhou City 台州市[Tai1 zhou1 Shi4], Zhe…
 天各一方	to live far apart from each other
-天后	Tin Hau, Empress of Heaven, another name for the goddess Ma…
+天后	female superstar
 天后站	Tin Hau MTR station
 天呀	Heavens!; My goodness!
 天命	Mandate of Heaven; destiny; fate
@@ -49416,6 +49457,7 @@ word姐	my big sister
 夹钳	tongs
 夹链袋	resealable bag; ziplock bag
 夹馅	stuffed; with filling
+夹馍	sandwich made with a split flatbread
 夺	to seize; to take away forcibly
 夺偶	to contend for a mate
 夺冠	to seize the crown
@@ -49478,6 +49520,7 @@ word姐	my big sister
 夾雜	to mix together; to mingle; a mix
 夾頭	collet; chuck
 夾餡	stuffed; with filling
+夾饃	sandwich made with a split flatbread
 奁	variant of 奩|奁[lian2]
 奂	excellent
 奄	suddenly; abruptly; hastily
@@ -49511,8 +49554,9 @@ word姐	my big sister
 奇幻	fantasy
 奇异	fantastic; bizarre; odd; exotic
 奇异夸克	strange quark
-奇异果	kiwi fruit; Chinese gooseberry
+奇异果	kiwifruit; Chinese gooseberry
 奇异笔	marker
+奇异鸟	kiwi
 奇形怪状	fantastic oddities of every description; grotesquely shaped
 奇形怪狀	fantastic oddities of every description; grotesquely shaped
 奇彩	unexpected splendour
@@ -49538,8 +49582,9 @@ word姐	my big sister
 奇瓦瓦	Chihuahua, Mexico
 奇異	fantastic; bizarre; odd; exotic
 奇異夸克	strange quark
-奇異果	kiwi fruit; Chinese gooseberry
+奇異果	kiwifruit; Chinese gooseberry
 奇異筆	marker
+奇異鳥	kiwi
 奇祸	unexpected calamity; sudden disaster
 奇禍	unexpected calamity; sudden disaster
 奇絕	strange; rare; bizarre
@@ -50377,6 +50422,7 @@ word姐	my big sister
 奶站	dairy
 奶粉	powdered milk
 奶精	non-dairy creamer
+奶糖	milk candy
 奶素	lacto-vegetarian
 奶罩	bra; brassière
 奶茶	milk tea
@@ -51677,6 +51723,7 @@ word姐	my big sister
 婚约	engagement; wedding contract
 婚纱	wedding dress
 婚纱摄影	wedding photos
+婚育	marriage and childbirth
 婚變	marriage upheaval; marriage breakup
 婚車	wedding car
 婚车	wedding car
@@ -52712,7 +52759,7 @@ word姐	my big sister
 学区	school district
 学区房	a residential property located within the designated catchm…
 学医	to study medicine
-学历	educational background
+学历	educational background; academic qualifications
 学友	schoolmate; classmate
 学号	student ID number
 学名	scientific name; Latin name
@@ -52779,6 +52826,7 @@ word姐	my big sister
 学衔	academic title; rank
 学识	erudition; scholarly knowledge
 学说	theory; doctrine
+学贯中西	well versed in both Chinese and Western scholarship
 学费	tuition fee; tuition
 学运	student movement
 学长	senior or older male schoolmate
@@ -52916,7 +52964,7 @@ word姐	my big sister
 學樣	to follow suit
 學步	to learn to walk
 學步車	baby walker; baby walking frame
-學歷	educational background
+學歷	educational background; academic qualifications
 學派	school of thought
 學海	sea of learning; erudite
 學海泛舟	sailing on the sea of learning
@@ -52958,6 +53006,7 @@ word姐	my big sister
 學術自由	academic freedom
 學說	theory; doctrine
 學識	erudition; scholarly knowledge
+學貫中西	well versed in both Chinese and Western scholarship
 學費	tuition fee; tuition
 學運	student movement
 學醫	to study medicine
@@ -54200,7 +54249,7 @@ word姐	my big sister
 宝坻区	Baodi rural district in Tianjin 天津[Tian1 jin1]
 宝塔	pagoda
 宝塔区	Baota, a district of Yan'an City 延安市[Yan2 an1 Shi4], Shaanxi
-宝塔菜	Chinese artichoke, perennial plant with an edible rhizome
+宝塔菜	Chinese artichoke, a plant cultivated for its edible tubers
 宝妈	a mom
 宝子	babe; darling; bestie; fam
 宝安	see 寶安區|宝安区[Bao3 an1 Qu1]
@@ -54374,7 +54423,7 @@ word姐	my big sister
 宠擅专房	an especially favored concubine
 宠溺	to spoil; to indulge
 宠爱	to dote on sb
-宠物	house pet
+宠物	pet
 宠物门	pet door; pet flap
 宠粉	to reward one's fans with special treatment
 宠臣	favored minister
@@ -56058,7 +56107,7 @@ word姐	my big sister
 寵愛	to dote on sb
 寵擅專房	an especially favored concubine
 寵溺	to spoil; to indulge
-寵物	house pet
+寵物	pet
 寵物門	pet door; pet flap
 寵粉	to reward one's fans with special treatment
 寵臣	favored minister
@@ -56074,7 +56123,7 @@ word姐	my big sister
 寶坻區	Baodi rural district in Tianjin 天津[Tian1 jin1]
 寶塔	pagoda
 寶塔區	Baota, a district of Yan'an City 延安市[Yan2 an1 Shi4], Shaanxi
-寶塔菜	Chinese artichoke, perennial plant with an edible rhizome
+寶塔菜	Chinese artichoke, a plant cultivated for its edible tubers
 寶媽	a mom
 寶子	babe; darling; bestie; fam
 寶安	see 寶安區|宝安区[Bao3 an1 Qu1]
@@ -56421,7 +56470,7 @@ word姐	my big sister
 导管	duct; pipe; conduit; vessel
 导管组织	vascular tissue
 导线	electrical lead
-导致	to lead to; to create; to cause; to bring about
+导致	to cause; to lead to
 导航	to navigate
 导航员	navigator
 导览	guide; guided tour; navigator
@@ -56534,6 +56583,7 @@ word姐	my big sister
 封疆	border region
 封皮	outer skin; envelope; cover; seal
 封盖	cap; seal; cover; to cover
+封神	to deify; to attain legendary status
 封神榜	Investiture of the Gods, major Ming dynasty vernacular nove…
 封神演义	Investiture of the Gods, major Ming dynasty vernacular nove…
 封神演義	Investiture of the Gods, major Ming dynasty vernacular nove…
@@ -57102,7 +57152,7 @@ word姐	my big sister
 導管	duct; pipe; conduit; vessel
 導管組織	vascular tissue
 導線	electrical lead
-導致	to lead to; to create; to cause; to bring about
+導致	to cause; to lead to
 導航	to navigate
 導航員	navigator
 導覽	guide; guided tour; navigator
@@ -57236,6 +57286,7 @@ word姐	my big sister
 小名	pet name for a child; childhood name
 小吞噬細胞	microphage
 小吞噬细胞	microphage
+小命	one's life
 小品	short, simple literary or artistic creation
 小哥	young man; polite or friendly form of address or reference…
 小哥哥	little boy who is older than another young child
@@ -57459,7 +57510,6 @@ word姐	my big sister
 小棉袄	one's daughter
 小棉襖	one's daughter
 小楼	small multi-story building; modest house with two or more f…
-小槌	mallet; drumstick
 小樓	small multi-story building; modest house with two or more f…
 小標題	subheading
 小樣	galley proof; unimpressive
@@ -59089,6 +59139,7 @@ word姐	my big sister
 山寨機	knockoff cell phone; counterfeit phone
 山寨貨	a fake; imitation or counterfeit product
 山寨货	a fake; imitation or counterfeit product
+山居	to live in the mountains
 山岚	mountain mist
 山岡	mound; small hill
 山岭	mountain ridge
@@ -60542,6 +60593,7 @@ word姐	my big sister
 巩膜	sclera
 巫	witch; wizard; shaman
 巫医	witch doctor; medicine man; shaman
+巫女	female shaman; shrine maiden
 巫婆	witch; sorceress; female shaman
 巫山	Mt Wu on the Changjiang River by the Three Gorges
 巫山县	Wushan, a county in Chongqing 重慶|重庆[Chong2 qing4]
@@ -60758,7 +60810,7 @@ word姐	my big sister
 巴塞羅那	Barcelona, Spain
 巴塞隆納	Barcelona, Spain
 巴塞隆纳	Barcelona, Spain
-巴士	bus; motor coach
+巴士	bus
 巴士底	the Bastille
 巴士拉	Basra
 巴士海峡	Bashi Channel in the northern part of the Luzon Strait, jus…
@@ -61606,11 +61658,11 @@ word姐	my big sister
 帝后	empress; imperial consort
 帝喾	Di Ku or Emperor Ku, one of the Five Legendary Emperors 五帝[…
 帝嚳	Di Ku or Emperor Ku, one of the Five Legendary Emperors 五帝[…
-帝国	empire; imperial
+帝国	empire
 帝国主义	imperialism
 帝国大厦	Empire State Building
 帝国理工学院	Imperial College of Science, Technology and Medicine, London
-帝國	empire; imperial
+帝國	empire
 帝國主義	imperialism
 帝國大廈	Empire State Building
 帝國理工學院	Imperial College of Science, Technology and Medicine, London
@@ -62164,6 +62216,7 @@ word姐	my big sister
 干练	capable and experienced
 干细胞	stem cell
 干群	cadres and masses
+干股	shares granted in recognition of services, expertise, influ…
 干脆	candid; direct and to the point
 干脆利索	see 乾脆利落|干脆利落[gan1 cui4 li4 luo5]
 干脆利落	direct and efficient
@@ -63572,7 +63625,7 @@ word姐	my big sister
 废话连篇	a bunch of nonsense
 废钢	scrap metal; steel scrap
 废铁	scrap iron
-废铜烂铁	scrap metal; a pile of junk
+废铜烂铁	see 破銅爛鐵|破铜烂铁[po4 tong2 lan4 tie3]
 废除	to abolish; to abrogate; to repeal
 废黜	to depose
 庠	a school
@@ -63951,7 +64004,7 @@ word姐	my big sister
 廢藩置縣	to abolish the feudal Han and introduce modern prefectures
 廢話	nonsense; rubbish; superfluous words
 廢話連篇	a bunch of nonsense
-廢銅爛鐵	scrap metal; a pile of junk
+廢銅爛鐵	see 破銅爛鐵|破铜烂铁[po4 tong2 lan4 tie3]
 廢鋼	scrap metal; steel scrap
 廢鐵	scrap iron
 廢除	to abolish; to abrogate; to repeal
@@ -64403,7 +64456,7 @@ word姐	my big sister
 开封府	Kaifeng as the capital of Northern Song dynasty
 开小会	to whisper and chat
 开小差	to be absent-minded; to desert
-开小灶	to give preferential treatment
+开小灶	to prepare special meals for sb
 开尔文	Lord Kelvin 1824-1907, British physicist
 开局	opening
 开屏	spreads its tail
@@ -64550,7 +64603,7 @@ word姐	my big sister
 开胃菜	starter; appetizer
 开胃酒	aperitif wine
 开胶	to come unglued; to come apart
-开脑洞	to blow people's minds with highly imaginative, bizarre ide…
+开脑洞	to give free rein to one's imagination
 开脱	to exculpate; to absolve
 开脱罪责	to absolve sb from guilt
 开脸	to remove facial hair and trim hairline
@@ -64877,7 +64930,7 @@ word姐	my big sister
 弔	a string of 100 cash; to lament
 弔伐	to console the people by punishing the tyrants
 弔古	to revisit the past; to commemorate
-弔唁	variant of 吊唁[diao4 yan4]
+弔唁	to offer condolences
 弔喪	to visit the bereaved to offer one's condolences
 弔孝	a condolence visit
 弔客	a visitor offering condolences
@@ -65491,6 +65544,7 @@ word姐	my big sister
 強拉	to drag along; to yank
 強撐	to use all one's willpower
 強攻	to take by storm
+強效	strong; potent
 強敵	powerful enemy
 強暴	violent; to rape
 強有力	strong; forceful
@@ -65653,6 +65707,7 @@ word姐	my big sister
 强拉	to drag along; to yank
 强撑	to use all one's willpower
 强攻	to take by storm
+强效	strong; potent
 强敌	powerful enemy
 强暴	violent; to rape
 强有力	strong; forceful
@@ -66018,16 +66073,16 @@ word姐	my big sister
 彗星	comet
 彗核	comet nucleus
 彘	swine
-彙	class; collection
-彙報	to report; to give an account of
+彙	to bring together; to collect
+彙報	variant of 匯報|汇报[hui4 bao4]
 彙整	to collect and organize; to archive
 彙映	variant of 匯映|汇映[hui4 ying4]
 彙注	annotated collection
 彙算	to collect data and square up; to settle accounts
-彙編	variant of 匯編|汇编[hui4 bian1]
+彙編	to compile; collection; compilation
 彙總	to collect and summarize; to aggregate
 彙總表	summary table
-彙集	to collect; to compile; to converge
+彙集	variant of 匯集|汇集[hui4 ji2]
 彛	variant of 彝[yi2]
 彝	wine vessel; sacrificial vessel
 彝剧	Yi opera
@@ -66425,7 +66480,7 @@ word姐	my big sister
 往岁	in former years; in olden days
 往常	usual; customary
 往年	in former years; in previous years
-往往	usually; in many cases
+往往	usually; in many cases; more often than not
 往後	from now on; in the future
 往復	to go and come back
 往復運動	backwards and forwards action
@@ -68493,7 +68548,7 @@ word姐	my big sister
 态子	state of matter
 态射	morphism
 态度	manner; bearing; attitude; approach
-态样	form; pattern
+态样	form; type
 怂	terrified
 怂恿	to instigate; to incite; to urge; to encourage
 怃	to have tender affection for
@@ -69049,7 +69104,8 @@ word姐	my big sister
 总产量	total output
 总人口	total population
 总价	total price
-总会三明治	club sandwich
+总会	central organization overseeing local branches; headquarters
+总会三明治	variant of 總匯三明治|总汇三明治[zong3 hui4 san1 ming2 zhi4])
 总会会长	president of the association
 总体	completely; totally; total; entire
 总体上说	looking at the big picture
@@ -69113,7 +69169,7 @@ word姐	my big sister
 总算	at long last; finally; on the whole
 总管	to be in charge of
 总管理处	headquarters
-总线	computer bus
+总线	bus
 总经理	general manager; CEO
 总结	to sum up; to conclude; summary
 总统	president
@@ -69278,6 +69334,7 @@ word姐	my big sister
 恐襲	terrorist attack
 恐韓症	Koreaphobia
 恐韩症	Koreaphobia
+恐音症	misophonia
 恐高	to be afraid of heights
 恐高症	acrophobia; fear of heights
 恐鳥	monstrous bird; moa
@@ -69524,6 +69581,7 @@ word姐	my big sister
 息烽縣	Xifeng, a county in Guiyang City 貴陽市|贵阳市[Gui4 yang2 Shi4]…
 息爭	to settle a dispute
 息率	interest rate
+息男	one's son
 息票	interest coupon; dividend coupon
 息縣	Xi County or Xixian, a county in Xinyang City 信陽市|信阳市[Xin4…
 息肉	polyp
@@ -70989,7 +71047,9 @@ word姐	my big sister
 感染性腹瀉	infective diarrhea
 感染率	rate of infection
 感染者	infected person
+感测	sensing; to sense; to detect
 感测器	sensor
+感測	sensing; to sense; to detect
 感測器	sensor
 感激	to be grateful; to appreciate
 感激不尽	can't thank sb enough
@@ -71133,7 +71193,7 @@ word姐	my big sister
 態子	state of matter
 態射	morphism
 態度	manner; bearing; attitude; approach
-態樣	form; pattern
+態樣	form; type
 態疊加	superposition of states
 慌	to get panicky; to lose one's head
 慌乱	frenetic; hurried
@@ -72420,12 +72480,12 @@ word姐	my big sister
 截然	sharply; distinctly; radically
 截然不同	entirely different
 截獲	to intercept; to cut off and capture
-截瘫	paraplegia; paralysis
-截癱	paraplegia; paralysis
+截瘫	paraplegia
+截癱	paraplegia
 截稿	to stop accepting incoming articles
 截線	intersecting line
 截线	intersecting line
-截肢	amputation; to amputate
+截肢	to amputate; amputation
 截至	up to; by
 截获	to intercept; to cut off and capture
 截距	intercept
@@ -72595,6 +72655,7 @@ word姐	my big sister
 戴尔	Dell
 戴帽子	to wear a hat; to stigmatize
 戴月披星	see 披星戴月[pi1 xing1 dai4 yue4]
+戴森球	Dyson sphere
 戴爾	Dell
 戴盆望天	lit. viewing the sky with a basin on one's head; it is hard…
 戴秉国	Dai Bingguo, a Chinese politician and professional diplomat
@@ -72680,7 +72741,7 @@ word姐	my big sister
 房中房	room constructed within an existing room
 房主	landlord; house owner
 房事	sexual intercourse; to make love
-房产	real estate; the property market
+房产	real estate; property
 房产中介	real estate agent
 房产证	title deeds
 房仲	real estate agent
@@ -72714,7 +72775,7 @@ word姐	my big sister
 房牙子	real estate agent
 房玄齡	Fang Xuanling, Tang dynasty historian, compiler of History…
 房玄龄	Fang Xuanling, Tang dynasty historian, compiler of History…
-房產	real estate; the property market
+房產	real estate; property
 房產中介	real estate agent
 房產證	title deeds
 房租	rent for a room or house
@@ -72951,8 +73012,8 @@ word姐	my big sister
 手忙腳亂	to act with confusion or in a disorderly manner; flustered
 手性	chiral; chirality
 手感	the feel; handle
-手扳葫芦	lever hoist pulley
-手扳葫蘆	lever hoist pulley
+手扳葫芦	lever hoist
+手扳葫蘆	lever hoist
 手抄本	manuscript copy of a book
 手把	handle
 手把手	step-by-step; hands-on
@@ -72962,8 +73023,8 @@ word姐	my big sister
 手抓饭	pilaf; pilau
 手抓饼	fluffy, flaky pancake
 手拉手	to join hands; hand in hand
-手拉葫芦	hand chain pulley block
-手拉葫蘆	hand chain pulley block
+手拉葫芦	manual chain hoist
+手拉葫蘆	manual chain hoist
 手拉車	cart
 手拉车	cart
 手拿	to hold in one's hand
@@ -73009,8 +73070,6 @@ word姐	my big sister
 手机条码	a barcode presented at checkout, used to electronically sav…
 手杖	cane
 手松	liberal with one's money
-手板葫芦	lever pulley block
-手板葫蘆	lever pulley block
 手枪	pistol
 手柄	handle; video game controller
 手榴弹	hand grenade
@@ -73124,12 +73183,13 @@ word姐	my big sister
 手鋸	handsaw
 手錘	mallet; drumstick
 手錶	wristwatch
-手鏈	chain bracelet
+手鍊	bracelet
+手鏈	variant of 手鍊|手链[shou3 lian4]
 手鐲	bracelet
 手鑽	gimlet; hand drill
 手钻	gimlet; hand drill
 手铐	manacles; handcuffs
-手链	chain bracelet
+手链	bracelet
 手锤	mallet; drumstick
 手锯	handsaw
 手镯	bracelet
@@ -73158,7 +73218,7 @@ word姐	my big sister
 才女	talented girl
 才媛	talented and accomplished woman
 才子	gifted scholar
-才子佳人	lit. gifted scholar, beautiful lady
+才子佳人	gifted scholar, beautiful lady
 才学	talent and learning; scholarship
 才學	talent and learning; scholarship
 才干	ability; competence
@@ -73210,6 +73270,7 @@ word姐	my big sister
 扎带	cable tie
 扎帶	cable tie
 扎心	heartrending; deeply distressing
+扎手	prickly; difficult to deal with
 扎扎	crunch
 扎扎实实	firm; solid; reliable; real
 扎扎實實	firm; solid; reliable; real
@@ -73250,6 +73311,7 @@ word姐	my big sister
 扑克	poker; playing cards
 扑克牌	poker; playing card
 扑克脸	poker face
+扑天盖地	variant of 鋪天蓋地|铺天盖地[pu1 tian1 gai4 di4]
 扑扇	to flutter; to flap
 扑打	to swat; to flap
 扑救	firefighting
@@ -73275,8 +73337,8 @@ word姐	my big sister
 扑鼻	to assail the nostrils
 扒	to peel; to skin; to tear
 扒头儿	handhold
-扒屋牵牛	to sack the home and lead off the cattle
-扒屋牽牛	to sack the home and lead off the cattle
+扒屋牵牛	to tear down sb's house and take away their cattle; to stri…
+扒屋牽牛	to tear down sb's house and take away their cattle; to stri…
 扒开	to pry open or apart; to spread open with both hands
 扒手	pickpocket
 扒拉	to push lightly
@@ -74431,7 +74493,7 @@ word姐	my big sister
 找麻煩	to look for trouble
 找齊	to make uniform; to even up
 找齐	to make uniform; to even up
-承	to bear; to carry; to hold
+承	to bear; to support
 承上起下	to follow the past and herald the future; part of a histori…
 承乏	to accept a position on a provisional basis, in the absence…
 承付	to promise to pay
@@ -74570,7 +74632,7 @@ word姐	my big sister
 技癢	to itch to demonstrate one's skill
 技职	technical and vocational
 技職	technical and vocational
-技能	technical ability; skill
+技能	skill
 技艺	skill; art
 技藝	skill; art
 技術	technology; technique; skill
@@ -75337,6 +75399,7 @@ word姐	my big sister
 报价	to quote a price; quoted price
 报价单	quotation; price list
 报信	to notify; to inform
+报修	to report a fault and request repairs
 报偿	to repay; to recompense
 报关	to declare at customs
 报关员	customs broker
@@ -75550,6 +75613,7 @@ word姐	my big sister
 抵减	to claim a credit against
 抵制	to resist; to boycott; to refuse
 抵华	to arrive in China
+抵命	to pay with one's life
 抵岸	to come ashore
 抵御	to resist; to withstand
 抵扣	to deduct
@@ -76228,6 +76292,7 @@ word姐	my big sister
 拒之门外	to lock one's door and refuse to see sb
 拒付	to refuse to accept a payment
 拒保	to refuse to insure
+拒守	to defend; to guard
 拒捕	to resist arrest
 拒接	to reject; to refuse to take a call
 拒收	to reject; to refuse to accept
@@ -77154,7 +77219,7 @@ word姐	my big sister
 挂锁	padlock
 挂镰	to complete the year's harvest
 挂靠	to be affiliated with
-挂面	pasta; noodles
+挂面	wheat noodles dried by hanging, typically sold in bundles
 挂靴	to hang up one's boots; to retire
 挂饰	hanging decoration
 挂马	to infect with a Trojan horse
@@ -78316,7 +78381,7 @@ word姐	my big sister
 掌心	hollow of the palm
 掌控	to control; in control of
 掌掴	to slap
-掌握	to grasp; to control; to seize
+掌握	to grasp; to understand
 掌摑	to slap
 掌擊	to slap
 掌故	anecdote; tales
@@ -78335,6 +78400,8 @@ word姐	my big sister
 掌相	palmistry; features of a palm
 掌眼	to appraise
 掌管	in charge of; to control
+掌紋	lines and wrinkles on the palm
+掌纹	lines and wrinkles on the palm
 掌聲	applause
 掌聲雷動	thunderous applause
 掌舵	to steer
@@ -78511,7 +78578,7 @@ word姐	my big sister
 排骨精	anorexic girl; a bag of bones
 掔	lead along; substantial
 掖	to support by the arm; to help
-掖咕	to toss aside; to misplace
+掖咕	to put somewhere carelessly
 掖垣	sidewalls of a palace
 掖庭	Lateral Courts in the imperial palace
 掖掖盖盖	stealthily; clandestinely
@@ -78587,7 +78654,7 @@ word姐	my big sister
 掛靴	to hang up one's boots; to retire
 掛飾	hanging decoration
 掛馬	to infect with a Trojan horse
-掛麵	pasta; noodles
+掛麵	wheat noodles dried by hanging, typically sold in bundles
 掛齒	to mention
 掞	easy; quiet
 掟	to throw; to toss
@@ -78632,16 +78699,19 @@ word姐	my big sister
 採礦業	mining
 採種	seed collecting
 採納	to accept; to adopt
+採編	to gather and edit material
 採耳	to remove earwax with an ear pick
 採脂	tree tapping
 採花	to pick flowers
 採花大盜	notorious rapist; serial rapist
 採花賊	rapist
 採茶	to pick tea leaves
+採蜜	to gather nectar; to collect honey
 採行	to adopt
 採製	to gather and process
 採訪	to interview; to gather news
 採訪記者	reporter; journalist
+採認	to officially recognize or accept
 採證	to collect evidence
 採買	to purchase; to buy
 採購	to procure; to purchase
@@ -78876,8 +78946,9 @@ word姐	my big sister
 接觸器	contactor
 接警	to receive a report of an incident
 接踵	to follow on sb's heels
-接踵而來	to come one after the other
-接踵而来	to come one after the other
+接踵而來	see 接踵而至[jie1 zhong3 er2 zhi4]
+接踵而来	see 接踵而至[jie1 zhong3 er2 zhi4]
+接踵而至	to arrive one after another; in rapid succession
 接軌	railtrack connection
 接轨	railtrack connection
 接过	to take
@@ -79158,6 +79229,7 @@ word姐	my big sister
 掮客	broker; agent
 掯	to push down
 掰	to break off or break open sth with one's hands
+掰头	to battle; to compete or argue with
 掰开	to pull apart
 掰开揉碎	lit. to pull apart and knead to a pulp
 掰弯	to bend
@@ -79169,6 +79241,7 @@ word姐	my big sister
 掰腕子	arm wrestling
 掰開	to pull apart
 掰開揉碎	lit. to pull apart and knead to a pulp
+掰頭	to battle; to compete or argue with
 掱	variant of 扒[pa2] in 扒手[pa2 shou3]
 掳	to capture
 掳人勒赎	to kidnap for ransom
@@ -80097,6 +80170,7 @@ word姐	my big sister
 搶風頭	to steal the show
 搷	to beat; to winnow
 携	to carry; to take along; to bring along
+携同	accompanied by; together with
 携家带口	see 拖家帶口|拖家带口[tuo1 jia1 dai4 kou3]
 携家带眷	to take all one's family along; encumbered by a family
 携带	to carry; to support
@@ -80314,6 +80388,7 @@ word姐	my big sister
 摠	general; in every case; to hold
 摦	wide; broad
 摧	to break; to destroy; to devastate
+摧枯拉朽	to display devastating power; to overcome with crushing ease
 摧残	to ravage; to ruin
 摧殘	to ravage; to ruin
 摧毀	to destroy; to wreck
@@ -80348,6 +80423,7 @@ word姐	my big sister
 摩尔门经	Book of Mormon
 摩尼	Mani, Persian prophet and founder of Manichaeism
 摩尼教	Manichaeism
+摩崖	cliff inscription; text or image carved onto a cliff
 摩德納	Modena, Italy
 摩德纳	Modena, Italy
 摩托	motor; motorbike; motorcycle
@@ -80705,14 +80781,10 @@ word姐	my big sister
 撞傷	bruise; bump
 撞击	to strike; to hit; to ram
 撞击坑	impact crater
-撞击式印表机	impact printer
-撞击式打印机	impact printer
 撞大运	to have a lucky stroke
 撞大運	to have a lucky stroke
 撞擊	to strike; to hit; to ram
 撞擊坑	impact crater
-撞擊式印表機	impact printer
-撞擊式打印機	impact printer
 撞机	to collide; to crash
 撞機	to collide; to crash
 撞死	to knock down and kill
@@ -80917,6 +80989,7 @@ word姐	my big sister
 撲克	poker; playing cards
 撲克牌	poker; playing card
 撲克臉	poker face
+撲天蓋地	variant of 鋪天蓋地|铺天盖地[pu1 tian1 gai4 di4]
 撲扇	to flutter; to flap
 撲打	to swat; to flap
 撲救	firefighting
@@ -81041,6 +81114,7 @@ word姐	my big sister
 擊弦類	hammered string type
 擊弦類樂器	hammered string musical instrument
 擊打	to beat; to lash
+擊打式打印機	impact printer
 擊掌	to clap one's hands
 擊敗	to defeat; to beat
 擊斃	to kill; to shoot dead
@@ -81532,6 +81606,7 @@ word姐	my big sister
 攛	rush; stir up; throw; fling; hurry
 攛掇	to urge sb on
 攜	to carry; to take along; to bring along
+攜同	accompanied by; together with
 攜家帶口	see 拖家帶口|拖家带口[tuo1 jia1 dai4 kou3]
 攜家帶眷	to take all one's family along; encumbered by a family
 攜帶	to carry; to support
@@ -82215,6 +82290,7 @@ word姐	my big sister
 放熱	to release heat
 放熱反應	exothermic reaction
 放爆竹	to set off firecrackers
+放牛吃草	to give sb freedom to act without close supervision or inte…
 放牛班	class of underachievers
 放牧	to graze; to herd
 放生	to set free a captive animal
@@ -83734,6 +83810,8 @@ word姐	my big sister
 文殊師利菩薩	Manjushri, the Bodhisattva of keen awareness
 文殊菩萨	Manjushri, the Bodhisattva of keen awareness
 文殊菩薩	Manjushri, the Bodhisattva of keen awareness
+文氏图	Venn diagram
+文氏圖	Venn diagram
 文气	the impact of a piece of writing on the reader
 文氣	the impact of a piece of writing on the reader
 文水	see 文水縣|文水县[Wen2 shui3 Xian4]
@@ -85057,7 +85135,7 @@ word姐	my big sister
 方庄	Fangzhuang neighborhood of Beijing
 方式	way; method; manner; mode; pattern
 方形	square; square-shaped
-方志	local chronicles; district records
+方志	see 地方志[di4 fang1 zhi4]
 方才	just now; then
 方括号	square brackets [ ]
 方括號	square brackets [ ]
@@ -85612,6 +85690,7 @@ word姐	my big sister
 无形贸易	invisibles
 无形输出	invisible export
 无影无踪	without a trace
+无影脚	Shadowless Kick
 无往不利	to be successful in every endeavor
 无征不信	without proof one can't believe it
 无微不至	in every possible way; meticulous
@@ -85726,6 +85805,7 @@ word姐	my big sister
 无用	useless; worthless
 无用之树	useless person
 无由	to be unable; no reason to ...
+无畏	fearless; undaunted
 无疑	undoubtedly; without doubt
 无疾而终	to die without illness
 无病呻吟	to moan and groan despite not being sick; to feign illness…
@@ -87369,6 +87449,7 @@ word姐	my big sister
 显像	to form a picture
 显像管	CRT used in TV or computer monitor
 显出	to express; to exhibit
+显化	to become manifest; to make manifest
 显卡	graphics card; video card
 显存	graphics memory; video random-access memory
 显学	famous school
@@ -87401,7 +87482,7 @@ word姐	my big sister
 显白	variant of 顯擺|显摆[xian3 bai5]
 显目	eye-catching; conspicuous
 显眼	conspicuous; eye-catching; glamorous
-显示	to show; to illustrate; to display
+显示	to show; to display; to demonstrate
 显示卡	graphics card
 显示器	display device; monitor
 显示屏	display screen
@@ -87706,6 +87787,8 @@ word姐	my big sister
 晚間	evening; night
 晚间	evening; night
 晚霞	sunset glow; sunset clouds
+晚風	evening breeze
+晚风	evening breeze
 晚飯	evening meal; dinner; supper
 晚餐	evening meal; dinner
 晚饭	evening meal; dinner; supper
@@ -87788,8 +87871,8 @@ word姐	my big sister
 普外科	general surgery
 普天下	throughout the world
 普天之下	all under heaven; in the whole world; throughout the world
-普天同庆	everybody celebrating together
-普天同慶	everybody celebrating together
+普天同庆	for the entire populace to celebrate together
+普天同慶	for the entire populace to celebrate together
 普契尼	Puccini
 普宁	see 普寧市|普宁市[Pu3 ning2 Shi4]
 普宁市	Puning, a county-level city in Jieyang City 揭陽市|揭阳市[Jie1 ya…
@@ -88992,7 +89075,7 @@ word姐	my big sister
 曼陀鈴	mandolin
 曼陀铃	mandolin
 曾	once; already; ever; former
-曾几何时	just a while before; not so long ago
+曾几何时	there was a time when ...; not so long ago
 曾参	Zeng Shen, a.k.a. 曾子[Zeng1 zi3], student of Confucius, pres…
 曾參	Zeng Shen, a.k.a. 曾子[Zeng1 zi3], student of Confucius, pres…
 曾国藩	Zeng Guofan, Qing dynasty politician and military man
@@ -89006,7 +89089,7 @@ word姐	my big sister
 曾孫	great-grandson
 曾孫女	great-granddaughter
 曾巩	Zeng Gong, Song dynasty writer, one of the eight giants 唐宋八…
-曾幾何時	just a while before; not so long ago
+曾幾何時	there was a time when ...; not so long ago
 曾庆红	Zeng Qinghong, vice-president of PRC 2003-2008
 曾慶紅	Zeng Qinghong, vice-president of PRC 2003-2008
 曾朴	Zeng Pu, novelist and publisher
@@ -89018,12 +89101,14 @@ word姐	my big sister
 曾紀澤	Cang Jize or Tseng Chi-tse, pioneer diplomat of late Qing…
 曾經	once; already; former; previously
 曾經滄海	lit. having crossed the vast ocean
-曾經滄海難為水，除卻巫山不是雲	there are no rivers to one who has crossed the ocean, and n…
+曾經滄海難為水	having experienced something exceptional, one finds ordinar…
+曾經滄海難為水，除卻巫山不是雲	having seen the vast ocean, no other water can compare, and…
 曾繁仁	Zeng Fanren, president of Shandong University from February…
 曾纪泽	Cang Jize or Tseng Chi-tse, pioneer diplomat of late Qing…
 曾经	once; already; former; previously
 曾经沧海	lit. having crossed the vast ocean
-曾经沧海难为水，除却巫山不是云	there are no rivers to one who has crossed the ocean, and n…
+曾经沧海难为水	having experienced something exceptional, one finds ordinar…
+曾经沧海难为水，除却巫山不是云	having seen the vast ocean, no other water can compare, and…
 曾荫权	Sir Donald Tsang, aka Tsang Yam-Kuen, the second Chief Exec…
 曾蔭權	Sir Donald Tsang, aka Tsang Yam-Kuen, the second Chief Exec…
 曾都	see 曾都區|曾都区[Zeng1 du1 Qu1]
@@ -89883,6 +89968,7 @@ word姐	my big sister
 有赖	to rely on; to require
 有赖于	see 有賴|有赖[you3 lai4]
 有趣	interesting; fascinating; amusing
+有跡可循	to have discernible signs or clues; to be traceable
 有蹄动物	ungulates
 有蹄動物	ungulates
 有軌	tracked
@@ -89893,6 +89979,7 @@ word姐	my big sister
 有边儿	to show promise; to look hopeful; to have good prospects
 有过之而无不及	not to be inferior in any aspects
 有违	to run counter to
+有迹可循	to have discernible signs or clues; to be traceable
 有過之而無不及	not to be inferior in any aspects
 有道	to have attained the Way
 有道是	as they say, ...
@@ -90369,6 +90456,7 @@ word姐	my big sister
 木棉	cotton tree
 木棉科	Bombacaceae
 木棍	wooden stick
+木槌	wooden hammer
 木槿	hibiscus
 木樁	wooden pile; stake
 木樨肉	see 木須肉|木须肉[mu4 xu1 rou4]
@@ -91744,7 +91832,7 @@ word姐	my big sister
 来者不善，善者不来	He who comes is surely ill-intentioned, no-one well-meaning…
 来者不拒	to refuse nobody; all comers welcome
 来而不往非礼也	not to reciprocate is against etiquette
-来自	to come from; From:
+来自	to come from; to originate from
 来苏糖	lyxose
 来袭	to invade; to strike; to hit
 来讲	as to; considering; for
@@ -92401,6 +92489,7 @@ word姐	my big sister
 极辣	very spicy
 极道	yakuza
 极限	limit; extreme boundary
+极限主义	minimalism
 极限运动	extreme sport
 构	to construct; to form; to make up
 构件	member; component; part
@@ -92833,6 +92922,8 @@ word姐	my big sister
 枯萎病	blight
 枯葉	dead leaf; withered leaf
 枯葉劑	Agent Orange
+枯黃	to wither and turn yellow; withered and yellow
+枯黄	to wither and turn yellow; withered and yellow
 枰	chess-like game
 枱	old variant of 檯|台[tai2]
 枲	male nettle-hemp
@@ -93658,7 +93749,7 @@ word姐	my big sister
 栗鼠	chinchilla; chipmunk
 栘	shadbush or shadberry
 栝	Juniperus chinensis; measuring-frame
-栞	to peel with a knife; to carve
+栞	old variant of 刊[kan1]
 栟	Trachycarpus excelsa
 校	school; college; field officer
 校內	on-campus; intramural
@@ -93782,7 +93873,7 @@ word姐	my big sister
 核不扩散	nuclear nonproliferation
 核不擴散	nuclear nonproliferation
 核事件	nuclear incident
-核仁	nucleolus
+核仁	kernel; nucleolus
 核僵持	nuclear equipoise; nuclear stalemate
 核儿	pit
 核兒	pit
@@ -94027,7 +94118,6 @@ word姐	my big sister
 格列高利历	Gregorian calendar
 格列高利曆	Gregorian calendar
 格力	Gree
-格勒	laughing sound; glug-glug haha!
 格勒諾布爾	Grenoble
 格勒诺布尔	Grenoble
 格外	especially; particularly; even more than usual
@@ -94265,7 +94355,7 @@ word姐	my big sister
 案例法	case law
 案兵束甲	to rest weapons and loosen armor; to relax from fighting
 案卷	records; files; archives
-案发	to occur; to be discovered
+案发	to occur
 案发现场	crime scene
 案头	on one's desk
 案子	long table; counter
@@ -94277,7 +94367,7 @@ word姐	my big sister
 案牘	official documents or correspondence
 案由	main points of a case; brief
 案甲休兵	to put down weapon and let soldiers rest; to relax from fig…
-案發	to occur; to be discovered
+案發	to occur
 案發現場	crime scene
 案秤	counter scale; bench scale
 案称	counter scale
@@ -95163,7 +95253,6 @@ word姐	my big sister
 棗陽市	Zaoyang, a county-level city in Xiangyang City 襄陽市|襄阳市[Xian…
 棘	thorns
 棘手	thorny; intractable
-棘楚	thorny problem; troublesome affair
 棘皮动物	echinoderm, the phylum containing sea urchins, sea cucumber…
 棘皮動物	echinoderm, the phylum containing sea urchins, sea cucumber…
 棘輪	ratchet
@@ -95328,7 +95417,7 @@ word姐	my big sister
 植苗	tree planting
 植被	vegetation
 植髮	to get a hair transplant
-椎	hammer; mallet
+椎	variant of 槌[chui2]
 椎間盤	intervertebral disk
 椎间盘	intervertebral disk
 椎骨	vertebra
@@ -95627,6 +95716,7 @@ word姐	my big sister
 極辣	very spicy
 極道	yakuza
 極限	limit; extreme boundary
+極限主義	minimalism
 極限運動	extreme sport
 極點	extreme point; pole; the origin
 楷	model; pattern; regular script
@@ -96060,6 +96150,7 @@ word姐	my big sister
 樂亭縣	Laoting, a county in Tangshan City 唐山市[Tang2 shan1 Shi4], H…
 樂兒	see 樂子|乐子[le4 zi5]
 樂句	musical phrase
+樂呵	happy; cheerful
 樂呵呵	happily; giddily
 樂善好施	kind and charitable
 樂器	musical instrument
@@ -96662,6 +96753,7 @@ word姐	my big sister
 橘柑	tangerine; orange
 橘树	mandarin orange tree
 橘樹	mandarin orange tree
+橘猫	orange cat
 橘皮組織	cellulite
 橘皮组织	cellulite
 橘紅	orange; orange peel
@@ -96669,6 +96761,7 @@ word姐	my big sister
 橘红	orange; orange peel
 橘络	pith of mandarin orange
 橘色	orange
+橘貓	orange cat
 橘里橘气	lesbian-like
 橘里橘氣	lesbian-like
 橘錄	Ju Lu, a 12th-century Chinese treatise on citrus fruits and…
@@ -97336,7 +97429,7 @@ word姐	my big sister
 欢喜冤家	quarrelsome but loving couple
 欢声	cheers; cries of joy or approval
 欢声笑语	cheers and laughter
-欢天喜地	delighted; with great joy
+欢天喜地	overjoyed; in high spirits
 欢娱	to amuse; to divert; happy; joyful
 欢实	lively; full of vigor; vibrant
 欢宴	feast; celebration
@@ -97801,7 +97894,7 @@ word姐	my big sister
 歡呼雀躍	cheering excitedly; jubilant
 歡喜	happy; joyous; delighted; to like
 歡喜冤家	quarrelsome but loving couple
-歡天喜地	delighted; with great joy
+歡天喜地	overjoyed; in high spirits
 歡娛	to amuse; to divert; happy; joyful
 歡宴	feast; celebration
 歡容	happy; joyous
@@ -97848,6 +97941,7 @@ word姐	my big sister
 止步	to halt; to stop; to go no farther
 止汗剂	anti-perspirant
 止汗劑	anti-perspirant
+止渴	to quench one's thirst
 止滑	to prevent slipping; anti-slip
 止点	dead point; dead center
 止疼片	painkiller; analgesic
@@ -98267,6 +98361,7 @@ word姐	my big sister
 步骤	procedure; step
 武	martial; military
 武丁	Wu Ding, Shang dynasty king known from oracle bone inscript…
+武丑	comic role specializing in martial arts
 武举	successful military candidate in the imperial provincial ex…
 武义	see 武義縣|武义县[Wu3 yi4 Xian4]
 武义县	Wuyi, a county in Jinhua City 金華市|金华市[Jin1 hua2 Shi4], Zhej…
@@ -99271,7 +99366,6 @@ word姐	my big sister
 母婴室	baby care room; nursing room
 母嬰室	baby care room; nursing room
 母子	mother and child
-母子垂直感染	mother-to-infant transmission
 母带	master tape
 母帶	master tape
 母弹	parent shell
@@ -99680,7 +99774,8 @@ word姐	my big sister
 毛子国	Russia
 毛子國	Russia
 毛孔	pore
-毛孩子	child; kid; furry pet
+毛孩子	child; kid; pet
+毛小孩	pet; fur baby
 毛尖	maojian
 毛巾	towel
 毛廁	variant of 茅廁|茅厕[mao2 si5]
@@ -100116,7 +100211,6 @@ word姐	my big sister
 气动式	pneumatic
 气动控制	pneumatic control
 气动泵	pneumatic pump
-气动葫芦	pneumatic hoist pulley
 气动闸	pneumatic brake
 气势	imposing manner; loftiness; grandeur
 气势凌人	arrogant and overbearing
@@ -100316,7 +100410,6 @@ word姐	my big sister
 氣動式	pneumatic
 氣動控制	pneumatic control
 氣動泵	pneumatic pump
-氣動葫蘆	pneumatic hoist pulley
 氣動開關	pneumatic switch
 氣動閘	pneumatic brake
 氣勢	imposing manner; loftiness; grandeur
@@ -100777,6 +100870,7 @@ word姐	my big sister
 水曜日	Wednesday
 水杉	metasequoia
 水杨酸	salicylic acid
+水杯	cup; glass
 水果	fruit
 水果刀	paring knife; fruit knife
 水果捞	fruit medley in coconut milk – a chilled dessert consisting…
@@ -101215,9 +101309,7 @@ word姐	my big sister
 永興	see 永興縣|永兴县[Yong3 xing1 Xian4]
 永興縣	Yongxing, a county in Chenzhou City 郴州市[Chen1 zhou1 Shi4]…
 永訣	to part forever; eternal parting
-永訣式	funeral
 永诀	to part forever; eternal parting
-永诀式	funeral
 永豐	see 永豐縣|永丰县[Yong3 feng1 Xian4]
 永豐縣	Yongfeng, a county in Ji'an City 吉安市[Ji2 an1 Shi4], Jiangxi
 永貞內禪	Yongzhen abdication of 805
@@ -101247,7 +101339,6 @@ word姐	my big sister
 氾濫	to overflow; to inundate; to flood
 氿	mountain spring
 汀	sandbar; shoal; sandbank
-汀曲	a bend in a stream
 汀洲	shoal; islet in a stream
 汀渚	shoal; islet in a stream
 汀線	lines formed by waves on a beach
@@ -101339,7 +101430,7 @@ word姐	my big sister
 求饶	to beg for mercy
 汅	old variant of 沔[mian3]
 汆	quick-boil; to boil for a short time
-汇	to remit; to converge; to exchange
+汇	to converge; to flow together
 汇业财经集团	Delta Asia Financial Group
 汇业银行	Banco Delta Asia S.A.R.L., Macau
 汇丰	Hong Kong and Shanghai Banking Corporation
@@ -101360,7 +101451,7 @@ word姐	my big sister
 汇总	variant of 彙總|汇总[hui4 zong3]
 汇总表	summary table
 汇报	to report; to give an account of
-汇拢	to collect; to gather
+汇拢	to gather together; to bring together
 汇整	to collect and organize; to archive
 汇映	joint screening
 汇款	to remit money; remittance
@@ -101378,7 +101469,7 @@ word姐	my big sister
 汇聚	convergence; to come together
 汇费	remittance fee
 汇金	finance
-汇集	to collect; to compile; to converge
+汇集	to bring together; to come together
 汈	(used in place names)
 汉	man
 汉中	see 漢中市|汉中市[Han4 zhong1 Shi4]
@@ -101765,8 +101856,7 @@ word姐	my big sister
 汤姆斯杯	Thomas Cup
 汤姆索亚历险记	Adventures of Tom Sawyer by Mark Twain
 汤姆逊	Thomson
-汤婆	hot-water bottle
-汤婆子	hot-water bottle
+汤婆子	hot-water bed warmer
 汤川	Yukawa
 汤川秀树	YUKAWA Hideki, Japanese theoretical physicist and Nobel lau…
 汤料	raw materials for making soup
@@ -102075,7 +102165,6 @@ word姐	my big sister
 沉痼	chronic illness
 沉痾	chronic illness; deep-rooted problem; longstanding issue
 沉着	steady; calm and collected
-沉着应战	to remain calm in the face of adversity
 沉睡	to be fast asleep
 沉积	sediment; deposit; sedimentation
 沉积作用	sedimentation
@@ -102096,7 +102185,6 @@ word姐	my big sister
 沉船事故	a shipwreck; a sinking
 沉落	to sink; to fall
 沉著	steady; calm and collected
-沉著應戰	to remain calm in the face of adversity
 沉迷	to be engrossed; to be absorbed with
 沉邃	deep and profound
 沉郁	melancholy; gloomy
@@ -102136,8 +102224,8 @@ word姐	my big sister
 沐浴花	shower puff; shower sponge
 沐浴露	shower gel
 沐猴而冠	lit. a monkey wearing a hat
-沐雨栉风	to work unceasingly regardless of the weather
-沐雨櫛風	to work unceasingly regardless of the weather
+沐雨栉风	see 櫛風沐雨|栉风沐雨[zhi4 feng1 mu4 yu3]
+沐雨櫛風	see 櫛風沐雨|栉风沐雨[zhi4 feng1 mu4 yu3]
 沒	drowned; to end; to die; to inundate
 沒sei了	see 沒誰了|没谁了[mei2 sei2 le5]
 沒上沒下	no respect for seniors
@@ -103741,8 +103829,8 @@ word姐	my big sister
 泥濘	muddy; mud
 泥灰	lime plaster
 泥炭	peat
-泥炭藓	matted sphagnum moss
-泥炭蘚	matted sphagnum moss
+泥炭藓	sphagnum moss
+泥炭蘚	sphagnum moss
 泥煤	peat
 泥牛入海	lit. a clay ox enters the sea; fig. to disappear with no ho…
 泥犁	Naraka
@@ -104723,12 +104811,12 @@ word姐	my big sister
 活該	serve sb right; deservedly; ought
 活计	handicraft; needlework; work
 活该	serve sb right; deservedly; ought
-活跃	active; lively; excited; to enliven
+活跃	active; lively
 活跃分子	active member; activist
 活路	through road; way out
 活蹦乱跳	to leap and frisk about; lively
 活蹦亂跳	to leap and frisk about; lively
-活躍	active; lively; excited; to enliven
+活躍	active; lively
 活躍分子	active member; activist
 活錢	cash on hand; readily available funds
 活钱	cash on hand; readily available funds
@@ -104857,6 +104945,7 @@ word姐	my big sister
 流弹	stray bullet
 流彈	stray bullet
 流形	manifold
+流心	runny filling; runny center
 流感	flu; influenza
 流感季	flu season
 流感疫苗	influenza vaccine
@@ -106193,8 +106282,6 @@ word姐	my big sister
 消除對婦女一切形式歧視公約	Convention on the Elimination of All Forms of Discriminatio…
 消除歧义	to disambiguate
 消除歧義	to disambiguate
-消除鋸齒	anti-alias
-消除锯齿	anti-alias
 消隐	to hide; to retreat into privacy
 消隱	to hide; to retreat into privacy
 消音	to silence
@@ -106865,6 +106952,7 @@ word姐	my big sister
 深入顯出	see 深入淺出|深入浅出[shen1 ru4 qian3 chu1]
 深切	deeply felt; heartfelt; sincere
 深刻	profound; deep; deep-going
+深加工	to process into more refined products
 深化	to deepen; to intensify
 深厚	deep; profound
 深县	Shen county in Hebei
@@ -107743,7 +107831,7 @@ word姐	my big sister
 温度	temperature
 温度梯度	temperature gradient
 温度表	thermometer
-温度计	thermometer; thermograph
+温度计	thermometer
 温得和克	Windhoek, capital of Namibia
 温情	tenderness; warmth; warmhearted
 温情脉脉	full of tender feelings; tender-hearted
@@ -108241,8 +108329,7 @@ word姐	my big sister
 湯姆斯杯	Thomas Cup
 湯姆索亞歷險記	Adventures of Tom Sawyer by Mark Twain
 湯姆遜	Thomson
-湯婆	hot-water bottle
-湯婆子	hot-water bottle
+湯婆子	hot-water bed warmer
 湯川	Yukawa
 湯川秀樹	YUKAWA Hideki, Japanese theoretical physicist and Nobel lau…
 湯料	raw materials for making soup
@@ -108272,6 +108359,7 @@ word姐	my big sister
 湼	variant of 涅[nie4]
 湾	bay; gulf; to cast anchor; to moor
 湾仔	Wan Chai district of Hong Kong
+湾区	bay area
 湾沚	see 灣沚區|湾沚区[Wan1 zhi3 Qu1]
 湾沚区	Wanzhi, a district of Wuhu City 蕪湖市|芜湖市[Wu2 hu2 Shi4], Anhui
 湾环	twisting river
@@ -108511,7 +108599,7 @@ word姐	my big sister
 溫度	temperature
 溫度梯度	temperature gradient
 溫度表	thermometer
-溫度計	thermometer; thermograph
+溫度計	thermometer
 溫得和克	Windhoek, capital of Namibia
 溫情	tenderness; warmth; warmhearted
 溫情脈脈	full of tender feelings; tender-hearted
@@ -108689,7 +108777,7 @@ word姐	my big sister
 滋事	to cause trouble
 滋养	to nourish
 滋养层	trophoblastic layer; trophoderm
-滋味	taste; flavor; feeling
+滋味	taste; flavor; feeling; experience
 滋扰	to cause trouble
 滋擾	to cause trouble
 滋水枪	water gun
@@ -108840,6 +108928,7 @@ word姐	my big sister
 滚床单	to have sex
 滚开	to boil; boiling hot
 滚彩蛋	egg rolling
+滚木	log rolled down from a height to attack the enemy
 滚水	boiling water
 滚沸	to boil
 滚油煎心	to suffer mental anguish
@@ -108869,6 +108958,7 @@ word姐	my big sister
 滞期费	demurrage charge
 滞留	to remain in; to be stranded
 滞留锋	stationary front
+滞空	to remain airborne
 滞纳	overdue; in arrears
 滞纳金	overdue fine; late fine
 滞胀	stagflation
@@ -108895,7 +108985,6 @@ word姐	my big sister
 满员	full complement; at full strength
 满嘴	a full mouth of
 满嘴喷粪	to talk bullshit
-满嘴起疱	to have lips covered in blisters
 满嘴跑火车	to have a glib tongue; to talk big
 满嘴跑舌头	to talk without thinking; to drivel
 满园春色	everything in the garden is lovely
@@ -109011,7 +109100,7 @@ word姐	my big sister
 滤芯	filter cartridge; filter
 滤过	to filter
 滤锅	colander
-滤镜	filter
+滤镜	optical filter; filter
 滤除	to filter out
 滤饼	filtrate
 滥	overflowing; excessive
@@ -109082,6 +109171,7 @@ word姐	my big sister
 滯期費	demurrage charge
 滯留	to remain in; to be stranded
 滯留鋒	stationary front
+滯空	to remain airborne
 滯納	overdue; in arrears
 滯納金	overdue fine; late fine
 滯脹	stagflation
@@ -109176,6 +109266,7 @@ word姐	my big sister
 滾子軸承	roller bearing
 滾床單	to have sex
 滾彩蛋	egg rolling
+滾木	log rolled down from a height to attack the enemy
 滾水	boiling water
 滾沸	to boil
 滾油煎心	to suffer mental anguish
@@ -109218,7 +109309,6 @@ word姐	my big sister
 滿員	full complement; at full strength
 滿嘴	a full mouth of
 滿嘴噴糞	to talk bullshit
-滿嘴起皰	to have lips covered in blisters
 滿嘴跑火車	to have a glib tongue; to talk big
 滿嘴跑舌頭	to talk without thinking; to drivel
 滿園春色	everything in the garden is lovely
@@ -109421,8 +109511,8 @@ word姐	my big sister
 漏洩	a leak
 漏洩天機	to divulge the will of heaven; to leak a secret
 漏电	to leak electricity
-漏稅	tax evasion
-漏税	tax evasion
+漏稅	to evade taxes
+漏税	to evade taxes
 漏網之魚	a fish that escaped the net
 漏網游魚	see 漏網之魚|漏网之鱼[lou4 wang3 zhi1 yu2]
 漏网之鱼	a fish that escaped the net
@@ -110041,6 +110131,7 @@ word姐	my big sister
 潸然淚下	to shed silent tears
 潺	flow; trickle
 潺潺	murmur; babble
+潺菜	Malabar spinach
 潼	high; name of a pass
 潼关	see 潼關縣|潼关县[Tong2 guan1 Xian4]
 潼关县	Tongguan, a county in Weinan City 渭南市[Wei4 nan2 Shi4], Shaa…
@@ -110512,7 +110603,7 @@ word姐	my big sister
 濾芯	filter cartridge; filter
 濾過	to filter
 濾鍋	colander
-濾鏡	filter
+濾鏡	optical filter; filter
 濾除	to filter out
 濾餅	filtrate
 濿	variant of 砅[li4]
@@ -110701,6 +110792,7 @@ word姐	my big sister
 灢	muddy; thick, muddy water
 灣	bay; gulf; to cast anchor; to moor
 灣仔	Wan Chai district of Hong Kong
+灣區	bay area
 灣沚	see 灣沚區|湾沚区[Wan1 zhi3 Qu1]
 灣沚區	Wanzhi, a district of Wuhu City 蕪湖市|芜湖市[Wu2 hu2 Shi4], Anhui
 灣環	twisting river
@@ -110839,7 +110931,7 @@ word姐	my big sister
 火炮	cannon; gun; artillery
 火烈鳥	flamingo
 火烈鸟	flamingo
-火烛	fire and candles
+火烛	anything liable to cause a fire
 火烧	to set fire to; to burn down
 火烧云	nuée ardente
 火烧火燎	restless with anxiety
@@ -110857,7 +110949,7 @@ word姐	my big sister
 火燒眉毛	lit. the fire burns one's eyebrows; fig. desperate situation
 火燒雲	nuée ardente
 火燙	burning hot; fiery
-火燭	fire and candles
+火燭	anything liable to cause a fire
 火爆	fiery; popular; flourishing
 火爐	stove
 火牆	firewall
@@ -111421,14 +111513,14 @@ word姐	my big sister
 炒冷飯	to stir-fry leftover rice
 炒冷饭	to stir-fry leftover rice
 炒勺	wok with a long handle; wok spatula
-炒匯	to speculate in foreign currency
+炒匯	to speculate in foreign exchange
 炒地皮	to speculate in building land
 炒家	speculator
 炒房	to speculate in real estate
 炒更	to moonlight
 炒气氛	to liven up the atmosphere
 炒氣氛	to liven up the atmosphere
-炒汇	to speculate in foreign currency
+炒汇	to speculate in foreign exchange
 炒热	to raise prices by speculation
 炒热气氛	to liven up the atmosphere
 炒熱	to raise prices by speculation
@@ -111468,6 +111560,7 @@ word姐	my big sister
 炙	to broil; to roast
 炙手可热	lit. burn your hand, feel the heat
 炙手可熱	lit. burn your hand, feel the heat
+炙烤	to scorch
 炙热	extremely hot; blazing; burning
 炙熱	extremely hot; blazing; burning
 炜	glowing; bright; brilliant
@@ -112649,6 +112742,7 @@ word姐	my big sister
 無形貿易	invisibles
 無形輸出	invisible export
 無影無蹤	without a trace
+無影腳	Shadowless Kick
 無往不利	to be successful in every endeavor
 無後	to have no descendants; to have no son to continue one's li…
 無後坐力炮	recoilless rifle
@@ -112778,6 +112872,7 @@ word姐	my big sister
 無用	useless; worthless
 無用之樹	useless person
 無由	to be unable; no reason to ...
+無畏	fearless; undaunted
 無異	nothing other than
 無疑	undoubtedly; without doubt
 無疾而終	to die without illness
@@ -113336,6 +113431,8 @@ word姐	my big sister
 煮饭	to cook
 煰	dry
 煲	deep cooking pot
+煲剧	to binge-watch a TV series
+煲劇	to binge-watch a TV series
 煲汤	to make soup; slow-simmered soup
 煲湯	to make soup; slow-simmered soup
 煲电话粥	to talk endlessly on the phone
@@ -113727,6 +113824,7 @@ word姐	my big sister
 熹	bright; warm
 熹平石經	Xiping steles, calligraphic work on carved steles of the Ea…
 熹平石经	Xiping steles, calligraphic work on carved steles of the Ea…
+熹微	faint; pale
 熾	to burn; to blaze; splendid
 熾烈	burning fiercely; flaming; blazing
 熾熱	red-hot; glowing; blazing
@@ -113908,7 +114006,6 @@ word姐	my big sister
 燕尾服	swallow-tailed coat; tails
 燕尾蝶	swallowtail butterfly
 燕山	Yan mountain range across north Hebei
-燕梳	insurance
 燕科	Hirundinidae
 燕窝	edible bird's nest
 燕窩	edible bird's nest
@@ -115073,7 +115170,7 @@ word姐	my big sister
 牴牾	variant of 抵牾[di3 wu3]
 牴触	variant of 抵觸|抵触[di3 chu4]
 牴觸	variant of 抵觸|抵触[di3 chu4]
-牵	to lead along; to pull; to involve
+牵	to lead; to pull; to take or hold
 牵一发而动全身	lit. pulling a single hair makes the whole body move
 牵制	to control; to curb; to restrict
 牵动	to affect
@@ -115103,7 +115200,7 @@ word姐	my big sister
 牵红线	to play matchmaker
 牵线	to pull strings; to manipulate
 牵线人	sb who pulls strings to get things done
-牵绊	to bind; to yoke; to impede
+牵绊	to tie down; to constrain
 牵绳	tow rope
 牵缠	to involve; to entangle sb
 牵羊担酒	pulling a lamb and bringing wine on a carrying pole; fig. t…
@@ -115352,7 +115449,7 @@ word姐	my big sister
 牻牛儿苗科	Geraniaceae
 牻牛兒苗科	Geraniaceae
 牼	shank bone of ox
-牽	to lead along; to pull; to involve
+牽	to lead; to pull; to take or hold
 牽一髮而動全身	lit. pulling a single hair makes the whole body move
 牽制	to control; to curb; to restrict
 牽動	to affect
@@ -115378,7 +115475,7 @@ word姐	my big sister
 牽牛花	white-edged morning glory
 牽紅線	to play matchmaker
 牽累	to weigh down; to trouble
-牽絆	to bind; to yoke; to impede
+牽絆	to tie down; to constrain
 牽線	to pull strings; to manipulate
 牽線人	sb who pulls strings to get things done
 牽繩	tow rope
@@ -116093,7 +116190,7 @@ word姐	my big sister
 猓	monkey
 猕	used in 獼猴|猕猴[mi2 hou2]
 猕猴	macaque
-猕猴桃	kiwi fruit; Chinese gooseberry
+猕猴桃	kiwifruit; Chinese gooseberry
 猖	ferocious
 猖乱	wild and disorderly
 猖亂	wild and disorderly
@@ -116688,7 +116785,7 @@ word姐	my big sister
 獻金	to donate money; contribution
 獼	used in 獼猴|猕猴[mi2 hou2]
 獼猴	macaque
-獼猴桃	kiwi fruit; Chinese gooseberry
+獼猴桃	kiwifruit; Chinese gooseberry
 獾	variant of 獾[huan1]
 玀	used in 豬玀|猪猡[zhu1 luo2]
 玁	variant of 獫|猃[xian3]
@@ -117340,8 +117437,10 @@ word姐	my big sister
 玳瑁	hawksbill turtle; tortoiseshell
 玳瑁壳	tortoise shell
 玳瑁殼	tortoise shell
+玳瑁猫	tortoiseshell cat
 玳瑁眼鏡	hawksbill shell-rimmed eyeglasses
 玳瑁眼镜	hawksbill shell-rimmed eyeglasses
+玳瑁貓	tortoiseshell cat
 玶	name of one kind of jade
 玷	blemish; disgrace; flaw in jade
 玷污	to stain; to sully; to tarnish
@@ -118726,7 +118825,7 @@ word姐	my big sister
 甘蓝菜	cabbage
 甘蔗	sugar cane
 甘蔗渣	bagasse
-甘薯	sweet potato; Ipomoea batatas
+甘薯	sweet potato
 甘藍	cabbage; Chinese broccoli; gai larn
 甘藍型油菜	oilseed rape
 甘藍菜	cabbage
@@ -118823,6 +118922,7 @@ word姐	my big sister
 甞	old variant of 嘗|尝[chang2]
 生	to grow; to give birth; to produce; to be born
 生下	to give birth to
+生不如死	to suffer so much that one would rather be dead; better off…
 生不逢时	born at the wrong time; unlucky
 生不逢時	born at the wrong time; unlucky
 生丝	raw silk
@@ -119165,6 +119265,7 @@ word姐	my big sister
 生理盐水	saline
 生理鹽水	saline
 生生不息	to grow and multiply without end
+生生世世	life after life; through all one's lifetimes; forever
 生產	to produce; to manufacture
 生產企業	manufacturer
 生產力	production capability
@@ -119293,7 +119394,7 @@ word姐	my big sister
 產前檢查	prenatal checkup; antenatal examination
 產區	place of production
 產卵	to lay eggs
-產品	goods; merchandise; product
+產品	product
 產品結構	product mix; product portfolio; composition of a company's…
 產品經理	product manager
 產地	source; place of origin
@@ -119758,7 +119859,7 @@ word姐	my big sister
 电动机	electric motor
 电动牙刷	electric toothbrush
 电动玩具	battery-powered toy; video game
-电动葫芦	electric chain pulley block
+电动葫芦	electric hoist
 电动车	electric vehicle
 电化学	electrochemistry
 电化教育	multimedia education; abbr. to 電教|电教
@@ -119779,7 +119880,7 @@ word姐	my big sister
 电器	appliance; device
 电场	electric field
 电塔	electricity pylon
-电子	electronic; electron
+电子	electron; electronic
 电子业	electronics industry
 电子书	electronic book; e-book
 电子云	electron cloud
@@ -120030,7 +120131,7 @@ word姐	my big sister
 电驴子	motorcycle
 电驿	relay
 电鳐	electric ray
-电鳗	electric eel
+电鳗	electric eel; often pr. [dian4man4]
 电鸡	e-bike
 男	male
 男丁	adult male
@@ -120181,6 +120282,7 @@ word姐	my big sister
 画地自限	lit. to draw a line on the ground to keep within
 画坛	painting world; painting circles
 画外音	voice-over; background narration
+画大饼	to make empty promises; to paint an unrealistically rosy pi…
 画室	artist's studio; atelier
 画家	painter
 画展	art exhibition
@@ -120532,7 +120634,7 @@ word姐	my big sister
 番茄醬	ketchup; tomato sauce
 番荔枝	custard apple; soursop
 番菜	Western-style food; foreign food
-番薯	sweet potato; yam
+番薯	sweet potato
 番號	number of military unit
 番邦	foreign land; alien nation
 番鴨	Muscovy duck
@@ -120556,6 +120658,7 @@ word姐	my big sister
 畫報	illustrated magazine
 畫壇	painting world; painting circles
 畫外音	voice-over; background narration
+畫大餅	to make empty promises; to paint an unrealistically rosy pi…
 畫室	artist's studio; atelier
 畫家	painter
 畫展	art exhibition
@@ -121461,10 +121564,8 @@ word姐	my big sister
 瘘管	fistula
 瘙	itch; old term for scabies
 瘙痒	to itch; itchiness
-瘙痒病	scrapie
 瘙痒症	pruritus; itchy skin
 瘙癢	to itch; itchiness
-瘙癢病	scrapie
 瘙癢症	pruritus; itchy skin
 瘚	to hiccup; the humours of the body
 瘛	used in 瘛瘲|瘛疭[chi4 zong4]
@@ -121525,6 +121626,7 @@ word姐	my big sister
 瘪螺痧	cholera
 瘪陷	deflated
 瘫	paralyzed
+瘫坐	to slump into a sitting position; to sit slumped
 瘫子	paralyzed person
 瘫痪	to suffer paralysis
 瘫软	limp; weak
@@ -121649,6 +121751,7 @@ word姐	my big sister
 癯瘦	thin; emaciated
 癰	carbuncle
 癱	paralyzed
+癱坐	to slump into a sitting position; to sit slumped
 癱子	paralyzed person
 癱瘓	to suffer paralysis
 癱軟	limp; weak
@@ -122800,7 +122903,7 @@ word姐	my big sister
 百勝難慮敵，三折乃良醫	one gains very little insight into one's enemy from a hundr…
 百勝餐飲	Tricon Global Restaurants
 百勝餐飲集團	Yum! Brands, Inc., American fast food corporation operating…
-百匯	parfait
+百匯	parfait; buffet
 百十	a hundred or so
 百卉千葩	myriad plants and flowers; rich and colorful
 百发百中	one hundred shots, one hundred hits
@@ -122906,7 +123009,7 @@ word姐	my big sister
 百步穿杨	to shoot with great precision
 百步穿楊	to shoot with great precision
 百歲老人	centenarian
-百汇	parfait
+百汇	parfait; buffet
 百洁布	scouring pad; kitchen sponge
 百济	Paekche or Baekje, one of the Korean Three Kingdoms
 百潔布	scouring pad; kitchen sponge
@@ -123168,7 +123271,7 @@ word姐	my big sister
 皒皒	white
 皓	spotlessly white
 皓白	snow-white; spotless
-皓首	white head of hair; fig. old person
+皓首	white head of hair; old age
 皓首苍颜	white hair and gray sunken cheeks; decrepit old age
 皓首蒼顏	white hair and gray sunken cheeks; decrepit old age
 皓齒	white teeth
@@ -123376,7 +123479,7 @@ word姐	my big sister
 盂縣	Yu County or Yuxian, a county in Yangquan City 陽泉市|阳泉市[Yang…
 盂蘭盆	see 盂蘭盆會|盂兰盆会[Yu2 lan2 pen2 hui4]
 盂蘭盆會	Feast of All Souls
-盃	trophy cup
+盃	variant of 杯[bei1] (e.g. 獎盃|奖杯[jiang3 bei1], 世界盃|世界杯[shi4 j…
 盅	handleless cup; goblet
 盆	basin; flower pot
 盆友	friend
@@ -124389,6 +124492,7 @@ word姐	my big sister
 相匹敌	to be a match for; to rival; to be comparable to
 相匹敵	to be a match for; to rival; to be comparable to
 相反	opposite; contrary
+相变	phase transition
 相合	to conform to; to fit with
 相同	identical; same
 相向	facing one another; face-to-face
@@ -124475,6 +124579,8 @@ word姐	my big sister
 相持	locked in a stalemate
 相持不下	at a stalemate; deadlocked
 相接	to merge with; interlinking
+相控阵	phased array
+相控陣	phased array
 相提並論	to discuss two disparate things together; to mention on equ…
 相提并论	to discuss two disparate things together; to mention on equ…
 相撞	collision; crash; to crash together
@@ -124554,6 +124660,7 @@ word姐	my big sister
 相角	photo corner; phase angle
 相認	to know each other; to recognize
 相識	to get to know each other
+相變	phase transition
 相认	to know each other; to recognize
 相识	to get to know each other
 相貌	facial features; looks
@@ -125101,8 +125208,8 @@ word姐	my big sister
 眼不見，心不煩	what the eye doesn't see, the heart doesn't grieve over
 眼不见为净	what remains unseen is deemed to be clean
 眼不见，心不烦	what the eye doesn't see, the heart doesn't grieve over
-眼不轉睛	with fixed attention
-眼不转睛	with fixed attention
+眼不轉睛	see 目不轉睛|目不转睛[mu4 bu4 zhuan3 jing1]
+眼不转睛	see 目不轉睛|目不转睛[mu4 bu4 zhuan3 jing1]
 眼中	in eyes
 眼中刺	a thorn in one's eye
 眼中釘	a thorn in one's side
@@ -125194,6 +125301,7 @@ word姐	my big sister
 眼睛吃冰淇淋	to be checking out the hotties
 眼睜睜	to stare blankly
 眼睫毛	eyelashes
+眼瞎	blind; unable to see
 眼瞎耳聋	to be deaf and blind
 眼瞎耳聾	to be deaf and blind
 眼瞓	sleepy
@@ -125365,6 +125473,7 @@ word姐	my big sister
 着落	whereabouts; place to settle
 着衣	to get dressed
 着装	to dress; dress; clothes; outfit
+着调	reasonable; sensible
 着边	relevant; to the point
 着边儿	erhua variant of 著邊|着边[zhao2 bian1]
 着迷	to be fascinated; to be captivated
@@ -125427,8 +125536,8 @@ word姐	my big sister
 睡乡	sleep; the land of Nod; dreamland
 睡午覺	to have a nap
 睡午觉	to have a nap
-睡回笼觉	to go back to sleep; to sleep in
-睡回籠覺	to go back to sleep; to sleep in
+睡回笼觉	to go back to sleep after waking up
+睡回籠覺	to go back to sleep after waking up
 睡夢	sleep; slumber
 睡夢中	in one's sleep
 睡姿	sleeping posture
@@ -125976,6 +126085,7 @@ word姐	my big sister
 短文	short piece; article; short essay
 短斤缺两	to give short weight
 短斤缺兩	to give short weight
+短日照植物	short-day plant
 短时储存	short-term storage; store
 短时间	short term; short time
 短時儲存	short-term storage; store
@@ -126509,14 +126619,14 @@ word姐	my big sister
 研判	to study and come to a conclusion
 研制	to research and manufacture; to research and to develop
 研华	Advantech, technology company
-研发	research and development; to develop
+研发	research and development
 研定	to consider and decide
 研所	abbr. for 研究所[yan2 jiu1 suo3]
 研拟	to investigate and plan forward
 研擬	to investigate and plan forward
 研析	to analyze; research
 研求	to study; to probe
-研發	research and development; to develop
+研發	research and development
 研磨	milling; to grind
 研磨料	abrasive
 研磨材料	abrasive; grinding material
@@ -126755,9 +126865,11 @@ word姐	my big sister
 破身	to lose one's virginity
 破釜沉舟	lit. to break the cauldrons and sink the boats; fig. to cut…
 破鈔	to spend money
+破銅爛鐵	scrap metal; worthless junk
 破鏡	broken mirror; fig. broken marriage
 破鏡重圓	the two halves of the broken mirror are rejoined
 破钞	to spend money
+破铜烂铁	scrap metal; worthless junk
 破镜	broken mirror; fig. broken marriage
 破镜重圆	the two halves of the broken mirror are rejoined
 破門	to burst or force open a door
@@ -127402,7 +127514,6 @@ word姐	my big sister
 碾子山	see 碾子山區|碾子山区[Nian3 zi5 shan1 Qu1]
 碾子山区	Nianzishan, a district of Qiqihar City 齊齊哈爾市|齐齐哈尔市[Qi2 qi2…
 碾子山區	Nianzishan, a district of Qiqihar City 齊齊哈爾市|齐齐哈尔市[Qi2 qi2…
-碾槌	pestle
 碾盘	millstone
 碾盤	millstone
 碾砣	roller
@@ -127976,7 +128087,7 @@ word姐	my big sister
 社牛	extreme extrovert; socially fearless person
 社畜	corporate drone
 社科	social science
-社科院	Academy of Social Sciences
+社科院	Chinese Academy of Social Sciences
 社稷	state; country
 社維法	public order laws
 社维法	public order laws
@@ -129795,6 +129906,7 @@ word姐	my big sister
 称之为	to call it...; known as...
 称作	to be called; to be known as
 称做	to be called; to be known as
+称兄道弟	to be buddy-buddy with each other
 称号	name; term of address; title
 称呼	to call; to address as
 称多	see 稱多縣|称多县[Chen4 duo1 Xian4]
@@ -130139,6 +130251,7 @@ word姐	my big sister
 稱之為	to call it...; known as...
 稱作	to be called; to be known as
 稱做	to be called; to be known as
+稱兄道弟	to be buddy-buddy with each other
 稱呼	to call; to address as
 稱多	see 稱多縣|称多县[Chen4 duo1 Xian4]
 稱多縣	Chindu, a county in Yushu Tibetan Autonomous Prefecture 玉樹藏…
@@ -130574,8 +130687,8 @@ word姐	my big sister
 空地	vacant land; open space
 空地导弹	air-to-surface missile
 空地導彈	air-to-surface missile
-空城計	the empty city stratagem; double bluff
-空城计	the empty city stratagem; double bluff
+空城計	the Empty City Stratagem; double bluff
+空城计	the Empty City Stratagem; double bluff
 空域	airspace
 空壳	empty shell
 空壳公司	shell company; shell corporation
@@ -130657,6 +130770,7 @@ word姐	my big sister
 空气污染	air pollution
 空气流	flow of air; draft
 空气流通	ventilation; air circulation
+空气清新剂	air freshener
 空气炸锅	air fryer
 空气调节	air conditioning
 空气调节器	air conditioner
@@ -130669,6 +130783,7 @@ word姐	my big sister
 空氣流	flow of air; draft
 空氣流通	ventilation; air circulation
 空氣淨化器	air purifier
+空氣清新劑	air freshener
 空氣炸鍋	air fryer
 空氣調節	air conditioning
 空氣調節器	air conditioner
@@ -131352,7 +131467,7 @@ word姐	my big sister
 竖起大拇指	to give a thumbs-up
 竖起耳朵	to prick up one's ears; to strain to hear sth
 竖钩	vertical stroke with a hook at the end
-站	station; to stand; to halt; to stop
+站	to stand; to stop; to halt
 站不住脚	ill-founded; groundless
 站不住腳	ill-founded; groundless
 站住	to come to a stop; to halt
@@ -132094,7 +132209,7 @@ word姐	my big sister
 笼嘴	muzzle
 笼头	headstall; bridle
 笼子	cage; basket; container
-笼屉	bamboo steamer
+笼屉	steamer basket
 笼槛	cage
 笼火	to make a fire
 笼络	to coax; to beguile; to win over
@@ -132212,6 +132327,7 @@ word姐	my big sister
 等效百万吨当量	equivalent megatonnage
 等效百萬噸當量	equivalent megatonnage
 等於	to equal; to be tantamount to
+等死	to wait to die
 等比	geometric
 等比数列	geometric sequence
 等比數列	geometric sequence
@@ -133216,7 +133332,7 @@ word姐	my big sister
 籠	to envelop; to cover; large box
 籠嘴	muzzle
 籠子	cage; basket; container
-籠屜	bamboo steamer
+籠屜	steamer basket
 籠檻	cage
 籠火	to make a fire
 籠絡	to coax; to beguile; to win over
@@ -133811,6 +133927,8 @@ word姐	my big sister
 精神错乱	insanity
 精神領袖	spiritual leader; religious leader
 精神领袖	spiritual leader; religious leader
+精神食粮	food for the mind; spiritual nourishment
+精神食糧	food for the mind; spiritual nourishment
 精神飽滿	full of vigor; lively
 精神饱满	full of vigor; lively
 精简	to simplify; to reduce
@@ -133959,7 +134077,7 @@ word姐	my big sister
 糖皮質激素	glucocorticosteroid
 糖皮质激素	glucocorticosteroid
 糖稀	maltose syrup
-糖类	sugar
+糖类	types of sugar
 糖粉	icing sugar; confectioner's sugar; powdered sugar
 糖精	saccharin
 糖脂	glycolipid
@@ -133980,7 +134098,7 @@ word姐	my big sister
 糖醋魚	sweet and sour fish
 糖醋鱼	sweet and sour fish
 糖霜	frosting; icing
-糖類	sugar
+糖類	types of sugar
 糖飴	malt sugar; maltose
 糖饴	malt sugar; maltose
 糖高粱	sweet sorghum
@@ -134425,7 +134543,7 @@ word姐	my big sister
 紅花	safflower
 紅花崗	see 紅花崗區|红花岗区[Hong2 hua1 gang3 Qu1]
 紅花崗區	Honghuagang, a district of Zunyi City 遵義市|遵义市[Zun1 yi4 Shi4…
-紅苕	sweet potato or yam
+紅苕	sweet potato
 紅茶	black tea
 紅茶菌	kombucha
 紅菜頭	beet; beetroot; carrot
@@ -134509,6 +134627,7 @@ word姐	my big sister
 紋喉鳳鶥	stripe-throated yuhina
 紋喉鵯	stripe-throated bulbul
 紋層	lamina; lamella; lamination
+紋波	ripple
 紋理	vein lines; grain
 紋章	coat of arms
 紋絲	tiny bit; a jot; whisker
@@ -134699,7 +134818,7 @@ word姐	my big sister
 紙人	human figure made of paper or papier-mâché
 紙人紙馬	paper dolls for ritual use in the shape of people or animals
 紙包不住火	the truth will come out eventually; a secret can't be kept…
-紙包飲品	juice box; drink in a carton
+紙包飲品	drink in a carton
 紙品	paper products; stationery
 紙團	crumpled paper ball
 紙型	paper matrix in which type is set
@@ -135293,6 +135412,7 @@ word姐	my big sister
 組合	to assemble; to combine; to compose
 組合拳	a combination of punches
 組合數學	combinatorial mathematics
+組合語言	assembly language
 組合論	combinatorics
 組合音響	hi-fi system; stereo sound system
 組員	group member
@@ -135791,7 +135911,7 @@ word姐	my big sister
 經幡	Tibetan prayer flag
 經幢	Buddhist stone pillar
 經年	for years; year after year
-經年累月	for years; over the years
+經年累月	for years; over a long period of time
 經度	longitude
 經得起	to be able to withstand
 經手	to pass through one's hands; to handle; to deal with
@@ -136050,7 +136170,7 @@ word姐	my big sister
 維岡	Wigan, town in England
 維度	dimension; dimensionality
 維德角	Cape Verde
-維恩圖解	Venn diagram
+維恩圖	Venn diagram
 維拉	Vala
 維拉港	Port Vila, capital of Vanuatu
 維持	to keep; to maintain; to preserve
@@ -136404,6 +136524,7 @@ word姐	my big sister
 線性算子	linear operator
 線性系統	linear system
 線性規劃	linear programming
+線束	wiring harness
 線桿	telephone pole; utility pole
 線條	line
 線段	line segment
@@ -136527,6 +136648,7 @@ word姐	my big sister
 緩發中子	delayed neutron
 緩緩	slowly; unhurriedly
 緩聘	to defer employment
+緩苗	to recover from transplant shock
 緩衝	buffer; to cushion
 緩衝器	buffer
 緩解	to bring relief; to alleviate
@@ -136788,7 +136910,8 @@ word姐	my big sister
 總方針	general policy; overall guidelines
 總是	always
 總書記	general secretary
-總會三明治	club sandwich
+總會	central organization overseeing local branches; headquarters
+總會三明治	variant of 總匯三明治|总汇三明治[zong3 hui4 san1 ming2 zhi4])
 總會會長	president of the association
 總有	inevitably there will be
 總桿賽	stroke play
@@ -136820,7 +136943,7 @@ word姐	my big sister
 總統府	presidential palace
 總統選舉	presidential election
 總經理	general manager; CEO
-總線	computer bus
+總線	bus
 總編	chief editor; abbr. for 總編輯|总编辑
 總編輯	chief editor
 總署	general office
@@ -136977,7 +137100,6 @@ word姐	my big sister
 繞彎兒	to go for a walk around
 繞彎子	lit. to go on a long detour
 繞彎子兒	lit. to go on a long detour
-繞手	thorny issue; tricky case
 繞梁三日	reverberates around the rafters for three days; fig. sonoro…
 繞流	turbulence
 繞組	coil
@@ -137423,7 +137545,7 @@ word姐	my big sister
 红花	safflower
 红花岗	see 紅花崗區|红花岗区[Hong2 hua1 gang3 Qu1]
 红花岗区	Honghuagang, a district of Zunyi City 遵義市|遵义市[Zun1 yi4 Shi4…
-红苕	sweet potato or yam
+红苕	sweet potato
 红茶	black tea
 红茶菌	kombucha
 红药水	mercurochrome
@@ -137841,7 +137963,7 @@ word姐	my big sister
 纸人	human figure made of paper or papier-mâché
 纸人纸马	paper dolls for ritual use in the shape of people or animals
 纸包不住火	the truth will come out eventually; a secret can't be kept…
-纸包饮品	juice box; drink in a carton
+纸包饮品	drink in a carton
 纸叶子	deck of playing cards
 纸品	paper products; stationery
 纸团	crumpled paper ball
@@ -137903,6 +138025,7 @@ word姐	my big sister
 纹喉鹎	stripe-throated bulbul
 纹头斑翅鹛	hoary-throated barwing
 纹层	lamina; lamella; lamination
+纹波	ripple
 纹理	vein lines; grain
 纹章	coat of arms
 纹绣	cosmetic tattooing; semi-permanent makeup; micropigmentation
@@ -137991,6 +138114,7 @@ word姐	my big sister
 线性规划	linear programming
 线报	tip-off
 线杆	telephone pole; utility pole
+线束	wiring harness
 线条	line
 线段	line segment
 线状	linear
@@ -138031,6 +138155,7 @@ word姐	my big sister
 组合拳	a combination of punches
 组合数学	combinatorial mathematics
 组合论	combinatorics
+组合语言	assembly language
 组合音响	hi-fi system; stereo sound system
 组员	group member
 组团	to form a group or delegation
@@ -138272,7 +138397,7 @@ word姐	my big sister
 经幡	Tibetan prayer flag
 经幢	Buddhist stone pillar
 经年	for years; year after year
-经年累月	for years; over the years
+经年累月	for years; over a long period of time
 经度	longitude
 经得起	to be able to withstand
 经手	to pass through one's hands; to handle; to deal with
@@ -138494,7 +138619,6 @@ word姐	my big sister
 绕弯儿	to go for a walk around
 绕弯子	lit. to go on a long detour
 绕弯子儿	lit. to go on a long detour
-绕手	thorny issue; tricky case
 绕来绕去	meandering and circuitous; to go around in circles and neve…
 绕梁三日	reverberates around the rafters for three days; fig. sonoro…
 绕流	turbulence
@@ -138907,7 +139031,7 @@ word姐	my big sister
 维尼纶	see 維綸|维纶[wei2 lun2]
 维度	dimension; dimensionality
 维德角	Cape Verde
-维恩图解	Venn diagram
+维恩图	Venn diagram
 维扬	historical name for Yangzhou 揚州|扬州[Yang2 zhou1]
 维护	to defend; to safeguard; to protect
 维护和平	to uphold peace
@@ -139184,6 +139308,7 @@ word姐	my big sister
 缓气	to get one's breath back
 缓缓	slowly; unhurriedly
 缓聘	to defer employment
+缓苗	to recover from transplant shock
 缓解	to bring relief; to alleviate
 缓释肥	slow-release fertilizer
 缓降	to decrease gradually
@@ -139982,7 +140107,7 @@ word姐	my big sister
 罵娘	to curse; to call sb names
 罵戰	war of words; exchange of verbal attacks
 罵架	to have a shouting match; to exchange verbal abuse; to quar…
-罵罵咧咧	to swear while talking; to be foul-mouthed
+罵罵咧咧	to grumble angrily; to curse and swear
 罵聲	scolding; tongue-lashing
 罵街	to shout abuses in the street
 罶	creel; fish basket
@@ -140221,14 +140346,14 @@ word姐	my big sister
 羊水穿刺	amniocentesis
 羊油	sheep's fat; suet; mutton tallow
 羊男	goat-man; faun of Greek mythology
-羊痒疫	scrapie
+羊痒病	scrapie
 羊痫风	epilepsy
 羊瘙痒病	scrapie
 羊瘙痒症	scrapie
 羊瘙癢病	scrapie
 羊瘙癢症	scrapie
 羊癇風	epilepsy
-羊癢疫	scrapie
+羊癢病	scrapie
 羊癫疯	epilepsy
 羊癲瘋	epilepsy
 羊皮	sheepskin
@@ -141713,6 +141838,7 @@ word姐	my big sister
 耍嘴皮	to show off with clever talk
 耍嘴皮子	to talk glibly; to talk big
 耍坛子	to perform a jar juggling and balancing act
+耍大牌	to act like a prima donna; to put on airs
 耍子	to play; to have fun
 耍宝	to show off
 耍寶	to show off
@@ -142254,7 +142380,7 @@ word姐	my big sister
 联绵词	two-syllable word featuring alliteration or rhyme, such as…
 联缀	variant of 連綴|连缀[lian2 zhui4]
 联网	to connect to a network; to network
-联署	joint signatures
+联署	to sign jointly; to cosign
 联翩	to come in quick succession
 联考	entrance examination
 联聘	to jointly recruit; to jointly appoint
@@ -142537,7 +142663,7 @@ word姐	my big sister
 聞一多	Wen Yiduo, poet and patriotic fighter, executed by Guominda…
 聞一知十	lit. to hear one and know ten; fig. explain one thing and u…
 聞上去	to smell of sth; to smell like sth
-聞人	famous person
+聞人	well-known figure
 聞出	to identify by smell
 聞到	to smell; to sniff sth out
 聞名	well-known; famous; renowned
@@ -142652,7 +142778,7 @@ word姐	my big sister
 聯繫	connection; contact; relation
 聯繫人	contact person
 聯繫方式	contact details
-聯署	joint signatures
+聯署	to sign jointly; to cosign
 聯翩	to come in quick succession
 聯考	entrance examination
 聯聘	to jointly recruit; to jointly appoint
@@ -143004,8 +143130,8 @@ word姐	my big sister
 肉垂麦鸡	red-wattled lapwing
 肉垫	pad
 肉墊	pad
-肉夹馍	lit. meat wedged in steamed bun
-肉夾饃	lit. meat wedged in steamed bun
+肉夹馍	Shaanxi-style flatbread sandwich filled with chopped meat
+肉夾饃	Shaanxi-style flatbread sandwich filled with chopped meat
 肉孜節	see 開齋節|开斋节[Kai1 zhai1 jie2]
 肉孜节	see 開齋節|开斋节[Kai1 zhai1 jie2]
 肉干	dried meat; jerky
@@ -143043,11 +143169,14 @@ word姐	my big sister
 肉燥	minced pork stewed with soy sauce and spices
 肉爛在鍋裡	lit. the meat falls apart as it stews, but it all stays in…
 肉片	meat slice
+肉疼	physical pain
 肉瘤	wart; sarcoma; superfluous; useless
 肉皮	pork skin
 肉盾	human shield; tank; meat shield
 肉眼	naked eye; layman's eyes
 肉眼凡胎	ignoramus
+肉眼可見	visible to the naked eye; clearly noticeable
+肉眼可见	visible to the naked eye; clearly noticeable
 肉眼觀察	observation by naked eye
 肉眼观察	observation by naked eye
 肉碱	carnitine
@@ -143113,7 +143242,7 @@ word姐	my big sister
 肌纖蛋白	myocilin; muscle fibrin
 肌纤维	muscle fiber
 肌纤蛋白	myocilin; muscle fibrin
-肌肉	muscle; flesh
+肌肉	muscle
 肌肉发达	muscular
 肌肉松弛剂	muscle relaxant
 肌肉注射	intramuscular injection
@@ -143283,6 +143412,8 @@ word姐	my big sister
 股長	person in charge of a 股[gu3]; head
 股长	person in charge of a 股[gu3]; head
 股骨	femur
+股骨头	femoral head
+股骨頭	femoral head
 肢	limb
 肢体	limb; limbs and trunk; body
 肢体冲突	physical encounter; fight
@@ -143308,6 +143439,7 @@ word姐	my big sister
 肥壯	stout and strong
 肥大	baggy; loose; fat; stout
 肥头大耳	fat; plump; chubby
+肥婆	fat woman
 肥实	plump; fat; fertile
 肥實	plump; fat; fertile
 肥差	lucrative job; cushy job
@@ -144009,7 +144141,8 @@ word姐	my big sister
 胴	large intestine; torso
 胴体	carcass; naked body
 胴體	carcass; naked body
-胶	to glue; glue; gum; rubber
+胶	glue; gum; to glue; to stick; rubber
+胶东	eastern Shandong
 胶乳	latex
 胶体	colloid
 胶印	offset printing
@@ -144356,7 +144489,8 @@ word姐	my big sister
 脑汁	brains
 脑沟	sulcus
 脑波	brain wave; EEG
-脑洞大开	imaginative
+脑洞	wild imagination
+脑洞大开	to have one's imagination run wild
 脑浆	brains
 脑海	the mind; the brain
 脑液	brain fluid
@@ -144965,7 +145099,8 @@ word姐	my big sister
 腦水腫	cerebral edema
 腦汁	brains
 腦波	brain wave; EEG
-腦洞大開	imaginative
+腦洞	wild imagination
+腦洞大開	to have one's imagination run wild
 腦海	the mind; the brain
 腦液	brain fluid
 腦溝	sulcus
@@ -145354,7 +145489,7 @@ word姐	my big sister
 膝袒	to walk on one's knees and bare one's breast
 膞	gizzard
 膟	sacrificial flesh
-膠	to glue; glue; gum; rubber
+膠	glue; gum; to glue; to stick; rubber
 膠乳	latex
 膠印	offset printing
 膠卷	roll of film
@@ -145377,6 +145512,7 @@ word姐	my big sister
 膠接	to splice; a glued joint; a bond
 膠木	bakelite
 膠束	micelle
+膠東	eastern Shandong
 膠棒	glue stick
 膠水	glue
 膠泥	clay
@@ -146318,12 +146454,13 @@ word姐	my big sister
 自相惊扰	to frighten one another
 自相残杀	to massacre one another; internecine strife
 自相殘殺	to massacre one another; internecine strife
-自相矛盾	to contradict oneself
+自相矛盾	to contradict oneself; to be internally inconsistent
 自相驚擾	to frighten one another
 自相魚肉	butchering one another as fish and flesh; killing one anoth…
 自相鱼肉	butchering one another as fish and flesh; killing one anoth…
 自省	to examine oneself
 自矜	to boast; to blow one's own horn
+自知	to know oneself; to be self-aware
 自知之明	self-knowledge
 自知理亏	to know that one is in the wrong
 自知理虧	to know that one is in the wrong
@@ -147310,7 +147447,7 @@ word姐	my big sister
 船上交貨	Free On Board
 船上交货	Free On Board
 船东	ship owner
-船主	ship's captain; owner of ship
+船主	shipowner; captain; skipper
 船位	ship's position
 船体	hull; body of a ship
 船到桥头自然直	lit. when the boat reaches the bridge, it will pass underne…
@@ -147558,7 +147695,6 @@ word姐	my big sister
 色友	photography enthusiast
 色号	shade; color option
 色域	color gamut
-色夷	smiling genially; to beam
 色子	dice
 色字头上一把刀	lit. there is a knife above the character for lust
 色字頭上一把刀	lit. there is a knife above the character for lust
@@ -147935,12 +148071,14 @@ word姐	my big sister
 芝麻包	sesame bun
 芝麻官	low ranking official
 芝麻小事	trivial matter; trifle
+芝麻开门	open sesame
 芝麻油	sesame oil
 芝麻綠豆	trivial; minute
 芝麻绿豆	trivial; minute
 芝麻菜	arugula; rocket; roquette
 芝麻酱	sesame paste
 芝麻醬	sesame paste
+芝麻開門	open sesame
 芝麻餅	sesame biscuit
 芝麻饼	sesame biscuit
 芞	a kind of aromatic herb
@@ -148350,7 +148488,7 @@ word姐	my big sister
 花饺	dumpling
 花香	fragrance of flowers
 花骨朵	flower bud
-花魁	the queen of flowers
+花魁	queen of flowers
 花鰱	see 鱅魚|鳙鱼[yong1 yu2]
 花鲢	see 鱅魚|鳙鱼[yong1 yu2]
 花鳥	painting of birds and flowers
@@ -148443,7 +148581,7 @@ word姐	my big sister
 苋科	Amaranthaceae, family of herbaceous plants containing Chine…
 苋菜	amaranth greens; Chinese spinach
 苌	plant mentioned in Book of Songs, uncertainly identified as…
-苌楚	plant mentioned in Book of Songs, uncertainly identified as…
+苌楚	plant mentioned in the Book of Songs 詩經|诗经[Shi1 jing1], var…
 苍	dark blue; deep green; ash-gray
 苍凉	desolate; bleak
 苍劲	old and strong; bold; vigorous
@@ -148581,10 +148719,12 @@ word姐	my big sister
 苓雅	Lingya district of Kaohsiung city 高雄市[Gao1 xiong2 shi4], so…
 苓雅区	Lingya district of Kaohsiung city 高雄市[Gao1 xiong2 shi4], so…
 苓雅區	Lingya district of Kaohsiung city 高雄市[Gao1 xiong2 shi4], so…
-苔	used in 舌苔[she2 tai1]
+苔	moss; lichen; liverwort
 苔原	tundra
 苔藓	moss
+苔藓植物	bryophyte
 苔蘚	moss
+苔蘚植物	bryophyte
 苕	reed grass; Chinese trumpet vine
 苗	young plant; seedling
 苗圃	plant nursery; seedbed
@@ -150446,7 +150586,7 @@ word姐	my big sister
 萅	old variant of 春[chun1]
 萆	castor seed
 萇	plant mentioned in Book of Songs, uncertainly identified as…
-萇楚	plant mentioned in Book of Songs, uncertainly identified as…
+萇楚	plant mentioned in the Book of Songs 詩經|诗经[Shi1 jing1], var…
 萊	name of weed plant
 萊伊爾	Lyell
 萊佛士	surname Raffles
@@ -150522,6 +150662,7 @@ word姐	my big sister
 萎縮	to wither; to dry up; to atrophy
 萎缩	to wither; to dry up; to atrophy
 萎葉	betel
+萎蔫	to wilt
 萎蕤	angular Solomon's seal
 萎靡	listless; dispirited; lacking in vigor; languishing
 萎靡不振	dispirited and listless; downcast
@@ -151125,6 +151266,7 @@ word姐	my big sister
 著處	everywhere
 著衣	to get dressed
 著裝	to dress; dress; clothes; outfit
+著調	reasonable; sensible
 著述	writing; to write; to compile
 著迷	to be fascinated; to be captivated
 著道兒	to be fooled; to be taken in
@@ -151231,13 +151373,13 @@ word姐	my big sister
 葧	Heleocharis plantaginea
 葩	corolla of flower
 葫	used in 葫蘆|葫芦[hu2 lu5]
-葫芦	calabash or bottle gourd; hoist
+葫芦	bottle gourd; calabash; hoist
 葫芦丝	hulusi, aka cucurbit flute
 葫芦岛	see 葫蘆島市|葫芦岛市[Hu2 lu2 dao3 Shi4]
 葫芦岛市	Huludao, prefecture-level city in Liaoning Province 遼寧省|辽宁省…
 葫芦巴	fenugreek
 葫芦里卖的是什么药	what has got up sleeve?
-葫蘆	calabash or bottle gourd; hoist
+葫蘆	bottle gourd; calabash; hoist
 葫蘆島	see 葫蘆島市|葫芦岛市[Hu2 lu2 dao3 Shi4]
 葫蘆島市	Huludao, prefecture-level city in Liaoning Province 遼寧省|辽宁省…
 葫蘆巴	fenugreek
@@ -151452,7 +151594,7 @@ word姐	my big sister
 蒜茸鉗	garlic press
 蒜茸钳	garlic press
 蒜蓉	thoroughly mashed or minced garlic; garlic paste
-蒜薹	garlic shoots
+蒜薹	garlic scape
 蒜頭	garlic bulb
 蒞	to attend; to be present
 蒞事者	local administrative official
@@ -152401,7 +152543,7 @@ word姐	my big sister
 薶	to make dirty; to soil
 薷	used in 香薷[xiang1 ru2]
 薸	duckweed
-薹	Carex dispalatha
+薹	sedge
 薹草	sedge
 薹草属	genus Carex
 薹草屬	genus Carex
@@ -152517,7 +152659,7 @@ word姐	my big sister
 藏	to conceal; to hide away; to harbor
 藏书	to collect books; library collection
 藏书票	bookplate
-藏人	Tibetan
+藏人	Tibetan person
 藏传佛教	Tibetan Buddhism
 藏傳佛教	Tibetan Buddhism
 藏区	the Tibetan-inhabited areas of China
@@ -152603,7 +152745,7 @@ word姐	my big sister
 藒	see 藒車|藒车[qie4 che1]
 藒車	a variety of aromatic herb used as a fragrance or bug repel…
 藒车	a variety of aromatic herb used as a fragrance or bug repel…
-藓	moss; lichen; moss on damp walls
+藓	moss
 藓苔	moss
 藕	root of lotus
 藕断丝连	lit. lotus roots may break, but the fiber remains joined; l…
@@ -152918,7 +153060,7 @@ word姐	my big sister
 蘗	old variant of 檗[bo4]
 蘘	a kind of wild ginger
 蘘荷	myoga ginger
-蘚	moss; lichen; moss on damp walls
+蘚	moss
 蘚苔	moss
 蘝	liana; creeper; wild vine
 蘞	trailing plant; liana; creeper
@@ -153449,6 +153591,7 @@ word姐	my big sister
 虾油	prawn sauce
 虾滑	smooth, uncooked shrimp paste made by mixing minced shrimp…
 虾爬子	mantis shrimp
+虾片	shrimp chips; prawn crackers
 虾男	a guy who is like a prawn: yummy body, but not so appealing…
 虾皮	small dried shrimp
 虾米	small shrimp; dried, shelled shrimps
@@ -153502,9 +153645,10 @@ word姐	my big sister
 蚊帐	mosquito net
 蚊帳	mosquito net
 蚊虫	mosquito
+蚊蚋	mosquitoes and gnats
 蚊蟲	mosquito
 蚊香	mosquito-repellent incense or coil
-蚋	(mosquito); Simulia lugubris
+蚋	blackfly
 蚌	mussel; clam
 蚌埠	see 蚌埠市[Beng4 bu4 Shi4]
 蚌埠市	Bengbu, prefecture-level city in Anhui Province 安徽省[An1 hui…
@@ -153550,7 +153694,7 @@ word姐	my big sister
 蚖蟲	Protura
 蚘	variant of 蛔[hui2]
 蚛	to nibble; to bite; worm-eaten
-蚜	aphis
+蚜	aphid
 蚜虫	aphid
 蚜蟲	aphid
 蚝	oyster
@@ -153991,7 +154135,7 @@ word姐	my big sister
 蜡虫	Chinese white wax bug
 蜡质	waxiness
 蜢	grasshopper
-蜣	dung beetle
+蜣	used in 蜣螂[qiang1 lang2]
 蜣螂	dung beetle
 蜥	lizard
 蜥形綱	Sauropsida, class within Chordata containing reptiles
@@ -154105,6 +154249,7 @@ word姐	my big sister
 蝦油	prawn sauce
 蝦滑	smooth, uncooked shrimp paste made by mixing minced shrimp…
 蝦爬子	mantis shrimp
+蝦片	shrimp chips; prawn crackers
 蝦男	a guy who is like a prawn: yummy body, but not so appealing…
 蝦皮	small dried shrimp
 蝦米	small shrimp; dried, shelled shrimps
@@ -154200,7 +154345,7 @@ word姐	my big sister
 融入	to blend into; to integrate
 融冰	thawing
 融化	to melt; to thaw; to dissolve
-融匯	fusion; to combine as one
+融匯	to blend; to merge
 融匯貫通	variant of 融會貫通|融会贯通[rong2 hui4 guan4 tong1]
 融合	a mixture; an amalgam; fusion
 融合为一	to form a cohesive whole
@@ -154219,7 +154364,7 @@ word姐	my big sister
 融水縣	see 融水苗族自治縣|融水苗族自治县[Rong2 shui3 Miao2 zu2 Zi4 zhi4 xian4]
 融水苗族自治县	Rongshui Miao Autonomous County, in Liuzhou City 柳州市[Liu3 z…
 融水苗族自治縣	Rongshui Miao Autonomous County, in Liuzhou City 柳州市[Liu3 z…
-融汇	fusion; to combine as one
+融汇	to blend; to merge
 融汇贯通	variant of 融會貫通|融会贯通[rong2 hui4 guan4 tong1]
 融洽	harmonious; friendly relations
 融炉	a smelting furnace
@@ -154543,7 +154688,7 @@ word姐	my big sister
 蠕蟲	worm
 蠕蠕	wiggling; squirming
 蠕變	creep
-蠖	looper caterpillar
+蠖	used in 尺蠖[chi3 huo4]
 蠗	(ape); (shell)
 蠙	pearl-oyster
 蠚	to sting
@@ -155173,7 +155318,7 @@ word姐	my big sister
 衍圣公府	the official residence of Confucius' descendants at Qufu 曲阜…
 衍声复词	compound word, such as 玫瑰[mei2 gui1] or 咖啡[ka1 fei1], whose…
 衍射	to diffract
-衍射角	angle of diffraction
+衍射角	diffraction angle
 衍生	to give rise to; to derive
 衍生产品	derivative product; derivative
 衍生剧	spin-off series
@@ -155710,7 +155855,10 @@ word姐	my big sister
 袁世凱	Yuan Shikai, senior general of late Qing, subsequently warl…
 袁于令	Yuan Yuling Qing writer, author of 西樓記|西楼记[Xi1 lou2 Ji4]
 袁咏仪	Anita Yuen, Hong Kong actress
-袁头	silver coin from the early days of the Republic of China be…
+袁大头	silver coin bearing the portrait of Yuan Shikai 袁世凱|袁世凯[Yua…
+袁大頭	silver coin bearing the portrait of Yuan Shikai 袁世凱|袁世凯[Yua…
+袁头	see 袁大頭|袁大头[Yuan2 da4 tou2]
+袁头币	see 袁大頭|袁大头[Yuan2 da4 tou2]
 袁宏道	Yuan Hongdao, Ming dynasty poet and travel writer
 袁州	see 袁州區|袁州区[Yuan2 zhou1 Qu1]
 袁州区	Yuanzhou, a district of Yichun City 宜春市[Yi2 chun1 Shi4], Ji…
@@ -155723,7 +155871,8 @@ word姐	my big sister
 袁隆平	Yuan Longping, Chinese agronomist known as the "father of h…
 袁静	Yuan Jing, writer, dramatist and film critic
 袁靜	Yuan Jing, writer, dramatist and film critic
-袁頭	silver coin from the early days of the Republic of China be…
+袁頭	see 袁大頭|袁大头[Yuan2 da4 tou2]
+袁頭幣	see 袁大頭|袁大头[Yuan2 da4 tou2]
 袂	sleeve of a robe
 袄	coat; jacket
 袄子	coat; jacket
@@ -156332,6 +156481,7 @@ word姐	my big sister
 裸戲	nude scene
 裸替	body double
 裸机	hardware-only device
+裸根	bare-root
 裸模	nude model
 裸機	hardware-only device
 裸泳	to swim naked; to skinny-dip
@@ -156394,6 +156544,7 @@ word姐	my big sister
 製成	to manufacture; to turn out
 製成品	manufactured goods; finished product
 製模	mold making
+製毒	to manufacture illegal drugs; to produce narcotics
 製氧機	oxygen concentrator
 製油	to extract oil; oil extraction
 製熱	to produce heat
@@ -156557,6 +156708,7 @@ word姐	my big sister
 褐鸦雀	brown parrotbill
 褒	to praise; to commend; to honor
 褒义	commendatory sense
+褒义词	word with positive connotation
 褒呔	bow tie
 褒姒	Baosi, concubine of King You of Zhou 周幽王[Zhou1 You1 wang2]…
 褒扬	to praise
@@ -156564,6 +156716,7 @@ word姐	my big sister
 褒禅山	Mt Baochan in Anhui
 褒禪山	Mt Baochan in Anhui
 褒義	commendatory sense
+褒義詞	word with positive connotation
 褒貶	to appraise; to pass judgment on
 褒贬	to appraise; to pass judgment on
 褓	used in 襁褓[qiang3 bao3]
@@ -157334,6 +157487,7 @@ word姐	my big sister
 見方	square
 見景生情	to be touched by a scene
 見機行事	to play it by ear
+見死不救	to stand by and do nothing while someone is in mortal danger
 見狀	upon seeing this, ...
 見獵心喜	lit. seeing others go hunting, one is excited by memories o…
 見異思遷	to change at once on seeing sth different; loving fads and…
@@ -157692,6 +157846,7 @@ word姐	my big sister
 见方	square
 见景生情	to be touched by a scene
 见机行事	to play it by ear
+见死不救	to stand by and do nothing while someone is in mortal danger
 见爱	to be so good as to show favor; to regard highly
 见状	upon seeing this, ...
 见猎心喜	lit. seeing others go hunting, one is excited by memories o…
@@ -158114,7 +158269,7 @@ word姐	my big sister
 解法	solution; method of solving
 解深密經	Sandhinir mokcana vyuha sutra, a yogic text on awareness an…
 解深密经	Sandhinir mokcana vyuha sutra, a yogic text on awareness an…
-解渴	to quench
+解渴	to quench one's thirst
 解热	to relieve fever
 解熱	to relieve fever
 解理	cleavage
@@ -158438,7 +158593,6 @@ word姐	my big sister
 訂製	custom-made; made-to-order
 訂親	variant of 定親|定亲[ding4 qin1]
 訂貨	to order goods; to place an order
-訂費	subscription
 訂購	to place an order; to subscribe
 訂金	an initial payment; earnest money
 訂閱	subscription; to subscribe to
@@ -158449,6 +158603,7 @@ word姐	my big sister
 訄	to coerce sb; to compel sb
 訇	sound of a crash
 計	to calculate; to compute; to count
+計件	to count by the piece
 計件工資	piece rate wage
 計價	to valuate; valuation
 計價器	fare meter; taximeter
@@ -158499,6 +158654,7 @@ word姐	my big sister
 計薪	see 計酬|计酬[ji4 chou2]
 計謀	stratagem; scheme
 計議	to deliberate; to talk over; to plan
+計費	to calculate charges; to charge
 計較	to bother about; to haggle
 計都	Ketu, one of the nine celestial bodies of Indian astronomy…
 計酬	to calculate the payment for the work sb has done
@@ -158840,6 +158996,7 @@ word姐	my big sister
 評斷	to judge
 評書	pingshu, a folk art where a single performer narrates stori…
 評比	to evaluate
+評測	to test and review; product review
 評為	to elect as; to choose as
 評獎	to determine the recipient of an award through discussion
 評理	to judge between right and wrong
@@ -158886,7 +159043,7 @@ word姐	my big sister
 詞幹	word stem
 詞序	word order
 詞庫	word stock; lexicon
-詞彙	vocabulary; list of words; word
+詞彙	vocabulary; word; term
 詞彙學	lexicology
 詞形	form of words; morphology
 詞性	part of speech; lexical category
@@ -158909,8 +159066,7 @@ word姐	my big sister
 詞義	meaning of a word
 詞翰	book; written composition
 詞藻	rhetoric; flowery language
-詞訟	lawsuit; legal case
-詞訟費	legal fees; costs
+詞訟	lawsuit; litigation
 詞話	form of writing novels that comprise lots of poetry in the…
 詞語	word; term; expression
 詞項	lexical item
@@ -159597,6 +159753,7 @@ word姐	my big sister
 調查者	investigator
 調查表	questionnaire; inventory list
 調查記者	investigative reporter
+調校	to adjust; to fine-tune
 調檔	to transfer a dossier
 調派	to send on assignment; to deploy
 調準	to adjust to the right value
@@ -159864,6 +160021,7 @@ word姐	my big sister
 諸柘	sugarcane
 諸生	Imperial scholar from the Ming Dynasty onwards
 諸相	the appearance of all things
+諸神	the gods; the deities
 諸般	various; many different kinds of
 諸色	various; all kinds
 諸葛	two-character surname Zhuge
@@ -159992,7 +160150,7 @@ word姐	my big sister
 講價	to bargain; to haggle
 講到	to talk about sth
 講台	variant of 講臺|讲台[jiang3 tai2]
-講史	historical tales
+講史	genre of Chinese oral storytelling about historical events
 講和	to make peace; to reconcile
 講堂	lecture hall
 講壇	a platform
@@ -160056,6 +160214,7 @@ word姐	my big sister
 謝謝	to thank; thanks; thank you
 謝赫	Xie He, portrait painter from Qi of Southern dynasties 南齊|南…
 謝辛	Chea Sim, president of Cambodian National Assembly
+謝辭	variant of 謝詞|谢词[xie4 ci2]
 謝通門	see 謝通門縣|谢通门县[Xie4 tong1 men2 Xian4]
 謝通門縣	Xaitongmoin, a county in Shigatse City 日喀則市|日喀则市[Ri4 ka1 ze…
 謝里夫	Sharif
@@ -160608,6 +160767,7 @@ word姐	my big sister
 讟	to murmur; to slander
 讠	"speech" or "words" radical in Chinese characters
 计	to calculate; to compute; to count
+计件	to count by the piece
 计件工资	piece rate wage
 计价	to valuate; valuation
 计价器	fare meter; taximeter
@@ -160658,6 +160818,7 @@ word姐	my big sister
 计薪	see 計酬|计酬[ji4 chou2]
 计议	to deliberate; to talk over; to plan
 计谋	stratagem; scheme
+计费	to calculate charges; to charge
 计较	to bother about; to haggle
 计都	Ketu, one of the nine celestial bodies of Indian astronomy…
 计酬	to calculate the payment for the work sb has done
@@ -160685,7 +160846,6 @@ word姐	my big sister
 订立	to conclude; to set up
 订货	to order goods; to place an order
 订购	to place an order; to subscribe
-订费	subscription
 订金	an initial payment; earnest money
 订阅	subscription; to subscribe to
 讣	to report a bereavement; obituary
@@ -160928,7 +161088,7 @@ word姐	my big sister
 讲价	to bargain; to haggle
 讲到	to talk about sth
 讲台	platform; podium; rostrum; lectern
-讲史	historical tales
+讲史	genre of Chinese oral storytelling about historical events
 讲和	to make peace; to reconcile
 讲坛	a platform
 讲堂	lecture hall
@@ -161159,6 +161319,7 @@ word姐	my big sister
 评断	to judge
 评比	to evaluate
 评注	to annotate; annotation; commentary
+评测	to test and review; product review
 评点	to comment
 评理	to judge between right and wrong
 评章	to appraise
@@ -161274,7 +161435,7 @@ word姐	my big sister
 词条	entry
 词根	root
 词根语	analytic language
-词汇	vocabulary; list of words; word
+词汇	vocabulary; word; term
 词汇学	lexicology
 词法	morphology
 词源	etymology; origin of a word
@@ -161289,8 +161450,7 @@ word姐	my big sister
 词缀	prefix or suffix of a compound word
 词翰	book; written composition
 词藻	rhetoric; flowery language
-词讼	lawsuit; legal case
-词讼费	legal fees; costs
+词讼	lawsuit; litigation
 词话	form of writing novels that comprise lots of poetry in the…
 词语	word; term; expression
 词项	lexical item
@@ -161850,6 +162010,7 @@ word姐	my big sister
 诸柘	sugarcane
 诸生	Imperial scholar from the Ming Dynasty onwards
 诸相	the appearance of all things
+诸神	the gods; the deities
 诸般	various; many different kinds of
 诸色	various; all kinds
 诸葛	two-character surname Zhuge
@@ -162028,6 +162189,7 @@ word姐	my big sister
 调查者	investigator
 调查表	questionnaire; inventory list
 调查记者	investigative reporter
+调校	to adjust; to fine-tune
 调档	to transfer a dossier
 调派	to send on assignment; to deploy
 调焦	to focus
@@ -162268,6 +162430,7 @@ word姐	my big sister
 谢谢	to thank; thanks; thank you
 谢赫	Xie He, portrait painter from Qi of Southern dynasties 南齊|南…
 谢辛	Chea Sim, president of Cambodian National Assembly
+谢辞	variant of 謝詞|谢词[xie4 ci2]
 谢通门	see 謝通門縣|谢通门县[Xie4 tong1 men2 Xian4]
 谢通门县	Xaitongmoin, a county in Shigatse City 日喀則市|日喀则市[Ri4 ka1 ze…
 谢里夫	Sharif
@@ -162390,6 +162553,7 @@ word姐	my big sister
 豁免权	immunity from prosecution
 豁免權	immunity from prosecution
 豁出去	to throw caution to the wind
+豁口	a chip or notch; a breach
 豁拳	variant of 划拳[hua2 quan2]
 豁楞	to mix; to stir; to make trouble
 豁然	wide and open
@@ -162662,6 +162826,7 @@ word姐	my big sister
 豪華轎車	limousine; luxury carriage
 豪萨语	the Hausa language
 豪薩語	the Hausa language
+豪言	bold declaration; boast
 豪言壮语	bold, visionary words
 豪言壯語	bold, visionary words
 豪豬	porcupine
@@ -163256,6 +163421,7 @@ word姐	my big sister
 貶斥	to demote; to denounce
 貶稱	derogatory term
 貶義	derogatory sense
+貶義詞	word with negative connotation
 貶職	to demote
 貶詞	derogatory term
 貶謫	to banish from the court; to relegate
@@ -163274,9 +163440,10 @@ word姐	my big sister
 買好	to ingratiate oneself
 買官	to buy an official title; to use wealth to acquire office
 買官賣官	buying and selling of official positions
-買家	buyer; purchaser
+買家	buyer
 買帳	to acknowledge sb as senior or superior
 買房	to buy a house
+買手	buyer
 買斷	to buy out; buyout; severance
 買方	buyer
 買方市場	buyer's market
@@ -163543,6 +163710,7 @@ word姐	my big sister
 賊禿	Buddhist monk
 賊窩	thieves' lair
 賊船	pirate ship
+賊贓	stolen property
 賊頭賊腦	lit. to behave like a thief; furtive
 賌	old variant of 賅|赅[gai1]
 賏	pearls or shells strung together
@@ -164436,6 +164604,7 @@ word姐	my big sister
 贫雇农	poor peasants
 贬	to diminish; to demote
 贬义	derogatory sense
+贬义词	word with negative connotation
 贬低	to belittle; to disparage
 贬值	to become devaluated; to devaluate
 贬多于褒	to get more criticism than praise
@@ -164700,6 +164869,7 @@ word姐	my big sister
 贼秃	Buddhist monk
 贼窝	thieves' lair
 贼船	pirate ship
+贼赃	stolen property
 贽	gifts to superiors
 贾	merchant; to buy
 贾伯斯	Jobs
@@ -165138,10 +165308,10 @@ word姐	my big sister
 赤膊上阵	lit. to go into battle bare-breasted
 赤膊上陣	lit. to go into battle bare-breasted
 赤膽忠心	lit. red-bellied devotion; wholehearted loyalty
-赤藓糖醇	erythritol, a sugar alcohol
-赤藓醇	erythritol, a sugar alcohol
-赤蘚糖醇	erythritol, a sugar alcohol
-赤蘚醇	erythritol, a sugar alcohol
+赤藓糖醇	erythritol
+赤藓醇	erythritol
+赤蘚糖醇	erythritol
+赤蘚醇	erythritol
 赤衛軍	Red Guards
 赤衛隊	Red Guards
 赤裸	naked; bare
@@ -165676,11 +165846,9 @@ word姐	my big sister
 起造员	draftsman; draughtsman
 起造員	draftsman; draughtsman
 起運	variant of 啟運|启运[qi3 yun4]
-起重	to lift using a crane or other mechanical means
+起重	to lift sth heavy using mechanical equipment
 起重机	crane
 起重機	crane
-起重葫芦	hoist pulley
-起重葫蘆	hoist pulley
 起釘器	staple remover
 起釘錘	claw hammer
 起錨	to weigh anchor
@@ -165794,6 +165962,7 @@ word姐	my big sister
 超新星	supernova; breakout star
 超时	to exceed the time limit; overtime
 超時	to exceed the time limit; overtime
+超期	to exceed the allotted time; to go beyond the prescribed ti…
 超标	to cross the limit
 超標	to cross the limit
 超模	supermodel
@@ -166007,6 +166176,7 @@ word姐	my big sister
 趋	to hasten; to hurry; to walk fast
 趋之若鹜	to rush like ducks; the mob scrabbles madly for sth unobtai…
 趋于	to tend towards
+趋光	to be attracted to light
 趋冷	to cool
 趋利避害	to make the most of the benefits while avoiding adverse eff…
 趋力	driving force
@@ -166110,6 +166280,7 @@ word姐	my big sister
 趦趄囁嚅	faltering steps; mumbling speech
 趨	to hasten; to hurry; to walk fast
 趨之若鶩	to rush like ducks; the mob scrabbles madly for sth unobtai…
+趨光	to be attracted to light
 趨冷	to cool
 趨利避害	to make the most of the benefits while avoiding adverse eff…
 趨力	driving force
@@ -166653,7 +166824,7 @@ word姐	my big sister
 路透社	Reuters News Agency
 路透集团	Reuters group plc
 路透集團	Reuters group plc
-路途	road; path
+路途	route; journey; journey
 路途遙遠	it's a very long journey to get there
 路途遥远	it's a very long journey to get there
 路遇	to meet by chance on the way somewhere
@@ -167378,7 +167549,7 @@ word姐	my big sister
 躳	old variant of 躬[gong1]
 躶	variant of 裸[luo3]
 躹	variant of 鞠[ju1]
-躺	to recline; to lie down
+躺	to lie down; to recline
 躺下	to lie down
 躺倒	to lie down
 躺尸	to lie motionless
@@ -167727,7 +167898,6 @@ word姐	my big sister
 軥	ends of yoke
 軨	lattice work on front and sides
 軫	square; strongly
-軫方	square; four-square
 軭	to spoil; to ruin; to warp
 軱	big bone
 軲	used in 軲轆|轱辘[gu1 lu5]
@@ -168220,6 +168390,7 @@ word姐	my big sister
 轉眼即逝	to pass in an instant
 轉眼間	in the blink of an eye
 轉瞬	in the twinkling of an eye
+轉瞬之間	see 轉眼之間|转眼之间[zhuan3 yan3 zhi1 jian1]
 轉瞬即逝	fleeting; transitory
 轉矩	torque
 轉矩臂	torque arm
@@ -168587,6 +168758,7 @@ word姐	my big sister
 转眼即逝	to pass in an instant
 转眼间	in the blink of an eye
 转瞬	in the twinkling of an eye
+转瞬之间	see 轉眼之間|转眼之间[zhuan3 yan3 zhi1 jian1]
 转瞬即逝	fleeting; transitory
 转矩	torque
 转矩臂	torque arm
@@ -168824,7 +168996,6 @@ word姐	my big sister
 轶闻	anecdote; apocryphal story
 轷	surname Hu
 轸	square; strongly
-轸方	square; four-square
 轹	to bully; wheel-rut
 轺	light carriage
 轻	light; easy; gentle; soft; reckless
@@ -170176,6 +170347,7 @@ word姐	my big sister
 进出口	importation and exportation; import-export
 进出境	entering and leaving a country
 进击	to attack
+进制	positional numeral system
 进动	precession
 进化	to evolve; evolution
 进化论	theory of evolution; Darwinism
@@ -170503,7 +170675,7 @@ word姐	my big sister
 连绵词	variant of 聯綿詞|联绵词[lian2 mian2 ci2]
 连缀	to put together; linking; successive
 连缀动词	linking verb
-连署	to cosign; to countersign
+连署	to sign jointly; to cosign
 连翘	Forsythia
 连翩	variant of 聯翩|联翩[lian2 pian1]
 连衣裙	a one-piece dress
@@ -170546,7 +170718,7 @@ word姐	my big sister
 迟早	sooner or later
 迟暮	dusk; twilight
 迟浩田	Chi Haotian, Chinese Minister of National Defense 1993-2003
-迟滞	delay; procrastination
+迟滞	sluggish; slow-moving; unresponsive
 迟滞现象	hysteresis
 迟疑	to hesitate
 迟缓	slow; sluggish
@@ -170667,6 +170839,7 @@ word姐	my big sister
 迴旋餘地	room to maneuver; leeway; latitude
 迴盪	to resound; to reverberate; to echo
 迴紋針	paper clip
+迴路	circuit
 迴轉	to revolve; to rotate
 迴轉壽司	conveyor belt sushi
 迴避	to shun; to avoid; to skirt
@@ -170791,11 +170964,11 @@ word姐	my big sister
 追夢	to chase a dream; to pursue one's dreams
 追奔逐北	see 追亡逐北[zhui1 wang2 zhu2 bei3]
 追客	avid fan who anxiously awaits new content
-追寻	to pursue; to track down; to search
+追寻	to seek; to search for; to pursue
 追寻现代中国	"The Search for Modern China" by Jonathan D. Spence 史景遷|史景迁…
 追封	to confer a posthumous title
 追尊	posthumous honorific name
-追尋	to pursue; to track down; to search
+追尋	to seek; to search for; to pursue
 追尋現代中國	"The Search for Modern China" by Jonathan D. Spence 史景遷|史景迁…
 追尾	to tailgate
 追忆	to recollect; to recall
@@ -171124,9 +171297,9 @@ word姐	my big sister
 逃生	to flee for one's life
 逃票	to sneak in without a ticket
 逃离	to run out; to escape
-逃稅	to evade a tax
+逃稅	to evade taxes
 逃稅天堂	tax haven
-逃税	to evade a tax
+逃税	to evade taxes
 逃税天堂	tax haven
 逃窜	to run away; to flee in disarray
 逃窜无踪	to disperse and flee, leaving no trace
@@ -172053,7 +172226,7 @@ word姐	my big sister
 連續統假設	the continuum hypothesis
 連續變調	tone sandhi
 連續體	continuum
-連署	to cosign; to countersign
+連署	to sign jointly; to cosign
 連翩	variant of 聯翩|联翩[lian2 pian1]
 連翹	Forsythia
 連聲	repeatedly
@@ -172143,6 +172316,7 @@ word姐	my big sister
 進出	to enter and exit; to go in and out; inflow and outflow
 進出口	importation and exportation; import-export
 進出境	entering and leaving a country
+進制	positional numeral system
 進動	precession
 進化	to evolve; evolution
 進化論	theory of evolution; Darwinism
@@ -173213,6 +173387,8 @@ word姐	my big sister
 遭難	to run into misfortune
 遮	to cover up; to screen off; to hide
 遮住	to cover; to block; to obstruct
+遮天盖地	see 鋪天蓋地|铺天盖地[pu1 tian1 gai4 di4]
+遮天蓋地	see 鋪天蓋地|铺天盖地[pu1 tian1 gai4 di4]
 遮天蔽日	lit. hiding the sky and covering the earth; fig. earth-shat…
 遮护板	shield; protective board
 遮挡	to shelter; to shelter from
@@ -173251,7 +173427,7 @@ word姐	my big sister
 遲早	sooner or later
 遲暮	dusk; twilight
 遲浩田	Chi Haotian, Chinese Minister of National Defense 1993-2003
-遲滯	delay; procrastination
+遲滯	sluggish; slow-moving; unresponsive
 遲滯現象	hysteresis
 遲疑	to hesitate
 遲發性損傷	delayed lesion
@@ -174139,7 +174315,7 @@ word姐	my big sister
 郭	outer city wall
 郭台銘	Guo "Terry" Taiming, prominent Taiwanese businessman, found…
 郭台铭	Guo "Terry" Taiming, prominent Taiwanese businessman, found…
-郭城	outer city wall
+郭城	outer city
 郭子仪	Guo Ziyi, Tang dynasty general who helped suppress the An L…
 郭子儀	Guo Ziyi, Tang dynasty general who helped suppress the An L…
 郭小川	Guo Xiaochuan, PRC communist poet, hero in the war with Jap…
@@ -174614,9 +174790,9 @@ word姐	my big sister
 配药	to dispense; to prescribe
 配菜	side dish
 配藥	to dispense; to prescribe
-配补	to replace; to restore
+配补	to replace missing parts
 配装	to install; to fit; to load goods
-配補	to replace; to restore
+配補	to replace missing parts
 配裝	to install; to fit; to load goods
 配製	to compound; to prepare; to concoct
 配角	supporting role; minor role
@@ -175135,10 +175311,9 @@ word姐	my big sister
 醟	to drink to excess; dissolute
 醡	press for extracting wine
 醢	minced meat; pickled meat
-醣	carbohydrate
-醣类	carbohydrate
+醣	carbohydrate; saccharide
 醣苷	glycoside
-醣類	carbohydrate
+醣類	carbohydrates
 醨	dregs of wine
 醪	wine or liquor with sediment
 醪糟	sweet fermented rice
@@ -175277,6 +175452,7 @@ word姐	my big sister
 采礦場	mining area
 采种	seed collecting
 采纳	to accept; to adopt
+采编	to gather and edit material
 采耳	to remove earwax with an ear pick
 采聲	applause; cheering
 采脂	tree tapping
@@ -175286,7 +175462,9 @@ word姐	my big sister
 采茶	to pick tea leaves
 采蘭贈芍	to pluck orchids and gift peonies
 采蘭贈藥	see 采蘭贈芍|采兰赠芍[cai3 lan2 zeng4 shao2]
+采蜜	to gather nectar; to collect honey
 采行	to adopt
+采认	to officially recognize or accept
 采访	to interview; to gather news
 采访记者	reporter; journalist
 采证	to collect evidence
@@ -175525,6 +175703,7 @@ word姐	my big sister
 重度	serious; severe
 重建	to rebuild; to reconstruct; to reestablish
 重开	to reopen
+重归于好	to become reconciled; to get back on good terms
 重形式輕內容	heavy on form, light on substance
 重形式轻内容	heavy on form, light on substance
 重影	overlapping images
@@ -175590,6 +175769,7 @@ word姐	my big sister
 重正化	to renormalize; renormalization
 重武器	heavy weapon
 重歷舊遊	to revisit
+重歸於好	to become reconciled; to get back on good terms
 重氢	heavy hydrogen; deuterium
 重氫	heavy hydrogen; deuterium
 重水	heavy water
@@ -176043,6 +176223,7 @@ word姐	my big sister
 金合歡	acacia
 金喉拟啄木鸟	golden-throated barbet
 金喉擬啄木鳥	golden-throated barbet
+金器	article made of gold
 金国汗	the Later Jin dynasty
 金圆券	currency issued by Nationalist Government in 1948
 金國汗	the Later Jin dynasty
@@ -176065,7 +176246,7 @@ word姐	my big sister
 金壇	see 金壇區|金坛区[Jin1 tan2 Qu1]
 金壇區	Jintan, a district of Changzhou City 常州市[Chang2 zhou1 Shi4]…
 金夏沙	Kinshasa, capital of the Democratic Republic of the Congo
-金大中	Kim Dae-jung, South Korea politician, president 1998-2003…
+金大中	Kim Dae-jung, president of South Korea, Nobel Peace Prize l…
 金天翮	Jin Tianhe, late-Qing poet and novelist, co-author of A Flo…
 金头扇尾莺	golden-headed cisticola
 金头穗鹛	golden babbler
@@ -176377,7 +176558,6 @@ word姐	my big sister
 金針菜	day lily, used in Chinese medicine and cuisine
 金鈴子	chinaberry
 金銀	gold and silver
-金銀塊	bullion
 金銀島	Treasure Island by R.L. Stevenson 羅伯特·路易斯·斯蒂文森|罗伯特·路易斯·斯蒂文森…
 金銀箔	gold and silver foil
 金銀花	honeysuckle
@@ -176404,7 +176584,6 @@ word姐	my big sister
 金钵	alms bowl
 金铃子	chinaberry
 金银	gold and silver
-金银块	bullion
 金银岛	Treasure Island by R.L. Stevenson 羅伯特·路易斯·斯蒂文森|罗伯特·路易斯·斯蒂文森…
 金银箔	gold and silver foil
 金银花	honeysuckle
@@ -176455,9 +176634,9 @@ word姐	my big sister
 金额叶鹎	golden-fronted leafbird
 金额雀鹛	golden-fronted fulvetta
 金飯碗	secure and lucrative job
-金飾	gold ornaments
+金飾	gold jewelry; gold ornaments
 金饭碗	secure and lucrative job
-金饰	gold ornaments
+金饰	gold jewelry; gold ornaments
 金馬獎	Golden Horse Film Festival and Awards
 金马奖	Golden Horse Film Festival and Awards
 金髮	blond; blonde; fair-haired
@@ -176779,7 +176958,7 @@ word姐	my big sister
 銀兩	silver
 銀匠	silversmith
 銀喉長尾山雀	silver-throated bushtit
-銀器	silverware
+銀器	article made of silver
 銀圓	variant of 銀元|银元[yin2 yuan2]
 銀壇	moviedom; the world of movies
 銀婚	silver wedding
@@ -177385,6 +177564,7 @@ word姐	my big sister
 鍉	spoon; key
 鍊	to refine; to temper; to polish
 鍊句	to polish one's phrasing
+鍊子	variant of 鏈子|链子[lian4 zi5]
 鍊字	to craft one's words
 鍋	pot; pan; wok; cauldron
 鍋台	top of a kitchen range
@@ -177762,6 +177942,7 @@ word姐	my big sister
 鐳射印表機	laser printer
 鐵	iron; arms; weapons; hard; strong
 鐵三	triathlon
+鐵三角	close-knit trio; strong three-way alliance
 鐵了心	determined; unshakable
 鐵人	Ironman
 鐵人三項	triathlon
@@ -177805,7 +177986,6 @@ word姐	my big sister
 鐵板牛柳	fillet beef served sizzling on a hot iron plate
 鐵板牛肉	beef grilled on a hot iron plate
 鐵板茄子	eggplant served sizzling on a hot iron plate
-鐵格子	iron lattice; metal grid
 鐵桿	iron rod; zealous; die-hard
 鐵桿粉絲	die-hard fan
 鐵棒	iron club; steel rod
@@ -177868,6 +178048,7 @@ word姐	my big sister
 鐵鋁土	ferralsol
 鐵鋒	see 鐵鋒區|铁锋区[Tie3 feng1 Qu1]
 鐵鋒區	Tiefeng, a district of Qiqihar City 齊齊哈爾市|齐齐哈尔市[Qi2 qi2 ha1…
+鐵錘	hammer
 鐵鍁	iron shovel; spade
 鐵鍋	iron cooking pot
 鐵鍬	spade; shovel
@@ -177992,7 +178173,7 @@ word姐	my big sister
 鑽洞	to bore; to burrow
 鑽營	toadying for personal gain
 鑽版	to cut a woodblock
-鑽牛角	see 鑽牛角尖|钻牛角尖[zuan1 niu2 jiao3 jian1]
+鑽牛角	to obsess over an insoluble or trivial problem; to get exce…
 鑽牛角尖	to obsess over an insoluble or trivial problem; to get exce…
 鑽眼	to drill a hole; drilling
 鑽石	diamond
@@ -178352,7 +178533,7 @@ word姐	my big sister
 钻桌子	to crawl under a table; to hide under a table
 钻洞	to bore; to burrow
 钻版	to cut a woodblock
-钻牛角	see 鑽牛角尖|钻牛角尖[zuan1 niu2 jiao3 jian1]
+钻牛角	to obsess over an insoluble or trivial problem; to get exce…
 钻牛角尖	to obsess over an insoluble or trivial problem; to get exce…
 钻眼	to drill a hole; drilling
 钻石	diamond
@@ -178373,6 +178554,7 @@ word姐	my big sister
 铀浓缩	uranium enrichment
 铁	iron; arms; weapons; hard; strong
 铁三	triathlon
+铁三角	close-knit trio; strong three-way alliance
 铁东	see 鐵東區|铁东区[Tie3 dong1 Qu1]
 铁东区	Tiedong, a district of Siping City 四平市[Si4 ping2 Shi4], Jil…
 铁丝	iron wire; subway enthusiast
@@ -178426,7 +178608,6 @@ word姐	my big sister
 铁栏	metal grille; railing; bars
 铁树	sago palm
 铁树开花	lit. the iron tree blooms
-铁格子	iron lattice; metal grid
 铁棒	iron club; steel rod
 铁氟龙	Teflon; polytetrafluoroethylene
 铁水	molten iron
@@ -178483,6 +178664,7 @@ word姐	my big sister
 铁锈带	Rust Belt
 铁锋	see 鐵鋒區|铁锋区[Tie3 feng1 Qu1]
 铁锋区	Tiefeng, a district of Qiqihar City 齊齊哈爾市|齐齐哈尔市[Qi2 qi2 ha1…
+铁锤	hammer
 铁锨	iron shovel; spade
 铁锹	spade; shovel
 铁镁质	mafic rock
@@ -178677,7 +178859,7 @@ word姐	my big sister
 银叶	silver leaf
 银号	large Chinese banking house
 银喉长尾山雀	silver-throated bushtit
-银器	silverware
+银器	article made of silver
 银圆	variant of 銀元|银元[yin2 yuan2]
 银坛	moviedom; the world of movies
 银奖	silver medal
@@ -178807,7 +178989,7 @@ word姐	my big sister
 铼	rhenium
 铽	terbium
 链	chain; cable length
-链子	chain
+链子	variant of 鏈子|链子[lian4 zi5]
 链式反应	chain reaction
 链式裂变反应	chain reaction of nuclear fission
 链接	to link; to catenate
@@ -180168,7 +180350,7 @@ word姐	my big sister
 開導	to talk sb round; to straighten sth out; to enlighten
 開小差	to be absent-minded; to desert
 開小會	to whisper and chat
-開小灶	to give preferential treatment
+開小灶	to prepare special meals for sb
 開局	opening
 開屏	spreads its tail
 開展	to launch; to develop; to unfold
@@ -180332,7 +180514,7 @@ word姐	my big sister
 開脫	to exculpate; to absolve
 開脫罪責	to absolve sb from guilt
 開腔	to speak out; to start speaking
-開腦洞	to blow people's minds with highly imaginative, bizarre ide…
+開腦洞	to give free rein to one's imagination
 開膛手傑克	Jack the Ripper
 開膠	to come unglued; to come apart
 開臉	to remove facial hair and trim hairline
@@ -180751,7 +180933,6 @@ word姐	my big sister
 關東軍	Japanese Kwantung army, notorious for numerous atrocities i…
 關格	blocked or painful urination, constipation and vomiting
 關棧	bonded warehouse
-關棧費	bonding fee
 關機	to turn off
 關注	to pay attention to; to follow sth closely; to follow
 關涉	to relate; to concern; to involve
@@ -181038,6 +181219,7 @@ word姐	my big sister
 问市	to hit the market
 问心无愧	lit. look into one's heart, no shame; with a clear conscien…
 问心有愧	to have a guilty conscience
+问斩	to execute by beheading
 问津	to make inquiries
 问答	question and answer
 问罪	to denounce; to condemn
@@ -181229,7 +181411,7 @@ word姐	my big sister
 闻一多	Wen Yiduo, poet and patriotic fighter, executed by Guominda…
 闻一知十	lit. to hear one and know ten; fig. explain one thing and u…
 闻上去	to smell of sth; to smell like sth
-闻人	famous person
+闻人	well-known figure
 闻出	to identify by smell
 闻到	to smell; to sniff sth out
 闻名	well-known; famous; renowned
@@ -181705,6 +181887,7 @@ word姐	my big sister
 阴性	negative; feminine
 阴户	vulva
 阴招	dirty trick
+阴损	underhanded and malicious
 阴晦	overcast; gloomy
 阴暗	dim; dark; overcast; darkness
 阴暗面	the dark side
@@ -182984,6 +183167,7 @@ word姐	my big sister
 陰性	negative; feminine
 陰戶	vulva
 陰招	dirty trick
+陰損	underhanded and malicious
 陰晦	overcast; gloomy
 陰暗	dim; dark; overcast; darkness
 陰暗面	the dark side
@@ -184490,7 +184674,6 @@ word姐	my big sister
 雙截棍	variant of 雙節棍|双节棍[shuang1 jie2 gun4]
 雙手	both hands
 雙打	doubles
-雙抽	black soy sauce
 雙拐	crutches
 雙拼	two-item combo
 雙擁	mutual support between the military and the people – specif…
@@ -184777,7 +184960,7 @@ word姐	my big sister
 雞精	chicken bouillon powder
 雞翅	chicken wing
 雞翅木	wenge or wengue
-雞肉	chicken meat
+雞肉	chicken
 雞肋	chicken rib; sth of little value yet hard to discard
 雞胸	chicken breast; pigeon chest
 雞胸肉	chicken breast
@@ -185211,8 +185394,8 @@ word姐	my big sister
 零丁	variant of 伶仃[ling2 ding1]
 零下	below zero
 零买	to buy detail; to buy one at a time
-零乱	in disorder; a complete mess
-零亂	in disorder; a complete mess
+零乱	variant of 凌亂|凌乱[ling2 luan4]
+零亂	variant of 凌亂|凌乱[ling2 luan4]
 零件	part; component
 零備件	spare part; component
 零元購	to shoplift
@@ -185437,7 +185620,7 @@ word姐	my big sister
 電動機	electric motor
 電動牙刷	electric toothbrush
 電動玩具	battery-powered toy; video game
-電動葫蘆	electric chain pulley block
+電動葫蘆	electric hoist
 電動車	electric vehicle
 電化學	electrochemistry
 電化教育	multimedia education; abbr. to 電教|电教
@@ -185460,7 +185643,7 @@ word姐	my big sister
 電壓	voltage
 電壓表	voltmeter
 電壓計	voltmeter
-電子	electronic; electron
+電子	electron; electronic
 電子人	cyborg
 電子伏	electron volt
 電子伏特	electron volt
@@ -185715,7 +185898,7 @@ word姐	my big sister
 電驢	electric bicycle or scooter
 電驢子	motorcycle
 電鰩	electric ray
-電鰻	electric eel
+電鰻	electric eel; often pr. [dian4man4]
 雾	fog; mist
 雾件	vaporware
 雾凇	rime; hoarfrost
@@ -186913,8 +187096,8 @@ word姐	my big sister
 面无人色	ashen-faced
 面晤	to interview; to meet
 面有菜色	to look famished
-面有难色	to show signs of reluctance or embarrassment
-面有難色	to show signs of reluctance or embarrassment
+面有难色	to show signs of reluctance or discomfort
+面有難色	to show signs of reluctance or discomfort
 面朝黃土背朝天	face to the ground, back to the sky
 面朝黄土背朝天	face to the ground, back to the sky
 面条	noodles
@@ -186929,8 +187112,8 @@ word姐	my big sister
 面生	to look unfamiliar
 面疙瘩	dough dumpling
 面疱	acne
-面瘫	facial nerve paralysis
-面癱	facial nerve paralysis
+面瘫	facial paralysis
+面癱	facial paralysis
 面的	abbr. of 麵包車的士|面包车的士[mian4 bao1 che1 di1 shi4]
 面皮	cheek; face; leather covering
 面皰	acne
@@ -186997,6 +187180,8 @@ word姐	my big sister
 面露不悅	to show unhappiness or displeasure
 面露不悦	to show unhappiness or displeasure
 面露倦意	to look tired
+面露难色	see 面有難色|面有难色[mian4 you3 nan2 se4]
+面露難色	see 面有難色|面有难色[mian4 you3 nan2 se4]
 面面	multiple viewpoints
 面面俱到	take care of everything; handle everything
 面面相覷	to look at each other in dismay
@@ -187238,6 +187423,7 @@ word姐	my big sister
 韋伯	weber
 韋利	Waley or Whaley
 韋德	Wade
+韋恩圖	Venn diagram
 韋慕庭	Clarence Martin Wilbur, US Sinologist and Professor of Colu…
 韋應物	Wei Yingwu, Tang dynasty poet
 韋斯卡	Uesca or Huesca, Spain
@@ -187327,6 +187513,7 @@ word姐	my big sister
 韦尔瓦	Huelva, Spain
 韦应物	Wei Yingwu, Tang dynasty poet
 韦德	Wade
+韦恩图	Venn diagram
 韦慕庭	Clarence Martin Wilbur, US Sinologist and Professor of Colu…
 韦斯卡	Uesca or Huesca, Spain
 韦格纳	Alfred Wegener, German meteorologist and geophysicist, the…
@@ -187423,6 +187610,7 @@ word姐	my big sister
 音信	message
 音值	phonetic value
 音像	audio and video; audiovisual
+音准	pitch accuracy; intonation
 音叉	tuning fork
 音变	phonetic change
 音名	names of the notes of a musical scale
@@ -187456,6 +187644,7 @@ word姐	my big sister
 音標	phonetic symbol
 音步	foot; meter; scansion
 音波	sound wave
+音準	pitch accuracy; intonation
 音爆	sonic boom
 音痴	tone deaf
 音程	interval
@@ -187680,7 +187869,7 @@ word姐	my big sister
 頄	cheekbone
 項	back of neck; item; thing; term; sum
 項上人頭	head; neck
-項圈	necklace
+項圈	collar; necklace; neck ring
 項城	see 項城市|项城市[Xiang4 cheng2 Shi4]
 項城市	Xiangcheng, a county-level city in Zhoukou City 周口市[Zhou1 k…
 項目	item; project; event
@@ -188366,7 +188555,6 @@ word姐	my big sister
 顧名思義	as the name implies
 顧問	adviser; consultant
 顧客	customer; client
-顧客至上	the customer reigns supreme
 顧家	to take care of one's family
 顧左右而言他	to digress from the topic of discussion
 顧影自憐	lit. looking at one's shadow and feeling sorry for oneself
@@ -188395,6 +188583,7 @@ word姐	my big sister
 顯像	to form a picture
 顯像管	CRT used in TV or computer monitor
 顯出	to express; to exhibit
+顯化	to become manifest; to make manifest
 顯卡	graphics card; video card
 顯存	graphics memory; video random-access memory
 顯學	famous school
@@ -188426,7 +188615,7 @@ word姐	my big sister
 顯白	variant of 顯擺|显摆[xian3 bai5]
 顯目	eye-catching; conspicuous
 顯眼	conspicuous; eye-catching; glamorous
-顯示	to show; to illustrate; to display
+顯示	to show; to display; to demonstrate
 顯示卡	graphics card
 顯示器	display device; monitor
 顯示屏	display screen
@@ -188556,7 +188745,7 @@ word姐	my big sister
 顸	dawdling
 项	back of neck; item; thing; term; sum
 项上人头	head; neck
-项圈	necklace
+项圈	collar; necklace; neck ring
 项城	see 項城市|项城市[Xiang4 cheng2 Shi4]
 项城市	Xiangcheng, a county-level city in Zhoukou City 周口市[Zhou1 k…
 项庄舞剑	lit. Xiang Zhuang performs the sword dance, but his mind is…
@@ -188697,7 +188886,6 @@ word姐	my big sister
 顾及	to take into consideration
 顾名思义	as the name implies
 顾客	customer; client
-顾客至上	the customer reigns supreme
 顾家	to take care of one's family
 顾左右而言他	to digress from the topic of discussion
 顾影自怜	lit. looking at one's shadow and feeling sorry for oneself
@@ -189128,6 +189316,7 @@ word姐	my big sister
 風力	wind force; wind power
 風力水車	wind-powered waterwheel
 風力發電廠	wind farm; wind park
+風力發電機	wind turbine
 風勢	strength and direction of the wind
 風化	decency; public morals; to weather
 風化作用	weathering; erosion
@@ -189245,7 +189434,7 @@ word姐	my big sister
 風起雲湧	to surge like a gathering storm
 風趣	charm; humor; wit; humorous; witty
 風趣橫生	spiced with wit; very witty
-風車	pinwheel; windmill
+風車	windmill; pinwheel; wind turbine
 風速	wind speed
 風速計	anemometer
 風邪	pathogenic influence
@@ -189275,7 +189464,8 @@ word姐	my big sister
 風雲人物	the man of the moment
 風雲變幻	changeable situation
 風電	wind power
-風電廠	wind farm; wind park
+風電場	wind farm
+風電廠	variant of 風電場|风电场[feng1 dian4 chang3]
 風霜	wind and frost; fig. hardships
 風霜雨雪	wind, frost, rain and snow
 風靡	fashionable; popular
@@ -189380,6 +189570,7 @@ word姐	my big sister
 风切变	wind shear
 风力	wind force; wind power
 风力发电厂	wind farm; wind park
+风力发电机	wind turbine
 风力水车	wind-powered waterwheel
 风势	strength and direction of the wind
 风化	decency; public morals; to weather
@@ -189471,7 +189662,8 @@ word姐	my big sister
 风琴	pipe organ
 风生水起	lit. a breeze springs up and creates waves on the water
 风电	wind power
-风电厂	wind farm; wind park
+风电厂	variant of 風電場|风电场[feng1 dian4 chang3]
+风电场	wind farm
 风疹	rubella; urticaria
 风痱	hemiplegia due to an apoplectic stroke
 风瘫	to be paralyzed
@@ -189499,7 +189691,7 @@ word姐	my big sister
 风起潮涌	lit. wind rises, tide bubbles up
 风趣	charm; humor; wit; humorous; witty
 风趣横生	spiced with wit; very witty
-风车	pinwheel; windmill
+风车	windmill; pinwheel; wind turbine
 风速	wind speed
 风速计	anemometer
 风邪	pathogenic influence
@@ -192377,7 +192569,7 @@ word姐	my big sister
 骂战	war of words; exchange of verbal attacks
 骂架	to have a shouting match; to exchange verbal abuse; to quar…
 骂街	to shout abuses in the street
-骂骂咧咧	to swear while talking; to be foul-mouthed
+骂骂咧咧	to grumble angrily; to curse and swear
 骃	iron-gray
 骄	proud; arrogant
 骄人	worthy of pride; impressive
@@ -194252,7 +194444,7 @@ word姐	my big sister
 鰹	bonito
 鰺	carangid
 鰻	eel
-鰻魚	eel
+鰻魚	eel; often pr. [man4yu2]
 鰻鱺	eel; Japanese freshwater eel
 鰼	loach; mudfish
 鰽	herring
@@ -194656,7 +194848,7 @@ word姐	my big sister
 鳖裙	the edible gelatinous fringe of a softshell turtle's carapa…
 鳖边	the edible gelatinous fringe of a softshell turtle's carapa…
 鳗	eel
-鳗鱼	eel
+鳗鱼	eel; often pr. [man4yu2]
 鳗鲡	eel; Japanese freshwater eel
 鳘	cod
 鳙	see 鱅魚|鳙鱼[yong1 yu2]
@@ -194857,8 +195049,7 @@ word姐	my big sister
 鴛鴦	mandarin duck
 鴛鴦戲水	lit. mandarin ducks playing in the water
 鴛鴦浴	taking a bath together as a couple
-鴛鴦蝴蝶	Mandarin ducks and butterfly
-鴛鴦蝴蝶派	Mandarin ducks and butterfly literary school around 1900, c…
+鴛鴦蝴蝶派	Mandarin Ducks and Butterflies School
 鴛鴦鍋	"mandarin ducks" pot
 鴜	(a kind of waterbird)
 鴝	(bound form, used in the names of various kinds of bird, es…
@@ -195249,7 +195440,7 @@ word姐	my big sister
 鸡精	chicken bouillon powder
 鸡翅	chicken wing
 鸡翅木	wenge or wengue
-鸡肉	chicken meat
+鸡肉	chicken
 鸡肋	chicken rib; sth of little value yet hard to discard
 鸡胸	chicken breast; pigeon chest
 鸡胸肉	chicken breast
@@ -195350,8 +195541,7 @@ word姐	my big sister
 鸳鸯	mandarin duck
 鸳鸯戏水	lit. mandarin ducks playing in the water
 鸳鸯浴	taking a bath together as a couple
-鸳鸯蝴蝶	Mandarin ducks and butterfly
-鸳鸯蝴蝶派	Mandarin ducks and butterfly literary school around 1900, c…
+鸳鸯蝴蝶派	Mandarin Ducks and Butterflies School
 鸳鸯锅	"mandarin ducks" pot
 鸴	various species of finch
 鸵	ostrich
