@@ -9,6 +9,7 @@
 
 from __future__ import annotations
 
+import argparse
 import re
 import sys
 from pathlib import Path
@@ -38,31 +39,32 @@ def check_line(name: str, lineno: int, raw: str, errors: list[str], max_gloss: i
     return word
 
 
-def validate_seed(path: Path) -> tuple[list[str], int]:
+def validate_seed(path: Path, label: str | None = None) -> tuple[list[str], int]:
     errors: list[str] = []
     seen: dict[str, int] = {}
+    name = label or path.name
     text = path.read_text(encoding="utf-8")
-    if text.startswith("﻿"):
-        errors.append(f"{path.name}: unexpected UTF-8 BOM")
+    if text.startswith("\ufeff"):
+        errors.append(f"{name}: unexpected UTF-8 BOM")
     for lineno, raw in enumerate(text.splitlines(), 1):
         if raw == "" or raw.startswith("#"):
             continue
-        word = check_line(path.name, lineno, raw, errors, MAX_SEED_GLOSS)
+        word = check_line(name, lineno, raw, errors, MAX_SEED_GLOSS)
         if word is None:
             continue
         if word in seen:
-            errors.append(f"{path.name}:{lineno}: duplicate {word!r} (also line {seen[word]})")
+            errors.append(f"{name}:{lineno}: duplicate {word!r} (also line {seen[word]})")
         else:
             seen[word] = lineno
     if not seen:
-        errors.append(f"{path.name}: no entries")
+        errors.append(f"{name}: no entries")
     return errors, len(seen)
 
 
-def validate_dict(path: Path) -> tuple[list[str], int]:
+def validate_dict(path: Path, label: str | None = None) -> tuple[list[str], int]:
     errors: list[str] = []
     data = path.read_bytes()
-    name = f"dict/{path.name}"
+    name = label or f"dict/{path.name}"
     if data.startswith(b"\xef\xbb\xbf"):
         errors.append(f"{name}: unexpected UTF-8 BOM")
     if b"\r" in data:
@@ -98,25 +100,48 @@ def validate_dict(path: Path) -> tuple[list[str], int]:
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--dict", action="append", default=[], type=Path, metavar="FILE",
+                        help="validate an external byte-sorted dictionary TSV; repeatable")
+    parser.add_argument("--seed", action="append", default=[], type=Path, metavar="FILE",
+                        help="validate an external seed/user gloss TSV; repeatable")
+    args = parser.parse_args()
+
     errors: list[str] = []
     summary: list[str] = []
-    seeds = sorted(p for p in (ROOT / "gloss").glob("*.tsv") if not p.name.startswith("user_"))
-    if not seeds:
-        errors.append("no seed lists in gloss/")
-    for path in seeds:
-        if not PAIR.match(path.stem):
-            errors.append(f"{path.name}: name must be <source>-<target>.tsv, e.g. zh-en.tsv")
-            continue
-        found, n = validate_seed(path)
-        errors.extend(found)
-        summary.append(f"{path.stem}={n}")
-    for path in sorted((ROOT / "gloss" / "dict").glob("*.tsv")):
-        if not PAIR.match(path.stem):
-            errors.append(f"dict/{path.name}: name must be <source>-<target>.tsv")
-            continue
-        found, n = validate_dict(path)
-        errors.extend(found)
-        summary.append(f"dict/{path.stem}={n}")
+    if args.dict or args.seed:
+        for path in args.seed:
+            if not path.is_file():
+                errors.append(f"{path}: file not found")
+                continue
+            found, n = validate_seed(path, str(path))
+            errors.extend(found)
+            summary.append(f"{path}={n}")
+        for path in args.dict:
+            if not path.is_file():
+                errors.append(f"{path}: file not found")
+                continue
+            found, n = validate_dict(path, str(path))
+            errors.extend(found)
+            summary.append(f"{path}={n}")
+    else:
+        seeds = sorted(p for p in (ROOT / "gloss").glob("*.tsv") if not p.name.startswith("user_"))
+        if not seeds:
+            errors.append("no seed lists in gloss/")
+        for path in seeds:
+            if not PAIR.match(path.stem):
+                errors.append(f"{path.name}: name must be <source>-<target>.tsv, e.g. zh-en.tsv")
+                continue
+            found, n = validate_seed(path)
+            errors.extend(found)
+            summary.append(f"{path.stem}={n}")
+        for path in sorted((ROOT / "gloss" / "dict").glob("*.tsv")):
+            if not PAIR.match(path.stem):
+                errors.append(f"dict/{path.name}: name must be <source>-<target>.tsv")
+                continue
+            found, n = validate_dict(path)
+            errors.extend(found)
+            summary.append(f"dict/{path.stem}={n}")
     if errors:
         print("\n".join(errors))
         return 1

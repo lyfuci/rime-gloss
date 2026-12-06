@@ -158,6 +158,35 @@ license = "MIT"
     result = run("--config", str(config2), "--rime-dir", str(t / "Rime"), "--url", f"a={other}")
     assert result.returncode == 0 and (t / "Rime" / "gloss" / "dict" / "zh-en.tsv").exists(), result.stderr
 
+    # --tsv + --out-file packs raw unsorted TSVs directly without SOURCES.md.
+    raw1 = t / "raw1.tsv"
+    raw1.write_bytes(b"\xef\xbb\xbf# comment\r\n\xe7\x94\xb5\xe8\x84\x91\t-\r\n\xe5\xad\xa6\xe4\xb9\xa0\tstudy (1)\tv.\r\n\xe5\xad\xa6\xe4\xb9\xa0\tstudy (dup)\tv.\r\n")
+    raw2 = t / "raw2.tsv.gz"
+    raw2.write_bytes(gzip.compress("学习\tstudy (2)\tv.\n键盘\tkeyboard\tn.\n".encode("utf-8")))
+    packed = t / "packed" / "user_zh-en.tsv"
+    result = run("--tsv", str(raw1), "--tsv", str(raw2), "--out-file", str(packed), "--cache", str(t / "cache"))
+    assert result.returncode == 0, result.stderr
+    assert not (t / "packed" / "SOURCES.md").exists(), "--tsv does not write SOURCES.md"
+    assert read(packed) == {"学习": ("study (1)", "v."), "电脑": ("-",), "键盘": ("keyboard", "n.")}
+
+    # validate_tsv.py --dict / --seed validates external files.
+    validate = ROOT / "tools" / "validate_tsv.py"
+    v_ok = subprocess.run([sys.executable, str(validate), "--dict", str(packed)], capture_output=True, text=True)
+    assert v_ok.returncode == 0, v_ok.stdout + v_ok.stderr
+    v_bad = subprocess.run([sys.executable, str(validate), "--dict", str(raw1)], capture_output=True, text=True)
+    assert v_bad.returncode != 0, "unsorted TSV with BOM/CR/comments must fail --dict validation"
+    seed_ok = t / "ext-seed.tsv"
+    seed_ok.write_text("# mine\n学习\tstudy\tv.\n", encoding="utf-8")
+    v_seed = subprocess.run([sys.executable, str(validate), "--seed", str(seed_ok)], capture_output=True, text=True)
+    assert v_seed.returncode == 0, v_seed.stdout + v_seed.stderr
+
+    # Invalid flag combinations for --tsv / --out-file are rejected.
+    assert run("--tsv", str(raw1)).returncode != 0
+    assert run("--out-file", str(packed)).returncode != 0
+    assert run("--tsv", str(raw1), "--out-file", str(packed), "--only", "zh-en").returncode != 0
+    assert run("--tsv", str(raw1), "--out-file", str(packed), "--config", str(config2)).returncode != 0
+    assert run("--tsv", "http://example.invalid/raw.tsv", "--out-file", str(packed)).returncode != 0
+
     # fetch() retries transient network timeouts/5xx errors and caches the result,
     # without retrying non-retryable 4xx errors.
     def test_fetch_retries(retry_cache: Path) -> None:

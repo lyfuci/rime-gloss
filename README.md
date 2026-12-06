@@ -73,9 +73,12 @@ bash rime-install lyfuci/rime-gloss:ice
 
 | 文件 | 内容 | 优先级 |
 | --- | --- | --- |
-| `gloss/user_<对>.tsv` | 你自己加的词，配方更新不会覆盖 | 最高 |
-| `gloss/<对>.tsv` | 本仓库手写的种子词表 | 中 |
-| `gloss/dict/<对>.tsv` | 从开源词典导入的大词表 | 最低 |
+| `gloss/user_<对>.tsv` | 你自己加的小词表，配方更新不会覆盖 | 最高（内存） |
+| `rime_gloss/extra_dirs` 内小词表 | 云盘 / 外部目录里的 `user_<对>.tsv`、`<对>.tsv` | 高（内存） |
+| `gloss/<对>.tsv` | 本仓库手写的种子词表 | 中（内存） |
+| `gloss/dict/user_<对>.tsv` | 你自己的大词表，更新不会覆盖 | 磁盘最高 |
+| `rime_gloss/extra_dicts/<对>` / `extra_dirs` 大词表 | 额外叠加的外部大词表 | 磁盘中 |
+| `gloss/dict/<对>.tsv` | 从开源词典导入的大词表 | 磁盘兜底 |
 
 大词表不读进内存，而是按字节排好序、查词时在文件里二分查找，所以几十万条也不拖慢输入法。格式见 [docs/format.md](docs/format.md)：
 
@@ -121,6 +124,40 @@ bash rime-install lyfuci/rime-gloss lyfuci/rime-gloss:dict-zh-en
   ```
 
   来源、格式和 URL 写在 [dicts.toml](dicts.toml)。复制一份改成自己的，可以换镜像、用本地文件，或加新的语言对；格式支持 `cedict`、`jmdict`、`ecdict` 和通用的 `tsv`（`词<TAB>释义<TAB>词性`）。生成后重新部署。
+
+### 补充自有词库、云盘共享目录
+
+自有词库（如行业术语、个人整理或不宜放入公开仓库的词典）可以和本仓库的开源词典叠加使用，更新配方互不覆盖：
+
+- **直接放进 Rime 用户目录（零配置）**：
+  - 几千条以内、方便手工编辑的放 `gloss/user_<对>.tsv`（读进内存，允许 `#` 注释、无需排序）。
+  - 几万条以上的大词表放 `gloss/dict/user_<对>.tsv`（磁盘二分查找，不占内存，优先于开源 `gloss/dict/<对>.tsv`）。
+- **直接挂接云盘 / 外部目录**（Google Drive、OneDrive、Syncthing 等）：在 `<方案>.custom.yaml` 的 `patch:` 下加上 `rime_gloss/extra_dirs`（可写列表或单个路径，支持 `~`、绝对路径或相对用户目录路径；云盘离线或目录不存在时自动跳过）：
+
+  ```yaml
+  patch:
+    rime_gloss/extra_dirs:
+      - G:/My Drive/rime-gloss
+  ```
+
+  外部目录内直接放 `user_<对>.tsv`、`<对>.tsv`、`dict/user_<对>.tsv`、`dict/<对>.tsv`（或带一层 `gloss/` 前缀，如 `build_dicts.py --rime-dir` 生成的结构）都会自动识别，且可引入仓库里没有的新语言对。
+- **同一语言对叠加多份专有大词典**：用 `rime_gloss/extra_dicts/<对>` 按优先级列出多个排序 TSV 文件（绝对路径或相对 Rime 用户目录路径）：
+
+  ```yaml
+  patch:
+    rime_gloss/extra_dicts/zh-en:
+      - G:/My Drive/rime-gloss/domain-zh-en.tsv
+      - gloss/dict/custom-zh-en.tsv
+  ```
+
+- **把原始未排序 TSV 整理成可共享的大词表**（自动去 BOM、清理空行注释、去重并按 UTF-8 字节序排序，多个 `--tsv` 前者优先）：
+
+  ```bash
+  python3 tools/build_dicts.py --tsv raw.tsv --out-file gloss/dict/user_zh-en.tsv
+  python3 tools/validate_tsv.py --dict gloss/dict/user_zh-en.tsv
+  ```
+
+`tools/contribute.py` 只读取本机 `gloss/user_*.tsv`，不会扫描 `gloss/dict/` 或外部目录，避免误传自有或带版权限制的词典。详细优先级与目录布局见 [docs/format.md](docs/format.md)。
 
 日语输入可以配 [rime-jaroomaji](https://github.com/lazyfoxchan/rime-jaroomaji)，步骤见 [docs/install.md](docs/install.md#日语输入)；片假名候选会按平假名再查一次。
 
@@ -256,7 +293,7 @@ python3 ~/rime-gloss/tools/enable_schema.py --schema <schema id> --source <源> 
 1. `build/<schema id>.schema.yaml` 存在，并且包含 `lua_filter@*rime_gloss_filter` 和 `gloss_` 开关。
 2. `build/default.yaml` 的 `schema_list` 里有要用的方案。
 3. 日志里没有 `invalid schema definition`、`error creating filter`。小狼毫的日志在 `%TEMP%\rime.weasel\`。
-4. 请用户在该方案里打字。之后日志里应出现一行 `[rime-gloss] zh-en mem=… dict=yes`；`dict=no` 表示对应语言对的大词表没装。
+4. 请用户在该方案里打字。之后日志里应出现一行 `[rime-gloss] zh-en mem=… dict=yes`（叠放多份大词表时为 `dict=yes(N)`）；`dict=no` 表示对应语言对的大词表没装。
 5. 请用户确认候选旁有释义：
    - 中文方案打 `xuexi`，「学习」旁显示 `v. study/learn`。
    - jaroomaji 先按 Shift 切到「あ」（默认英数模式），再打 `taberu`，「食べる」旁显示 `v. to eat`。

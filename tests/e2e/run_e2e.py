@@ -182,6 +182,61 @@ def main() -> int:
             eq(out.get("ありがとう"), "int. thank you; thanks", "kana word")
             print("jaroomaji: ok")
 
+        # 4. External synced dir (extra_dirs), stacked extra_dicts/<pair> and gloss/dict/user_<pair>.tsv.
+        user = Path(tmp) / "layered"
+        external = Path(tmp) / "cloud-drive"
+        user.mkdir()
+        (external / "dict").mkdir(parents=True)
+        install(user, "", "dict-zh-en")
+        (user / "default.custom.yaml").write_text("patch:\n  schema_list:\n    - schema: luna_pinyin\n", encoding="utf-8")
+
+        def write_sorted_tsv(path: Path, rows: list[str]) -> None:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            ordered = sorted(rows, key=lambda r: r.split("\t", 1)[0].encode("utf-8"))
+            path.write_text("\n".join(ordered) + "\n", encoding="utf-8", newline="\n")
+
+        (external / "user_zh-en.tsv").write_text("电脑\tcomputer (cloud)\tn.\n世界\tworld (cloud)\tn.\n", encoding="utf-8")
+        (user / "gloss" / "user_zh-en.tsv").write_text("世界\tworld (local)\tn.\n", encoding="utf-8")
+        write_sorted_tsv(external / "dict" / "zh-en.tsv", [
+            "经济\teconomy (cloud)\tn.",
+            "历史\thistory (cloud)\tn.",
+        ])
+        extra_file = Path(tmp) / "domain-zh-en.tsv"
+        write_sorted_tsv(extra_file, [
+            "历史\thistory (extra)\tn.",
+            "文化\tculture (extra)\tn.",
+        ])
+        write_sorted_tsv(user / "gloss" / "dict" / "user_zh-en.tsv", [
+            "文化\tculture (user dict)\tn.",
+        ])
+        offline_dir = Path(tmp) / "offline-drive"
+        (user / "luna_pinyin.custom.yaml").write_text(
+            "patch:\n"
+            "  switches/@2/reset: 1\n"
+            "  rime_gloss/extra_dirs:\n"
+            f"    - \"{external}\"\n"
+            f"    - \"{offline_dir}\"\n"
+            "  rime_gloss/extra_dicts/zh-en:\n"
+            f"    - \"{extra_file}\"\n",
+            encoding="utf-8",
+        )
+        enable = subprocess.run([sys.executable, str(ROOT / "tools" / "enable_schema.py"), "--schema", "luna_pinyin",
+                                 "--source", "zh", "--targets", "en", "--rime-dir", str(user)], capture_output=True, text=True)
+        assert enable.returncode == 0, enable.stderr
+        out = probe(args, user, "luna_pinyin", "shijie")
+        eq(out.get("世界"), "n. world (local)", "local user_zh-en.tsv beats extra_dirs")
+        out = probe(args, user, "luna_pinyin", "diannao")
+        eq(out.get("电脑"), "n. computer (cloud)", "extra_dirs user_zh-en.tsv beats seed")
+        out = probe(args, user, "luna_pinyin", "wenhua")
+        eq(out.get("文化"), "n. culture (user dict)", "gloss/dict/user_zh-en.tsv beats extra_dicts")
+        out = probe(args, user, "luna_pinyin", "lishi")
+        eq(out.get("历史"), "n. history (extra)", "extra_dicts/zh-en beats extra_dirs dict")
+        out = probe(args, user, "luna_pinyin", "jingji")
+        eq(out.get("经济"), "n. economy (cloud)", "extra_dirs dict beats base gloss/dict/zh-en.tsv")
+        out = probe(args, user, "luna_pinyin", "xueqi")
+        assert out.get("血气", "") or out.get("学期", ""), f"base dict fallback still works: {out}"
+        print("layered external dicts: ok")
+
     print("e2e: ok")
     return 0
 

@@ -9,6 +9,7 @@ text<TAB>gloss<TAB>pos
 ```
 
 - `zh-en.tsv`, `zh-ja.tsv`: hand-written seed lists (MIT).
-- `user_<pair>.tsv`: the user's own entries; not shipped, never overwritten.
+- `user_<pair>.tsv`: the user's own small entries (in-memory); not shipped, never overwritten.
+- `dict/user_<pair>.tsv`: the user's own large byte-sorted dictionary (on-disk binary search); not shipped, never overwritten.
 - `dict/<pair>.tsv`: large imported dictionaries, byte-sorted for on-disk
   binary search; each keeps its upstream license.
