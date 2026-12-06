@@ -146,4 +146,9 @@ cd plum
 bash rime-install lyfuci/rime-gloss
 ```
 
-然后重新部署。`gloss/user_<输入语言>-<目标语言>.tsv`（如 `gloss/user_zh-en.tsv`）不在配方里，更新不会覆盖它们。
+然后重新部署。`gloss/user_<输入语言>-<目标语言>.tsv` 和 `gloss/dict/user_<输入语言>-<目标语言>.tsv` 不在配方里，更新不会覆盖它们。
+
+## 多机同步
+
+- **输入法记住的新词 / 词频**：在每台机器的 `installation.yaml` 里配置唯一的 `installation_id` 和指向云盘（Google Drive / OneDrive / Syncthing）的 `sync_dir`，通过前端「用户资料同步」合并 `*.userdb.txt`（不要直接同步 `*.userdb/` 目录）。
+- **自定义释义词表与私有大词典**：放在云盘目录中，在 `<方案>.custom.yaml` 里用 `rime_gloss/extra_dirs` 挂接。详见 README 的「[多机云盘同步](../README.md#多机云盘同步新词记忆--释义词库)」。

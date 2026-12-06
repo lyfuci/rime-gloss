@@ -159,6 +159,25 @@ bash rime-install lyfuci/rime-gloss lyfuci/rime-gloss:dict-zh-en
 
 `tools/contribute.py` 只读取本机 `gloss/user_*.tsv`，不会扫描 `gloss/dict/` 或外部目录，避免误传自有或带版权限制的词典。详细优先级与目录布局见 [docs/format.md](docs/format.md)。
 
+### 多机云盘同步（新词记忆 + 释义词库）
+
+日常打字积累的**新词 / 词频**和 `rime-gloss` 的**释义词表**属于两套数据，跨机器用 Google Drive / OneDrive / Syncthing 同步时各自按下面方式配置：
+
+1. **输入新词与词频（Rime 原生同步）**：
+   - `rime-gloss` 是只读滤镜，不记录你打过的字；新词和词频由 Rime 保存在 `<用户目录>/*.userdb/`（LevelDB）里。
+   - **不要**把整个 Rime 用户目录或 `*.userdb/` 直接放进云盘，多机并发写会损坏数据库。
+   - 在每台机器的 `<用户目录>/installation.yaml` 中设置**互不相同**的 `installation_id` 和同一个云盘同步目录 `sync_dir`：
+
+     ```yaml
+     installation_id: "win-desktop"        # 每台机器取唯一名字，如 mac-laptop / win-office
+     sync_dir: "G:/My Drive/rime-sync"     # 指向 Google Drive 等本地同步目录
+     ```
+
+   - 在输入法菜单点「用户资料同步」（或命令行：小狼毫 `WeaselDeployer.exe /sync`，鼠须管 `Squirrel --sync`）。Rime 会把本机 `*.userdb` 导出为纯文本 `*.userdb.txt` 写入 `sync_dir/<installation_id>/`，并自动把其他机器的 `*.userdb.txt` 合并回本机词库，同时备份顶层 `*.custom.yaml`。
+2. **自定义释义词库（`rime-gloss` 目录挂接）**：
+   - Rime 原生同步不会递归同步 `gloss/` 子目录。
+   - 在云盘里单独建一个目录（如 `G:/My Drive/rime-gloss`）放自有的 `user_<对>.tsv` 和 `dict/*.tsv`，每台机器在 `<方案>.custom.yaml` 里把 `rime_gloss/extra_dirs` 指向本机的该云盘路径，更新后重新部署即可。
+
 日语输入可以配 [rime-jaroomaji](https://github.com/lazyfoxchan/rime-jaroomaji)，步骤见 [docs/install.md](docs/install.md#日语输入)；片假名候选会按平假名再查一次。
 
 只做精确匹配：`学习` 有注释，不代表 `学习英语` 也有。例句、读音、整句翻译、联网词典不在范围内，它们不该塞进候选栏。
@@ -283,6 +302,11 @@ python3 ~/rime-gloss/tools/enable_schema.py --schema <schema id> --source <源> 
 
 - 文件已有 `patch:` 和 `schema_list:`：在列表里追加缺的 `- schema: <id>`，保留原有条目和顺序。
 - 只有 `patch:` 没有 `schema_list:`：在 `patch:` 下加 `schema_list:`。注意这会替换前端的默认列表，所以把用户原来在用的方案（看 `build/default.yaml` 里的 `schema_list`）也写进去。
+
+**d. 多机云盘同步（如果用户有 Google Drive 等共享目录）**：先问用户本机云盘挂载路径，再分两项配置：
+
+- **Rime 新词与词频同步**：在 `<用户目录>/installation.yaml` 里设置本机唯一的 `installation_id` 和云盘同步目录 `sync_dir`（如 `G:/My Drive/rime-sync`），切勿直接同步 `*.userdb/` 目录；部署后执行一次「用户资料同步」（小狼毫 `WeaselDeployer.exe /sync`、鼠须管 `Squirrel --sync`）即可合并其他机器的 `*.userdb.txt`。
+- **自有释义词库挂接**：在对应 `<方案>.custom.yaml` 的 `patch:` 下追加 `rime_gloss/extra_dirs` 指向云盘里的释义目录（如 `G:/My Drive/rime-gloss`）。
 
 ### 5. 重新部署
 
