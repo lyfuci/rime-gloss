@@ -61,9 +61,11 @@ def install(user: Path, *names: str) -> None:
             shutil.copy2(ROOT / rel, user / rel)
 
 
-def probe(args: argparse.Namespace, user: Path, schema: str, keys: str, **options: bool) -> dict[str, str]:
+def probe(args: argparse.Namespace, user: Path, schema: str, keys: str, *, no_deploy: bool = False, **options: bool) -> dict[str, str]:
     cmd = [args.probe, args.shared, str(user), schema, keys, *(f"{k}={int(v)}" for k, v in options.items())]
     env = {**os.environ, "RIME_PROBE_LUA_PLUGIN": args.plugin}
+    if no_deploy:
+        env["RIME_PROBE_NO_DEPLOY"] = "1"
     result = subprocess.run(cmd, capture_output=True, text=True, env=env, timeout=300)
     errors = [line for line in result.stderr.splitlines() if "lua" in line.lower() or "schema" in line.lower()]
     assert result.returncode == 0 and not errors, f"{schema} {keys}: rc={result.returncode}\n{result.stderr[-2000:]}"
@@ -89,8 +91,9 @@ def main() -> int:
     parser.add_argument("--probe", required=True)
     parser.add_argument("--shared", required=True)
     parser.add_argument("--plugin", required=True)
-    parser.add_argument("--installed", type=Path, help="a user dir already filled by the real plum: "
-                        "rime-install lyfuci/rime-gloss lyfuci/rime-gloss:dict-zh-en lyfuci/rime-gloss:dict-zh-ja")
+    parser.add_argument("--installed", type=Path, help="a user dir already filled by legacy /plum/ v1: "
+                        "plum_legacy=1 rime-install lyfuci/rime-gloss lyfuci/rime-gloss:dict-zh-en lyfuci/rime-gloss:dict-zh-ja")
+    parser.add_argument("--installed-v2", type=Path, help="a target dir already deployed by /plum/ 2.0 (rime-cli)")
     parser.add_argument("--jaroomaji", type=Path, help="a checkout of lazyfoxchan/rime-jaroomaji: also test Japanese input")
     args = parser.parse_args()
 
@@ -102,29 +105,40 @@ def main() -> int:
     with tempfile.TemporaryDirectory() as tmp:
         # 1. Default recipe + zh-en dictionary, demo schema.
         user = Path(tmp) / "demo"
-        if args.installed:
+        no_deploy = False
+        if args.installed_v2:
+            shutil.copytree(args.installed_v2, user)
+            expected_assets = [
+                rel for rel in recipe_files("") + recipe_files("dict-zh-en") + recipe_files("dict-zh-ja")
+                if not rel.endswith(".schema.yaml")
+            ]
+            for rel in expected_assets + ["build/default.yaml", "build/rime_gloss_luna.schema.yaml"]:
+                assert (user / rel).is_file(), f"plum 2.0 did not deploy {rel}"
+            no_deploy = True
+        elif args.installed:
             shutil.copytree(args.installed, user)
             for rel in recipe_files("") + recipe_files("dict-zh-en") + recipe_files("dict-zh-ja"):
                 assert (user / rel).is_file(), f"plum did not install {rel}"
+            (user / "default.custom.yaml").write_text("patch:\n  schema_list:\n    - schema: rime_gloss_luna\n", encoding="utf-8")
         else:
             user.mkdir()
             install(user, "", "dict-zh-en", "dict-zh-ja")
-        (user / "default.custom.yaml").write_text("patch:\n  schema_list:\n    - schema: rime_gloss_luna\n", encoding="utf-8")
+            (user / "default.custom.yaml").write_text("patch:\n  schema_list:\n    - schema: rime_gloss_luna\n", encoding="utf-8")
 
-        out = probe(args, user, "rime_gloss_luna", "xuexi")
+        out = probe(args, user, "rime_gloss_luna", "xuexi", no_deploy=no_deploy)
         eq(out.get("学习"), "v. study/learn", "demo schema starts simplified, English seed gloss")
-        out = probe(args, user, "rime_gloss_luna", "xuexi", **radio("gloss_ja"))
+        out = probe(args, user, "rime_gloss_luna", "xuexi", no_deploy=no_deploy, **radio("gloss_ja"))
         eq(out.get("学习"), "動 学ぶ／勉強する", "Japanese")
-        out = probe(args, user, "rime_gloss_luna", "xuexi", **radio("gloss_all"))
+        out = probe(args, user, "rime_gloss_luna", "xuexi", no_deploy=no_deploy, **radio("gloss_all"))
         eq(out.get("学习"), "en: v. study/learn · ja: 動 学ぶ／勉強する", "all targets")
-        out = probe(args, user, "rime_gloss_luna", "xuexi", **radio("gloss_off"))
+        out = probe(args, user, "rime_gloss_luna", "xuexi", no_deploy=no_deploy, **radio("gloss_off"))
         eq(out.get("学习"), "", "off")
-        out = probe(args, user, "rime_gloss_luna", "diannao", **radio("gloss_en"))
+        out = probe(args, user, "rime_gloss_luna", "diannao", no_deploy=no_deploy, **radio("gloss_en"))
         eq(out.get("电脑"), "n. computer", "seed")
-        out = probe(args, user, "rime_gloss_luna", "xueqi", **radio("gloss_en"))
+        out = probe(args, user, "rime_gloss_luna", "xueqi", no_deploy=no_deploy, **radio("gloss_en"))
         assert out.get("血气", "") or out.get("学期", ""), f"a dictionary-only word has a gloss: {out}"
         # Not in the seed list: comes from the derived zh-ja dictionary.
-        out = probe(args, user, "rime_gloss_luna", "jingji", **radio("gloss_ja"))
+        out = probe(args, user, "rime_gloss_luna", "jingji", no_deploy=no_deploy, **radio("gloss_ja"))
         eq(out.get("经济"), "名 経済 けいざい", "derived zh-ja dictionary")
         print("demo schema: ok")
 

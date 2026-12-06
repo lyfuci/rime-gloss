@@ -18,10 +18,11 @@
    ```bash
    git clone --depth 1 https://github.com/rime/plum.git ~/plum
    cd ~/plum
-   rime_dir="$APPDATA/Rime" bash rime-install lyfuci/rime-gloss lyfuci/rime-gloss:dict-zh-en lyfuci/rime-gloss:dict-zh-ja
+   plum_legacy=1 rime_dir="$APPDATA/Rime" bash rime-install lyfuci/rime-gloss lyfuci/rime-gloss:dict-zh-en lyfuci/rime-gloss:dict-zh-ja
    ```
 
    后两个参数是中文→英语大词表（约 7 MB）和中文→日语词表（约 2 MB），不要可以去掉。
+   （若已使用 `/plum/ 2.0` 的 `rime` CLI 管理整套配置，也可用 `rime install :preset lyfuci/rime-gloss lyfuci/rime-gloss:dict-zh-en lyfuci/rime-gloss:dict-zh-ja --deploy --frontend weasel`。）
 3. 右键托盘里的小狼毫图标 →「输入法设定」，勾选「明月拼音·释义」，确定后会自动部署。
 4. 切到「明月拼音·释义」，打 `xuexi`，候选「学习」旁边应显示 `v. study/learn`。按 `F4`（或 `` Ctrl+` ``）打开方案菜单，可以在 `释义关 / 英 / 日 / 全部` 之间切换。
 
@@ -29,43 +30,53 @@
 
 ## 东风破 plum（推荐）
 
-先装 git、bash。Windows 可用 Git Bash。
+本仓库同时兼容 `/plum/ 2.0`（`rime` CLI）与旧版 `/plum/ v1`（`plum_legacy=1`）：
 
-```bash
-git clone --depth 1 https://github.com/rime/plum.git
-cd plum
-bash rime-install lyfuci/rime-gloss
-```
+- **增量安装到现有 Rime 用户目录（`/plum/ v1`）**：先装 git、bash（Windows 可用 Git Bash）：
 
-fcitx5 若没被自动识别：
+  ```bash
+  git clone --depth 1 https://github.com/rime/plum.git
+  cd plum
+  plum_legacy=1 bash rime-install lyfuci/rime-gloss
+  ```
 
-```bash
-rime_dir="$HOME/.local/share/fcitx5/rime" bash rime-install lyfuci/rime-gloss
-```
+  fcitx5 若没被自动识别：
 
-只更新词表、不装脚本：
+  ```bash
+  plum_legacy=1 rime_dir="$HOME/.local/share/fcitx5/rime" bash rime-install lyfuci/rime-gloss
+  ```
 
-```bash
-bash rime-install lyfuci/rime-gloss:dicts_only
-```
+  只更新词表、不装脚本：
 
-已经装了雾凇、想多一个「雾凇拼音·释义」方案：
+  ```bash
+  plum_legacy=1 bash rime-install lyfuci/rime-gloss:dicts_only
+  ```
 
-```bash
-bash rime-install lyfuci/rime-gloss:ice
-```
+  已经装了雾凇、想多一个「雾凇拼音·释义」方案：
 
-装完在前端里「重新部署」。
+  ```bash
+  plum_legacy=1 bash rime-install lyfuci/rime-gloss:ice
+  ```
+
+  装完在前端里「重新部署」。
+
+- **使用 `/plum/ 2.0`（`rime-cli`）**：
+
+  ```bash
+  rime install :preset lyfuci/rime-gloss lyfuci/rime-gloss:dict-zh-en --deploy --frontend auto
+  # 启用「明月拼音·释义」试用方案：
+  rime add rime_gloss_luna && rime build && rime deploy --frontend auto
+  ```
 
 ## 大词表
 
-默认配方只装种子词表。要「词典里有的词都显示」，再装对应语言对的词典：
+默认配方只装种子词表。要「词典里有的词都显示」，再装对应语言对的词典（`rime-cli` 可直接 `rime install lyfuci/rime-gloss:dict-zh-en --deploy`）：
 
 ```bash
-bash rime-install lyfuci/rime-gloss:dict-zh-en   # 中文输入看英语
-bash rime-install lyfuci/rime-gloss:dict-zh-ja   # 中文输入看日语（推导词表）
-bash rime-install lyfuci/rime-gloss:dict-en-zh   # 英文输入看中文
-bash rime-install lyfuci/rime-gloss:dict-ja-en   # 日文输入看英语
+plum_legacy=1 bash rime-install lyfuci/rime-gloss:dict-zh-en   # 中文输入看英语
+plum_legacy=1 bash rime-install lyfuci/rime-gloss:dict-zh-ja   # 中文输入看日语（推导词表）
+plum_legacy=1 bash rime-install lyfuci/rime-gloss:dict-en-zh   # 英文输入看中文
+plum_legacy=1 bash rime-install lyfuci/rime-gloss:dict-ja-en   # 日文输入看英语
 ```
 
 想用最新上游或自己的词典来源，见 README 的「更新词典、换成自己的来源」。
@@ -76,7 +87,7 @@ bash rime-install lyfuci/rime-gloss:dict-ja-en   # 日文输入看英语
 
 ```bash
 cd ~/plum
-rime_dir="$APPDATA/Rime" bash rime-install lazyfoxchan/rime-jaroomaji lyfuci/rime-gloss:dict-ja-en
+plum_legacy=1 rime_dir="$APPDATA/Rime" bash rime-install lazyfoxchan/rime-jaroomaji lyfuci/rime-gloss:dict-ja-en
 git clone --depth 1 https://github.com/lyfuci/rime-gloss.git ~/rime-gloss
 python3 ~/rime-gloss/tools/enable_schema.py --schema jaroomaji --source ja --targets en
 ```

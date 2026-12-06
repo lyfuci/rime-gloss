@@ -1,0 +1,18 @@
+# /plum/ 2.0 (rime-cli) recipe for rime-gloss.
+# Legacy /plum/ v1 uses recipe.yaml; keep both lists in sync (checked by tests/recipes_test.py).
+
+[recipe]
+id = "rime-gloss"
+name = "rime-gloss"
+description = "rime-gloss: target-language glosses beside candidates of any input language"
+
+[install]
+source = [
+  "rime_gloss_luna.schema.yaml",
+]
+assets = [
+  "lua/rime_gloss_filter.lua",
+  "gloss/zh-en.tsv",
+  "gloss/zh-ja.tsv",
+  "gloss/README.md",
+]
