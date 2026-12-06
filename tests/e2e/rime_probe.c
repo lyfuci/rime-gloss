@@ -39,7 +39,8 @@ int main(int argc, char** argv) {
   if (plugin) traits.modules = modules;
   api->setup(&traits);
   api->initialize(&traits);
-  if (api->start_maintenance(True)) api->join_maintenance_thread();
+  if (!getenv("RIME_PROBE_NO_DEPLOY") && api->start_maintenance(True))
+    api->join_maintenance_thread();
 
   RimeSessionId session = api->create_session();
   if (!session) {

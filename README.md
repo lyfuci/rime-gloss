@@ -14,17 +14,31 @@ Rime 通用学习扩展包：用任何语言打字时，在候选词旁边显示
 
 > 让 AI 代理替你安装：把本仓库链接发给它，让它按下文「[给 AI 代理的安装流程](#给-ai-代理的安装流程)」执行。
 
-```bash
-git clone --depth 1 https://github.com/rime/plum.git
-cd plum
-bash rime-install lyfuci/rime-gloss
-```
+本仓库同时提供 `/plum/ 2.0`（`recipe.toml` + `catalog.toml`）和旧版 `/plum/ v1`（`*.recipe.yaml`）配方：
 
-然后在前端里「重新部署」。fcitx5 没被自动识别时：
+- **直接往现有 Rime 用户目录增量安装**（小狼毫 / 鼠须管 / 雾凇等存量用户推荐，不动你现有的方案配置）：
 
-```bash
-rime_dir="$HOME/.local/share/fcitx5/rime" bash rime-install lyfuci/rime-gloss
-```
+  ```bash
+  git clone --depth 1 https://github.com/rime/plum.git
+  cd plum
+  plum_legacy=1 bash rime-install lyfuci/rime-gloss
+  ```
+
+  然后在前端里「重新部署」。fcitx5 没被自动识别时：
+
+  ```bash
+  plum_legacy=1 rime_dir="$HOME/.local/share/fcitx5/rime" bash rime-install lyfuci/rime-gloss
+  ```
+
+- **使用 `/plum/ 2.0`（`rime-cli`）整套工作区管理**：
+
+  ```bash
+  rime install luna-pinyin lyfuci/rime-gloss lyfuci/rime-gloss:dict-zh-en lyfuci/rime-gloss:dict-zh-ja --deploy --frontend auto
+  # 如需启用「明月拼音·释义」试用方案：
+  rime add rime_gloss_luna && rime build && rime deploy --frontend auto
+  ```
+
+  （如果 `~/.rime/src` 里已装过基础方案或雾凇，可省略 `luna-pinyin`。）
 
 需要带 librime-lua 的 Rime（小狼毫 0.15+、鼠须管 1.0+，或装了 Lua 插件的 fcitx5/ibus）。Windows 从零开始的步骤和其他细节见 [docs/install.md](docs/install.md)。
 
@@ -177,18 +191,20 @@ python3 tools/contribute.py --rime-dir "$APPDATA/Rime"
 
 ### 3. 安装
 
-把 `<用户目录>` 换成第 1 步查到的路径。Windows 用 Git Bash 时写 `"$APPDATA/Rime"`。按需要选配方：
+把 `<用户目录>` 换成第 1 步查到的路径。Windows 用 Git Bash 时写 `"$APPDATA/Rime"`。向用户已有目录增量安装时加 `plum_legacy=1`（避免新版 `plum` 2.0 改走独立 `~/.rime/` 工作区而要求重建整套基础方案）：
 
 ```bash
 cd ~/plum
-rime_dir="<用户目录>" bash rime-install lyfuci/rime-gloss lyfuci/rime-gloss:dict-zh-en lyfuci/rime-gloss:dict-zh-ja
+plum_legacy=1 rime_dir="<用户目录>" bash rime-install lyfuci/rime-gloss lyfuci/rime-gloss:dict-zh-en lyfuci/rime-gloss:dict-zh-ja
 # 还要日语输入：加装日语方案和日→英词典
-rime_dir="<用户目录>" bash rime-install lazyfoxchan/rime-jaroomaji lyfuci/rime-gloss:dict-ja-en
+plum_legacy=1 rime_dir="<用户目录>" bash rime-install lazyfoxchan/rime-jaroomaji lyfuci/rime-gloss:dict-ja-en
 # 英文输入看中文：
-rime_dir="<用户目录>" bash rime-install lyfuci/rime-gloss:dict-en-zh
+plum_legacy=1 rime_dir="<用户目录>" bash rime-install lyfuci/rime-gloss:dict-en-zh
 ```
 
-预期：每个配方输出 `Installing: …`，结尾是 `Updated ~ N files`；重复安装时是 `No files updated`。出现 `Invalid recipe` 或 `Error` 就停下。
+如果用户本身已经用 `/plum/ 2.0`（`rime` CLI）管理全部方案，可直接用 `rime install lyfuci/rime-gloss lyfuci/rime-gloss:dict-zh-en lyfuci/rime-gloss:dict-zh-ja --deploy --frontend auto`。
+
+预期（`plum_legacy=1`）：每个配方输出 `Installing: …`，结尾是 `Updated ~ N files`；重复安装时是 `No files updated`。出现 `Invalid recipe` 或 `Error` 就停下。
 
 检查：用户目录里应有 `lua/rime_gloss_filter.lua`、`gloss/zh-en.tsv`、`gloss/zh-ja.tsv`、`rime_gloss_luna.schema.yaml`，以及装了的 `gloss/dict/<语言对>.tsv`。
 
@@ -268,6 +284,7 @@ python3 ~/rime-gloss/tools/enable_schema.py --schema <schema id> --source <源> 
 
 ```bash
 python3 tools/validate_tsv.py        # 词表格式、大词表排序
+python3 tests/recipes_test.py        # plum v1 / 2.0 配方一致性
 lua5.4 tests/filter_test.lua         # 滤镜（模拟 Rime 环境）
 python3 tests/enable_schema_test.py  # 接入脚本
 python3 tests/build_dicts_test.py    # 词典转换（离线样例）

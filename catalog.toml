@@ -1,0 +1,90 @@
+# /plum/ 2.0 (rime-cli) sub-recipe catalog for lyfuci/rime-gloss:<name>.
+# Legacy /plum/ v1 uses <name>.recipe.yaml; keep both in sync (checked by tests/recipes_test.py).
+# Note: asset-only recipes exclude top-level *.yaml/*.txt so rime-cli does not fall back to
+# copying repo root YAML files into SOURCE_DIR when [install].source is omitted.
+
+[recipes.ice]
+name = "rime-gloss (雾凇拼音·释义)"
+description = "rime-gloss plus optional 雾凇拼音·释义 schema (requires rime-ice)"
+
+[recipes.ice.install]
+source = [
+  "rime_gloss_luna.schema.yaml",
+  "rime_gloss_ice.schema.yaml",
+]
+assets = [
+  "lua/rime_gloss_filter.lua",
+  "gloss/zh-en.tsv",
+  "gloss/zh-ja.tsv",
+  "gloss/README.md",
+]
+
+[recipes.dicts_only]
+name = "rime-gloss seed lists"
+description = "Update the hand-written seed gloss lists only"
+
+[recipes.dicts_only.install]
+exclude = ["*.yaml", "*.txt"]
+assets = [
+  "gloss/zh-en.tsv",
+  "gloss/zh-ja.tsv",
+  "gloss/README.md",
+]
+
+[recipes.dict-zh-en]
+name = "rime-gloss zh-en dictionary"
+description = "Imported zh-en dictionary for rime-gloss (license: see gloss/dict/SOURCES.md)"
+
+[recipes.dict-zh-en.install]
+exclude = ["*.yaml", "*.txt"]
+assets = [
+  "gloss/dict/zh-en.tsv",
+  "gloss/dict/SOURCES.md",
+]
+
+[recipes.dict-ja-en]
+name = "rime-gloss ja-en dictionary"
+description = "Imported ja-en dictionary for rime-gloss (license: see gloss/dict/SOURCES.md)"
+
+[recipes.dict-ja-en.install]
+exclude = ["*.yaml", "*.txt"]
+assets = [
+  "gloss/dict/ja-en.tsv",
+  "gloss/dict/SOURCES.md",
+]
+
+[recipes.dict-en-zh]
+name = "rime-gloss en-zh dictionary"
+description = "Imported en-zh dictionary for rime-gloss (license: see gloss/dict/SOURCES.md)"
+
+[recipes.dict-en-zh.install]
+exclude = ["*.yaml", "*.txt"]
+assets = [
+  "gloss/dict/en-zh.tsv",
+  "gloss/dict/SOURCES.md",
+]
+
+[recipes.dict-zh-ja]
+name = "rime-gloss zh-ja dictionary"
+description = "Derived zh-ja dictionary for rime-gloss (license: see gloss/dict/SOURCES.md)"
+
+[recipes.dict-zh-ja.install]
+exclude = ["*.yaml", "*.txt"]
+assets = [
+  "gloss/dict/zh-ja.tsv",
+  "gloss/dict/SOURCES.md",
+]
+
+[recipes.dicts]
+name = "rime-gloss all imported dictionaries"
+description = "All imported dictionaries for rime-gloss (licenses: see gloss/dict/SOURCES.md)"
+
+[recipes.dicts.install]
+exclude = ["*.yaml", "*.txt"]
+assets = [
+  "gloss/dict/zh-en.tsv",
+  "gloss/dict/ja-en.tsv",
+  "gloss/dict/en-zh.tsv",
+  "gloss/dict/zh-ja.tsv",
+  "gloss/dict/SOURCES.md",
+]
