@@ -189,7 +189,151 @@ eq(cand.comment, "xuéxí | v. study/learn", "appends to an existing comment")
 c = run(zh, { gloss_en = true }, { string.rep("学", 30) })
 eq(c[string.rep("学", 30)], "", "long candidate skipped")
 
-os.execute((sep == "\\" and "rmdir /s /q " or "rm -rf ") .. user .. " " .. shared)
+-- Helper to write a byte-sorted TSV file from an unsorted list of {key, gloss, pos}.
+local function write_sorted(dir, rel, rows)
+  local copy = {}
+  for i, r in ipairs(rows) do copy[i] = r end
+  table.sort(copy, function(a, b) return G.byte_less(a[1], b[1]) end)
+  local out = {}
+  for _, r in ipairs(copy) do
+    out[#out + 1] = r[3] and (r[1] .. "\t" .. r[2] .. "\t" .. r[3]) or (r[1] .. "\t" .. r[2])
+  end
+  write(dir, rel, table.concat(out, "\n") .. "\n")
+end
+
+-- expand_path handles relative, POSIX absolute, Windows drive paths, and ~.
+eq(G.expand_path("sub/dir", user), user .. sep .. "sub" .. sep .. "dir", "expand_path relative")
+eq(G.expand_path("/abs/dir", user), (("/abs/dir"):gsub("[/\\]", sep)), "expand_path POSIX absolute")
+eq(G.expand_path("G:/My Drive/rime-gloss", user), (("G:/My Drive/rime-gloss"):gsub("[/\\]", sep)), "expand_path Windows drive")
+eq(G.expand_path("   ", user), nil, "expand_path blank")
+local home = os.getenv("HOME") or os.getenv("USERPROFILE")
+if home and home ~= "" then
+  eq(G.expand_path("~/rime-gloss", user), (home:gsub("[/\\]+$", "") .. sep .. "rime-gloss"):gsub("[/\\]", sep), "expand_path tilde")
+end
+
+-- Zero-config gloss/dict/user_<pair>.tsv overlays gloss/dict/<pair>.tsv and supports "-" hiding.
+write_sorted(user, "gloss/dict/zh-en.tsv", {
+  { "学习", "dict study", "v." },
+  { "电脑", "computer", "n." },
+  { "苹果", "apple (dict)", "n." },
+  { "键盘", "keyboard (base)", "n." },
+  { "显示器", "monitor (base)", "n." },
+  { "音箱", "speaker (base)", "n." },
+})
+write_sorted(user, "gloss/dict/user_zh-en.tsv", {
+  { "键盘", "keyboard (user dict)", "n." },
+  { "鼠标", "mouse (user dict)", "n." },
+  { "显示器", "-" },
+})
+c = run(zh, { gloss_en = true }, { "学习", "苹果", "键盘", "鼠标", "显示器", "音箱" })
+eq(c["学习"], "v. study/learn", "seed still beats user large dict")
+eq(c["苹果"], "n. apple (mine)", "user small list still beats user large dict")
+eq(c["键盘"], "n. keyboard (user dict)", "gloss/dict/user_<pair>.tsv beats gloss/dict/<pair>.tsv")
+eq(c["鼠标"], "n. mouse (user dict)", "gloss/dict/user_<pair>.tsv adds new words")
+eq(c["显示器"], "", "\"-\" in gloss/dict/user_<pair>.tsv hides base dict entry")
+eq(c["音箱"], "n. speaker (base)", "miss in user large dict falls back to base dict")
+
+-- "-" in user large dict does not fall through to case folding.
+write_sorted(user, "gloss/dict/user_en-zh.tsv", {
+  { "Apple", "-" },
+})
+c = run(en, { gloss_zh = true }, { "Apple", "apple", "study" })
+eq(c["Apple"], "", "\"-\" in on-disk dict hides exact word without folding")
+eq(c["apple"], "n. 苹果", "lowercase still falls back to shared dict")
+eq(c["study"], "v. 学习", "other words unaffected")
+
+-- External synced dirs (rime_gloss/extra_dirs) and stacked extra_dicts/<pair>.
+local drive1, drive2 = tmpdir(), tmpdir()
+os.execute((sep == "\\" and "mkdir " or "mkdir -p ") .. drive1 .. sep .. "dict")
+os.execute((sep == "\\" and "mkdir " or "mkdir -p ") .. drive2 .. sep .. "gloss" .. sep .. "dict")
+os.execute((sep == "\\" and "mkdir " or "mkdir -p ") .. user .. sep .. "rel_extra")
+
+-- drive1 uses flat gloss layout (with UTF-8 BOM on user_zh-en.tsv).
+write(drive1, "user_zh-en.tsv", "\xEF\xBB\xBF苹果\tapple (drive1)\tn.\n测试\ttest (drive1 user)\tn.\n共享\tshared (drive1 user)\tn.\n")
+write(drive1, "zh-en.tsv", "测试\ttest (drive1 seed)\tn.\n工具\ttool (drive1 seed)\tn.\n")
+write_sorted(drive1, "dict/zh-en.tsv", {
+  { "键盘", "keyboard (drive1 dict)", "n." },
+  { "网卡", "NIC (drive1 dict)", "n." },
+  { "内存", "RAM (drive1 dict)", "n." },
+  { "主板", "motherboard (drive1 dict)", "n." },
+})
+-- drive2 uses Rime-dir gloss/ layout and provides a new language pair zh-ko.
+write(drive2, "gloss/zh-en.tsv", "共享\tshared (drive2)\tn.\n工具\ttool (drive2)\tn.\n同步\tsync (drive2)\tv.\n")
+write_sorted(drive2, "gloss/dict/zh-en.tsv", {
+  { "内存", "RAM (drive2 dict)", "n." },
+  { "显卡", "GPU (drive2 dict)", "n." },
+})
+write_sorted(drive2, "gloss/dict/zh-ko.tsv", {
+  { "学习", "학습", "名" },
+})
+-- Relative extra dir inside user_data_dir.
+write(user, "rel_extra/zh-en.tsv", "相对\trelative (extra)\tadj.\n")
+
+-- Explicit extra_dicts files (absolute + relative inside user_data_dir).
+local extra_abs = drive1 .. sep .. "domain-zh-en.tsv"
+write_sorted(drive1, "domain-zh-en.tsv", {
+  { "键盘", "keyboard (extra1)", "n." },
+  { "主板", "motherboard (extra1)", "n." },
+  { "芯片", "chip (extra1)", "n." },
+})
+write_sorted(user, "gloss/dict/extra2-zh-en.tsv", {
+  { "主板", "motherboard (extra2)", "n." },
+  { "网卡", "NIC (extra2)", "n." },
+  { "电源", "PSU (extra2)", "n." },
+})
+
+local layered = {
+  ["rime_gloss/source"] = "zh",
+  ["rime_gloss/targets"] = { "en", "ko" },
+  ["rime_gloss/extra_dirs"] = { drive1, drive2, "rel_extra", drive1 .. "_offline", user, drive1 .. sep },
+  ["rime_gloss/extra_dicts/zh-en"] = { extra_abs, "gloss/dict/extra2-zh-en.tsv", drive1 .. sep .. "missing.tsv", drive1 },
+}
+c = run(layered, { gloss_en = true }, {
+  "苹果", "测试", "共享", "工具", "同步", "相对",
+  "键盘", "主板", "网卡", "内存", "显卡", "芯片", "电源", "音箱",
+})
+eq(c["苹果"], "n. apple (mine)", "local user_zh-en.tsv beats extra_dirs")
+eq(c["测试"], "n. test (drive1 user)", "drive1 user_zh-en.tsv (with BOM) beats drive1 seed")
+eq(c["共享"], "n. shared (drive1 user)", "earlier extra_dir beats later extra_dir")
+eq(c["工具"], "n. tool (drive1 seed)", "drive1 seed beats drive2 seed")
+eq(c["同步"], "v. sync (drive2)", "drive2 gloss/<pair>.tsv layout loaded")
+eq(c["相对"], "adj. relative (extra)", "relative extra_dir resolves against user_data_dir")
+eq(c["键盘"], "n. keyboard (user dict)", "gloss/dict/user_zh-en.tsv beats extra_dicts and extra_dirs")
+eq(c["主板"], "n. motherboard (extra1)", "extra_dicts[1] beats extra_dicts[2] and extra_dirs")
+eq(c["网卡"], "n. NIC (extra2)", "extra_dicts[2] (relative) beats extra_dirs dict")
+eq(c["内存"], "n. RAM (drive1 dict)", "drive1 dict beats drive2 dict")
+eq(c["显卡"], "n. GPU (drive2 dict)", "drive2 gloss/dict/<pair>.tsv loaded")
+eq(c["芯片"], "n. chip (extra1)", "extra_dicts[1] new entry")
+eq(c["电源"], "n. PSU (extra2)", "extra_dicts[2] new entry")
+eq(c["音箱"], "n. speaker (base)", "still falls back to base gloss/dict/zh-en.tsv")
+
+-- New language pair served purely from extra_dirs.
+c = run(layered, { gloss_ko = true }, { "学习" })
+eq(c["学习"], "名 학습", "new pair from extra_dirs gloss/dict/zh-ko.tsv")
+
+-- Single-string form for extra_dirs and extra_dicts/<pair> also works.
+local single_cfg = {
+  ["rime_gloss/source"] = "zh",
+  ["rime_gloss/targets"] = { "en" },
+  ["rime_gloss/extra_dirs"] = drive2,
+  ["rime_gloss/extra_dicts/zh-en"] = extra_abs,
+}
+c = run(single_cfg, { gloss_en = true }, { "同步", "芯片", "显卡" })
+eq(c["同步"], "v. sync (drive2)", "single-string extra_dirs works")
+eq(c["芯片"], "n. chip (extra1)", "single-string extra_dicts/<pair> works")
+eq(c["显卡"], "n. GPU (drive2 dict)", "single-string extra_dirs dict works")
+
+-- Deduplication: pointing extra_dicts at an already-included dict doesn't duplicate it.
+local pair_obj = G.open_pair("zh", "en", { user, shared }, { drive1, drive1 .. sep, user }, {
+  user .. sep .. "gloss" .. sep .. "dict" .. sep .. "user_zh-en.tsv",
+  extra_abs,
+  extra_abs,
+  drive1, -- directory must be ignored
+})
+eq(#pair_obj.dicts, 4, "dicts deduplicated and directory ignored (user_dict, extra_abs, drive1/dict, base_dict)")
+eq(pair_obj.dict, pair_obj.dicts[1], "pair.dict stays highest-priority dict for compatibility")
+
+os.execute((sep == "\\" and "rmdir /s /q " or "rm -rf ") .. user .. " " .. shared .. " " .. drive1 .. " " .. drive2)
 if failures > 0 then
   io.stderr:write(string.format("%d of %d checks failed\n", failures, checks))
   os.exit(1)

@@ -2,18 +2,19 @@
 -- input language. Loaded as lua_filter@*rime_gloss_filter.
 --
 -- Schema config (all optional):
---   rime_gloss/source:  input language of this schema's candidates (default zh)
---   rime_gloss/targets: target languages the switch offers (default [en])
---   rime_gloss/default: target shown when no gloss_* option is set
---                       (a target code, "all" or "off"; default: first target)
+--   rime_gloss/source:             input language of this schema's candidates (default zh)
+--   rime_gloss/targets:            target languages the switch offers (default [en])
+--   rime_gloss/default:            target shown when no gloss_* option is set
+--                                  (a target code, "all" or "off"; default: first target)
+--   rime_gloss/extra_dirs:         external / synced directories (list or string)
+--   rime_gloss/extra_dicts/<pair>: additional byte-sorted TSV files for <pair> (list or string)
 -- Switch options: gloss_off, gloss_<target> for each target, gloss_all.
 --
--- For each <source>-<target> pair, later files win:
---   gloss/dict/<pair>.tsv   large imported dictionary, byte-sorted, binary-searched on disk
---   gloss/<pair>.tsv        hand-written seed list, loaded into memory
---   gloss/user_<pair>.tsv   the user's own entries, loaded into memory
+-- For each <source>-<target> pair, earlier layers win:
+--   in-memory: gloss/user_<pair>.tsv -> extra_dirs -> gloss/<pair>.tsv
+--   on-disk:   gloss/dict/user_<pair>.tsv -> extra_dicts/<pair> -> extra_dirs -> gloss/dict/<pair>.tsv
 -- Line format: text<TAB>gloss<TAB>part-of-speech (third column optional).
--- In the seed and user lists, a gloss of "-" hides the word.
+-- A gloss of "-" hides the word from lower layers.
 
 local MAX_ONE = 42
 local MAX_ALL = 96
@@ -33,7 +34,7 @@ end
 
 local function join(dir, rel)
   local sep = package.config:sub(1, 1)
-  rel = rel:gsub("/", sep)
+  rel = rel:gsub("[/\\]", sep)
   if dir == "" then return rel end
   local last = dir:sub(-1)
   if last == "/" or last == "\\" then return dir .. rel end
@@ -43,6 +44,38 @@ end
 local function trim(s)
   return (s:gsub("^%s+", ""):gsub("%s+$", ""))
 end
+
+local function is_abs(path)
+  return path:sub(1, 1) == "/" or path:sub(1, 1) == "\\" or path:match("^[A-Za-z]:[/\\]") ~= nil
+end
+
+local function norm_key(path)
+  local sep = package.config:sub(1, 1)
+  local p = path:gsub("[/\\]", sep)
+  while #p > 1 and p:sub(-1) == sep and not (sep == "\\" and #p == 3 and p:sub(2, 2) == ":") do
+    p = p:sub(1, -2)
+  end
+  if sep == "\\" then p = p:lower() end
+  return p
+end
+
+local function expand_path(path, base_dir)
+  path = trim(path or "")
+  if path == "" then return nil end
+  if path == "~" or path:sub(1, 2) == "~/" or path:sub(1, 2) == "~\\" then
+    local home = os and os.getenv and os.getenv("HOME")
+    if not home or home == "" then home = os and os.getenv and os.getenv("USERPROFILE") end
+    if home and home ~= "" then
+      path = path == "~" and home or join(home, path:sub(3))
+    end
+  end
+  if not is_abs(path) and base_dir and base_dir ~= "" then
+    path = join(base_dir, path)
+  end
+  local sep = package.config:sub(1, 1)
+  return (path:gsub("[/\\]", sep))
+end
+M.expand_path = expand_path
 
 -- text<TAB>gloss[<TAB>pos] -> text, gloss, pos (nil for comments and malformed lines)
 local function parse_line(line)
@@ -56,11 +89,27 @@ local function parse_line(line)
 end
 M.parse_line = parse_line
 
-local function load_tsv(path, into)
+local function open_regular_file(path)
   local f = io.open(path, "rb")
+  if not f then return nil end
+  local _, err = f:read(1)
+  if err then
+    f:close()
+    return nil
+  end
+  f:seek("set", 0)
+  return f
+end
+
+local function load_tsv(path, into)
+  local f = open_regular_file(path)
   if not f then return 0 end
-  local n = 0
+  local n, first = 0, true
   for line in f:lines() do
+    if first then
+      line = line:gsub("^\xEF\xBB\xBF", "")
+      first = false
+    end
     local text, gloss, pos = parse_line(line)
     if text then
       into[text] = { gloss = gloss, pos = pos }
@@ -146,27 +195,93 @@ local function format_entry(entry)
   return entry.gloss
 end
 
--- One language pair: in-memory seed + user maps, and an optional on-disk dictionary.
-local function open_pair(source, target, dirs)
-  local pair = source .. "-" .. target
-  local mem, n = {}, 0
-  for _, rel in ipairs({ "gloss/" .. pair .. ".tsv", "gloss/user_" .. pair .. ".tsv" }) do
-    -- Shared directory first, so the user directory wins.
-    for i = #dirs, 1, -1 do
-      n = n + load_tsv(join(dirs[i], rel), mem)
-    end
+local function add_dict(dicts, seen, path)
+  if not path or path == "" then return end
+  local key = norm_key(path)
+  if seen[key] then return end
+  local f = open_regular_file(path)
+  if f then
+    f:close()
+    seen[key] = true
+    dicts[#dicts + 1] = path
   end
-  local dict
+end
+
+-- Deduplicate extra directories and ignore any that duplicate Rime's own dirs.
+local function unique_extra_dirs(dirs, extra_dirs)
+  local seen, out = {}, {}
   for _, dir in ipairs(dirs) do
-    local path = join(dir, "gloss/dict/" .. pair .. ".tsv")
-    local f = io.open(path, "rb")
-    if f then
-      f:close()
-      dict = path
-      break
+    if dir ~= "" then seen[norm_key(dir)] = true end
+  end
+  for _, dir in ipairs(extra_dirs or {}) do
+    if dir and dir ~= "" then
+      local key = norm_key(dir)
+      if not seen[key] then
+        seen[key] = true
+        out[#out + 1] = dir
+      end
     end
   end
-  return { target = target, mem = mem, dict = dict, size = n }
+  return out
+end
+
+-- One language pair: in-memory seed + user maps, and ordered on-disk dictionaries.
+local function open_pair(source, target, dirs, extra_dirs, extra_dicts)
+  local pair = source .. "-" .. target
+  local extras = unique_extra_dirs(dirs, extra_dirs)
+  local mem, n = {}, 0
+
+  -- Seed lists: shared dir first, then user dir.
+  for i = #dirs, 1, -1 do
+    n = n + load_tsv(join(dirs[i], "gloss/" .. pair .. ".tsv"), mem)
+  end
+  -- Shared dir user overrides (if any), below extra_dirs and local user dir.
+  for i = #dirs, 2, -1 do
+    n = n + load_tsv(join(dirs[i], "gloss/user_" .. pair .. ".tsv"), mem)
+  end
+  -- Extra dirs in reverse order so earlier listed dir wins.
+  for i = #extras, 1, -1 do
+    for _, rel in ipairs({
+      "gloss/" .. pair .. ".tsv",
+      pair .. ".tsv",
+      "gloss/user_" .. pair .. ".tsv",
+      "user_" .. pair .. ".tsv",
+    }) do
+      n = n + load_tsv(join(extras[i], rel), mem)
+    end
+  end
+  -- Local user overrides always have highest in-memory priority.
+  if dirs[1] then
+    n = n + load_tsv(join(dirs[1], "gloss/user_" .. pair .. ".tsv"), mem)
+  end
+
+  -- On-disk sorted dictionaries (checked in order; first hit wins).
+  local dicts, seen_dicts = {}, {}
+  if dirs[1] then
+    add_dict(dicts, seen_dicts, join(dirs[1], "gloss/dict/user_" .. pair .. ".tsv"))
+  end
+  for _, path in ipairs(extra_dicts or {}) do
+    add_dict(dicts, seen_dicts, path)
+  end
+  for _, dir in ipairs(extras) do
+    for _, rel in ipairs({
+      "dict/user_" .. pair .. ".tsv",
+      "gloss/dict/user_" .. pair .. ".tsv",
+      "dict/" .. pair .. ".tsv",
+      "gloss/dict/" .. pair .. ".tsv",
+    }) do
+      add_dict(dicts, seen_dicts, join(dir, rel))
+    end
+  end
+  if dirs[1] then
+    add_dict(dicts, seen_dicts, join(dirs[1], "gloss/dict/" .. pair .. ".tsv"))
+  end
+  for i = 2, #dirs do
+    add_dict(dicts, seen_dicts, join(dirs[i], "gloss/dict/user_" .. pair .. ".tsv"))
+    add_dict(dicts, seen_dicts, join(dirs[i], "gloss/dict/" .. pair .. ".tsv"))
+  end
+
+  return { target = target, mem = mem, dict = dicts[1], dicts = dicts, size = n }
 end
 M.open_pair = open_pair
 
@@ -190,14 +305,21 @@ local FOLDS = {
   ja = katakana_to_hiragana, -- ネコ finds ねこ
 }
 
--- A gloss of "-" in a seed or user list hides the word: no gloss, and the
--- large dictionary is not consulted (for a wrong imported entry).
+-- A gloss of "-" hides the word from lower layers (for a wrong imported entry).
 local HIDDEN = "-"
 
 local function lookup(pair, text, fold)
   local hit = pair.mem[text]
+  if not hit then
+    local dicts = pair.dicts or (pair.dict and { pair.dict } or nil)
+    if dicts then
+      for _, path in ipairs(dicts) do
+        hit = search_sorted(path, text)
+        if hit then break end
+      end
+    end
+  end
   if hit and hit.gloss == HIDDEN then return nil end
-  if not hit and pair.dict then hit = search_sorted(pair.dict, text) end
   if not hit and fold then
     local folded = fold(text)
     if folded ~= text then return lookup(pair, folded, nil) end
@@ -208,7 +330,7 @@ M.lookup = lookup
 
 local function config_string(config, path)
   local ok, value = pcall(function() return config:get_string(path) end)
-  if ok and value and value ~= "" then return value end
+  if ok and type(value) == "string" and value ~= "" then return value end
   return nil
 end
 
@@ -219,12 +341,20 @@ local function config_list(config, path)
     local out = {}
     for i = 0, list.size - 1 do
       local item = list:get_value_at(i)
-      if item and item.value and item.value ~= "" then out[#out + 1] = item.value end
+      if item and type(item.value) == "string" and item.value ~= "" then out[#out + 1] = item.value end
     end
     return out
   end)
   if ok and values and #values > 0 then return values end
   return nil
+end
+
+local function config_paths(config, path)
+  local list = config_list(config, path)
+  if list then return list end
+  local one = config_string(config, path)
+  if one then return { one } end
+  return {}
 end
 
 -- The pairs to show now: none for off, every pair for all, otherwise one.
@@ -284,12 +414,25 @@ local function init(env)
   local source = config_string(config, "rime_gloss/source") or "zh"
   local targets = config_list(config, "rime_gloss/targets") or { "en" }
   local dirs = data_dirs()
+  local base_dir = dirs[1] or ""
+  local extra_dirs = {}
+  for _, raw in ipairs(config_paths(config, "rime_gloss/extra_dirs")) do
+    local p = expand_path(raw, base_dir)
+    if p then extra_dirs[#extra_dirs + 1] = p end
+  end
   env.pairs = {}
   local summary = {}
   for _, target in ipairs(targets) do
-    local pair = open_pair(source, target, dirs)
+    local pair_name = source .. "-" .. target
+    local extra_dicts = {}
+    for _, raw in ipairs(config_paths(config, "rime_gloss/extra_dicts/" .. pair_name)) do
+      local p = expand_path(raw, base_dir)
+      if p then extra_dicts[#extra_dicts + 1] = p end
+    end
+    local pair = open_pair(source, target, dirs, extra_dirs, extra_dicts)
     env.pairs[#env.pairs + 1] = pair
-    summary[#summary + 1] = string.format("%s-%s mem=%d dict=%s", source, target, pair.size, pair.dict and "yes" or "no")
+    local dict_desc = #pair.dicts == 0 and "no" or (#pair.dicts == 1 and "yes" or string.format("yes(%d)", #pair.dicts))
+    summary[#summary + 1] = string.format("%s mem=%d dict=%s", pair_name, pair.size, dict_desc)
   end
   env.default = config_string(config, "rime_gloss/default") or targets[1]
   env.fold = FOLDS[source]

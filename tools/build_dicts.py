@@ -11,6 +11,7 @@ Examples:
   python3 tools/build_dicts.py --rime-dir "$APPDATA/Rime"  # straight into a Rime user dir
   python3 tools/build_dicts.py --url cc-cedict=/path/to/cedict.txt.gz
   python3 tools/build_dicts.py --config my-dicts.toml
+  python3 tools/build_dicts.py --tsv raw.tsv --out-file gloss/dict/user_zh-en.tsv
 """
 
 from __future__ import annotations
@@ -366,16 +367,38 @@ def load_config(path: Path, overrides: list[str]) -> list[dict]:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--config", type=Path, default=ROOT / "dicts.toml")
+    parser.add_argument("--config", type=Path, default=None, help="source manifest (default: dicts.toml)")
     parser.add_argument("--only", action="append", default=[], help="pair or source name; repeatable")
     parser.add_argument("--url", action="append", default=[], metavar="NAME=URL", help="use another URL or local file for a source")
+    parser.add_argument("--tsv", action="append", default=[], metavar="PATH_OR_URL",
+                        help="pack raw TSV file(s) or https:// URL(s) into one sorted dict (earlier wins); requires --out-file")
     out = parser.add_mutually_exclusive_group()
     out.add_argument("--out", type=Path, help="output directory (default: gloss/dict in this repo)")
     out.add_argument("--rime-dir", type=Path, help="a Rime user directory; writes <dir>/gloss/dict")
+    out.add_argument("--out-file", type=Path, help="single sorted dictionary file for --tsv (does not write SOURCES.md)")
     parser.add_argument("--cache", type=Path, default=Path(os.environ.get("XDG_CACHE_HOME", Path.home() / ".cache")) / "rime-gloss")
     args = parser.parse_args()
 
-    sources = load_config(args.config, args.url)
+    if args.tsv:
+        if not args.out_file:
+            parser.error("--tsv requires --out-file")
+        if args.config is not None or args.only or args.url:
+            parser.error("--tsv cannot be combined with --config, --only or --url")
+        merged: dict[str, tuple[str, str]] = {}
+        for src in args.tsv:
+            raw = fetch(src, args.cache)
+            entries = best_entries(PARSERS["tsv"](unpack(raw, src)))
+            for key, value in entries.items():
+                merged.setdefault(key, value)
+        if not merged:
+            raise SystemExit("no valid TSV entries parsed; check tab separators and format")
+        write_sorted(args.out_file, merged)
+        print(f"wrote {len(merged)} entries to {args.out_file}", file=sys.stderr)
+        return 0
+    if args.out_file:
+        parser.error("--out-file requires --tsv")
+
+    sources = load_config(args.config or (ROOT / "dicts.toml"), args.url)
     if args.only:
         sources = [s for s in sources if s["pair"] in args.only or s["name"] in args.only]
         if not sources:
