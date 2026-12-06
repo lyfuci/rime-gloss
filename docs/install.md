@@ -22,7 +22,7 @@
    ```
 
    后两个参数是中文→英语大词表（约 7 MB）和中文→日语词表（约 2 MB），不要可以去掉。
-   （若已使用 `/plum/ 2.0` 的 `rime` CLI 管理整套配置，也可用 `rime install luna-pinyin lyfuci/rime-gloss lyfuci/rime-gloss:dict-zh-en lyfuci/rime-gloss:dict-zh-ja --deploy --frontend weasel`。）
+   （若已使用 `/plum/ 2.0` 的 `rime` CLI 管理整套配置，也可用 `rime install :preset lyfuci/rime-gloss lyfuci/rime-gloss:dict-zh-en lyfuci/rime-gloss:dict-zh-ja --deploy --frontend weasel`。）
 3. 右键托盘里的小狼毫图标 →「输入法设定」，勾选「明月拼音·释义」，确定后会自动部署。
 4. 切到「明月拼音·释义」，打 `xuexi`，候选「学习」旁边应显示 `v. study/learn`。按 `F4`（或 `` Ctrl+` ``）打开方案菜单，可以在 `释义关 / 英 / 日 / 全部` 之间切换。
 
@@ -63,7 +63,7 @@
 - **使用 `/plum/ 2.0`（`rime-cli`）**：
 
   ```bash
-  rime install luna-pinyin lyfuci/rime-gloss lyfuci/rime-gloss:dict-zh-en --deploy --frontend auto
+  rime install :preset lyfuci/rime-gloss lyfuci/rime-gloss:dict-zh-en --deploy --frontend auto
   # 启用「明月拼音·释义」试用方案：
   rime add rime_gloss_luna && rime build && rime deploy --frontend auto
   ```

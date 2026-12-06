@@ -33,12 +33,12 @@ Rime 通用学习扩展包：用任何语言打字时，在候选词旁边显示
 - **使用 `/plum/ 2.0`（`rime-cli`）整套工作区管理**：
 
   ```bash
-  rime install luna-pinyin lyfuci/rime-gloss lyfuci/rime-gloss:dict-zh-en lyfuci/rime-gloss:dict-zh-ja --deploy --frontend auto
+  rime install :preset lyfuci/rime-gloss lyfuci/rime-gloss:dict-zh-en lyfuci/rime-gloss:dict-zh-ja --deploy --frontend auto
   # 如需启用「明月拼音·释义」试用方案：
   rime add rime_gloss_luna && rime build && rime deploy --frontend auto
   ```
 
-  （如果 `~/.rime/src` 里已装过基础方案或雾凇，可省略 `luna-pinyin`。）
+  （如果 `~/.rime/src` 里已装过 `:preset` 或雾凇，可省略 `:preset`。）
 
 需要带 librime-lua 的 Rime（小狼毫 0.15+、鼠须管 1.0+，或装了 Lua 插件的 fcitx5/ibus）。Windows 从零开始的步骤和其他细节见 [docs/install.md](docs/install.md)。
 

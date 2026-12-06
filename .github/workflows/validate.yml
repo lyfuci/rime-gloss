@@ -73,7 +73,7 @@ jobs:
           ws="$RUNNER_TEMP/plum-v2-ws"
           dir="$RUNNER_TEMP/plum-v2-rime"
           mkdir -p "$dir"
-          (cd "$RUNNER_TEMP/plum" && RIME_WORKSPACE="$ws" RIME_NO_MODIFY_PATH=1 rime_dir="$dir" bash rime-install luna-pinyin "$REF" "$REF:dict-zh-en" "$REF:dict-zh-ja") 2>&1 | tee "$RUNNER_TEMP/plum-v2.log"
+          (cd "$RUNNER_TEMP/plum" && RIME_WORKSPACE="$ws" RIME_NO_MODIFY_PATH=1 rime_dir="$dir" bash rime-install :preset "$REF" "$REF:dict-zh-en" "$REF:dict-zh-ja") 2>&1 | tee "$RUNNER_TEMP/plum-v2.log"
           test -f "$ws/src/rime_gloss_luna.schema.yaml"
           test ! -e "$ws/src/rime_gloss_ice.schema.yaml"
           test ! -e "$ws/src/recipe.yaml"
